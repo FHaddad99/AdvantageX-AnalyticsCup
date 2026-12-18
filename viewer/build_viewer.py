@@ -10,8 +10,8 @@ with tempfile.TemporaryDirectory() as td:
     page = (td / 'viewer_page.html').read_text()
     data = {k: json.loads((td / f'{k}.json').read_text())['rows'] for k in ('plays', 'states', 'va')}
 d3 = (here / 'vendor/d3.v7.9.2.min.js').read_text()
-theme = """:root{--color-fg:#1c1c1c;--color-fg-muted:#6b6b6b;--color-panel:#ffffff;--color-border-line:#dcdcdc;--color-warn:#e8590c;--color-ok:#2b8a3e;--color-bad:#c62828;
---cds-chart-grid:#ececec;--cds-chart-muted:#9a9a9a;--cds-chart-reference:#8a8a8a;--cds-border:#dcdcdc;--cds-text-secondary:#6b6b6b;--cds-surface-popover:#ffffff;--cds-shadow-popover:0 6px 24px rgba(0,0,0,.18);
+theme = """:root{color-scheme:dark;--color-fg:#ececec;--color-fg-muted:#a3a3a3;--color-panel:#1f1f1e;--color-border-line:#3a3a38;--color-warn:#ff922b;--color-ok:#51cf66;--color-bad:#ff6b6b;
+--cds-chart-grid:#333331;--cds-chart-muted:#7a7a7a;--cds-chart-reference:#8f8f8f;--cds-border:#3a3a38;--cds-text-secondary:#a3a3a3;--cds-surface-popover:#2a2a28;--cds-shadow-popover:0 6px 24px rgba(0,0,0,.5);
 --font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif;
 --cds-font-size-title:26px;--cds-font-size-heading:19px;--cds-font-size-body:15px;--cds-font-size-caption:12.5px;--cds-font-weight-medium:600;
 --cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:24px;--cds-pad-lg:16px;--cds-radius:8px}
