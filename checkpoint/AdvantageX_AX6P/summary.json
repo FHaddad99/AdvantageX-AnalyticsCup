@@ -1,0 +1,1148 @@
+{
+ "analyses": {
+  "primary_forward": {
+   "T1_gaining": {
+    "ci95": [
+     -0.028106543877886952,
+     0.049096723760273825
+    ],
+    "games": 7,
+    "mean": 0.009915738888127038,
+    "n": 508
+   },
+   "T1_stifled": {
+    "ci95": [
+     -0.07315402986022673,
+     0.05247569134581441
+    ],
+    "games": 7,
+    "mean": -0.01042629437698732,
+    "n": 136
+   },
+   "T2_team_difference": {
+    "p": 0.8348165183481652,
+    "permutations": 10000,
+    "statistic": 0.008956286665492046
+   },
+   "T3_specificity": {
+    "p": 0.8904109589041096,
+    "permutations": 10000,
+    "statistic": 0.0075089581330554855
+   },
+   "analysis": "primary_forward",
+   "by_family": {
+    "handoffs": {
+     "primaries": 74,
+     "stifled": 18
+    },
+    "off_ball_screens": {
+     "primaries": 301,
+     "stifled": 48
+    },
+    "picks": {
+     "primaries": 415,
+     "stifled": 70
+    }
+   },
+   "ep": "forward",
+   "gaining": 508,
+   "games": [
+    114086,
+    114099,
+    178442,
+    179612,
+    184439,
+    188630,
+    191313
+   ],
+   "heterogeneity": {
+    "bootstrap_draws": 2000,
+    "ci95": [
+     0.0,
+     0.06677458809136293
+    ],
+    "sd": 0.0
+   },
+   "primaries": 790,
+   "resolved": 146,
+   "secondary_gain_gaining": {
+    "ci95": [
+     0.1320142198971463,
+     0.19242085528053582
+    ],
+    "games": 7,
+    "mean": 0.1591513876115506,
+    "n": 265
+   },
+   "secondary_gain_stifled": {
+    "ci95": [
+     0.0663818354212918,
+     0.15972521829004147
+    ],
+    "games": 7,
+    "mean": 0.11236129208379324,
+    "n": 79
+   },
+   "secondary_rate_gaining": {
+    "ci95": [
+     0.5422993492407809,
+     0.6774809160305344
+    ],
+    "games": 7,
+    "mean": 0.610236220472441,
+    "n": 508
+   },
+   "secondary_rate_stifled": {
+    "ci95": [
+     0.5957446808510638,
+     0.7361963190184049
+    ],
+    "games": 7,
+    "mean": 0.6691176470588235,
+    "n": 136
+   },
+   "stifle_cut": 0.0,
+   "stifle_mode": "zero",
+   "stifled": 136,
+   "team_games": [
+    {
+     "date": "2026-02-08T17:00:00Z",
+     "def_team": 1326,
+     "def_team_name": "Bitci Baskonia",
+     "game": 114086,
+     "general_u": 0.050528372178022835,
+     "mean_u": -0.1811992449774022,
+     "n_stifled": 5,
+     "secondary_rate": 0.8,
+     "team_game": "114086|1326"
+    },
+    {
+     "date": "2026-02-08T17:00:00Z",
+     "def_team": 1328,
+     "def_team_name": "Dreamland Gran Canaria",
+     "game": 114086,
+     "general_u": 0.0006472012622807721,
+     "mean_u": 0.0630512096587436,
+     "n_stifled": 8,
+     "secondary_rate": 0.625,
+     "team_game": "114086|1328"
+    },
+    {
+     "date": "2026-01-31T20:00:00Z",
+     "def_team": 1315,
+     "def_team_name": "Basquet Girona",
+     "game": 114099,
+     "general_u": -0.05690528473365601,
+     "mean_u": -0.16573059111574132,
+     "n_stifled": 8,
+     "secondary_rate": 0.5,
+     "team_game": "114099|1315"
+    },
+    {
+     "date": "2026-01-31T20:00:00Z",
+     "def_team": 1316,
+     "def_team_name": "San Pablo Burgos",
+     "game": 114099,
+     "general_u": 0.04566583179065706,
+     "mean_u": -0.026693373697400494,
+     "n_stifled": 11,
+     "secondary_rate": 0.9090909090909091,
+     "team_game": "114099|1316"
+    },
+    {
+     "date": "2026-03-21T18:00:00Z",
+     "def_team": 1332,
+     "def_team_name": "BC MoraBanc Andorra",
+     "game": 178442,
+     "general_u": -0.013346178572584778,
+     "mean_u": -0.012298435734981893,
+     "n_stifled": 9,
+     "secondary_rate": 0.6666666666666666,
+     "team_game": "178442|1332"
+    },
+    {
+     "date": "2026-03-21T18:00:00Z",
+     "def_team": 1335,
+     "def_team_name": "Bilbao Basket",
+     "game": 178442,
+     "general_u": -0.018825030011535356,
+     "mean_u": 0.05203626282483011,
+     "n_stifled": 5,
+     "secondary_rate": 0.6,
+     "team_game": "178442|1335"
+    },
+    {
+     "date": "2026-04-12T10:30:00Z",
+     "def_team": 1325,
+     "def_team_name": "Valencia BC",
+     "game": 179612,
+     "general_u": 0.0016990992683222743,
+     "mean_u": -0.06217213920603643,
+     "n_stifled": 7,
+     "secondary_rate": 0.7142857142857143,
+     "team_game": "179612|1325"
+    },
+    {
+     "date": "2026-04-12T10:30:00Z",
+     "def_team": 1339,
+     "def_team_name": "Malaga",
+     "game": 179612,
+     "general_u": -0.01971896877164801,
+     "mean_u": -0.13488077419933633,
+     "n_stifled": 15,
+     "secondary_rate": 0.5333333333333333,
+     "team_game": "179612|1339"
+    },
+    {
+     "date": "2026-04-19T17:00:00Z",
+     "def_team": 1333,
+     "def_team_name": "Lenovo Tenerife",
+     "game": 184439,
+     "general_u": -0.08434120457935444,
+     "mean_u": 0.07867598689350622,
+     "n_stifled": 7,
+     "secondary_rate": 0.8571428571428571,
+     "team_game": "184439|1333"
+    },
+    {
+     "date": "2026-04-19T17:00:00Z",
+     "def_team": 1338,
+     "def_team_name": "Real Madrid",
+     "game": 184439,
+     "general_u": 0.04508199026137735,
+     "mean_u": 0.06198539245546172,
+     "n_stifled": 12,
+     "secondary_rate": 0.5833333333333334,
+     "team_game": "184439|1338"
+    },
+    {
+     "date": "2026-05-03T17:00:00Z",
+     "def_team": 1328,
+     "def_team_name": "Dreamland Gran Canaria",
+     "game": 188630,
+     "general_u": 0.02216371616899932,
+     "mean_u": 0.07603333664704912,
+     "n_stifled": 14,
+     "secondary_rate": 0.7142857142857143,
+     "team_game": "188630|1328"
+    },
+    {
+     "date": "2026-05-03T17:00:00Z",
+     "def_team": 1340,
+     "def_team_name": "BC Barcelona",
+     "game": 188630,
+     "general_u": 0.0638528675619341,
+     "mean_u": 0.12617116471086512,
+     "n_stifled": 14,
+     "secondary_rate": 0.8571428571428571,
+     "team_game": "188630|1340"
+    },
+    {
+     "date": "2026-05-29T18:30:00Z",
+     "def_team": 1322,
+     "def_team_name": "Leche Rio Breogan",
+     "game": 191313,
+     "general_u": 0.01958606176707564,
+     "mean_u": -0.030571524421658305,
+     "n_stifled": 14,
+     "secondary_rate": 0.5714285714285714,
+     "team_game": "191313|1322"
+    },
+    {
+     "date": "2026-05-29T18:30:00Z",
+     "def_team": 1331,
+     "def_team_name": "Casademont Zaragoza",
+     "game": 191313,
+     "general_u": -0.037569075194219155,
+     "mean_u": -0.11220210685150826,
+     "n_stifled": 7,
+     "secondary_rate": 0.42857142857142855,
+     "team_game": "191313|1331"
+    }
+   ],
+   "window_frames": 50
+  },
+  "sens_A_held": {
+   "T1_gaining": {
+    "ci95": [
+     -0.039983149729196844,
+     0.02134452829545931
+    ],
+    "games": 10,
+    "mean": -0.007932295702497484,
+    "n": 787
+   },
+   "T1_stifled": {
+    "ci95": [
+     -0.019859898066908497,
+     0.03602017702060578
+    ],
+    "games": 10,
+    "mean": 0.006332196147226204,
+    "n": 226
+   },
+   "T2_team_difference": {
+    "p": 0.47785221477852213,
+    "permutations": 10000,
+    "statistic": 0.004946933997037219
+   },
+   "T3_specificity": {
+    "p": 0.6029397060293971,
+    "permutations": 10000,
+    "statistic": 0.004243059367637195
+   },
+   "analysis": "sens_A_held",
+   "by_family": {
+    "handoffs": {
+     "primaries": 150,
+     "stifled": 42
+    },
+    "off_ball_screens": {
+     "primaries": 500,
+     "stifled": 88
+    },
+    "picks": {
+     "primaries": 587,
+     "stifled": 96
+    }
+   },
+   "ep": "held",
+   "gaining": 787,
+   "games": [
+    114086,
+    114099,
+    114169,
+    114234,
+    114243,
+    178442,
+    179612,
+    184439,
+    188630,
+    191313
+   ],
+   "heterogeneity": {
+    "bootstrap_draws": 2000,
+    "ci95": [
+     0.0,
+     0.047840336472192865
+    ],
+    "sd": 0.0
+   },
+   "primaries": 1237,
+   "resolved": 224,
+   "secondary_gain_gaining": {
+    "ci95": [
+     0.12613997184120324,
+     0.16083382454543957
+    ],
+    "games": 10,
+    "mean": 0.14443926463477766,
+    "n": 482
+   },
+   "secondary_gain_stifled": {
+    "ci95": [
+     0.03278310056383824,
+     0.06203444012851179
+    ],
+    "games": 10,
+    "mean": 0.04733838695760587,
+    "n": 155
+   },
+   "secondary_rate_gaining": {
+    "ci95": [
+     0.7080186639164283,
+     0.7795765877957659
+    ],
+    "games": 10,
+    "mean": 0.7420584498094028,
+    "n": 787
+   },
+   "secondary_rate_stifled": {
+    "ci95": [
+     0.7699115044247787,
+     0.8760693215339233
+    ],
+    "games": 10,
+    "mean": 0.8230088495575221,
+    "n": 226
+   },
+   "stifle_cut": 0.0,
+   "stifle_mode": "zero",
+   "stifled": 226,
+   "team_games": [
+    {
+     "date": "2026-02-08T17:00:00Z",
+     "def_team": 1326,
+     "def_team_name": "Bitci Baskonia",
+     "game": 114086,
+     "general_u": 0.050185306333885855,
+     "mean_u": -0.08026929678636285,
+     "n_stifled": 7,
+     "secondary_rate": 0.8571428571428571,
+     "team_game": "114086|1326"
+    },
+    {
+     "date": "2026-02-08T17:00:00Z",
+     "def_team": 1328,
+     "def_team_name": "Dreamland Gran Canaria",
+     "game": 114086,
+     "general_u": 0.003967029522970423,
+     "mean_u": 0.06044066323751926,
+     "n_stifled": 9,
+     "secondary_rate": 0.7777777777777778,
+     "team_game": "114086|1328"
+    },
+    {
+     "date": "2026-01-31T20:00:00Z",
+     "def_team": 1315,
+     "def_team_name": "Basquet Girona",
+     "game": 114099,
+     "general_u": -0.047596575237085104,
+     "mean_u": 0.05567163267883809,
+     "n_stifled": 6,
+     "secondary_rate": 0.3333333333333333,
+     "team_game": "114099|1315"
+    },
+    {
+     "date": "2026-01-31T20:00:00Z",
+     "def_team": 1316,
+     "def_team_name": "San Pablo Burgos",
+     "game": 114099,
+     "general_u": 0.01684851759177274,
+     "mean_u": -0.009296017486168004,
+     "n_stifled": 9,
+     "secondary_rate": 1.0,
+     "team_game": "114099|1316"
+    },
+    {
+     "date": "2025-12-14T11:30:00Z",
+     "def_team": 1334,
+     "def_team_name": "CB UCAM Murcia",
+     "game": 114169,
+     "general_u": -0.015417057609457038,
+     "mean_u": -0.02594235234218843,
+     "n_stifled": 17,
+     "secondary_rate": 0.8235294117647058,
+     "team_game": "114169|1334"
+    },
+    {
+     "date": "2025-12-14T11:30:00Z",
+     "def_team": 1336,
+     "def_team_name": "Club Joventut Badalona",
+     "game": 114169,
+     "general_u": -0.014490589175745357,
+     "mean_u": -0.03592961774478348,
+     "n_stifled": 10,
+     "secondary_rate": 0.8,
+     "team_game": "114169|1336"
+    },
+    {
+     "date": "2025-10-18T19:00:00Z",
+     "def_team": 1322,
+     "def_team_name": "Leche Rio Breogan",
+     "game": 114234,
+     "general_u": 0.02623811694139054,
+     "mean_u": 0.06945145744688641,
+     "n_stifled": 14,
+     "secondary_rate": 1.0,
+     "team_game": "114234|1322"
+    },
+    {
+     "date": "2025-10-18T19:00:00Z",
+     "def_team": 1331,
+     "def_team_name": "Casademont Zaragoza",
+     "game": 114234,
+     "general_u": -0.028796794676815844,
+     "mean_u": 0.06628024256468533,
+     "n_stifled": 9,
+     "secondary_rate": 0.8888888888888888,
+     "team_game": "114234|1331"
+    },
+    {
+     "date": "2025-10-11T19:00:00Z",
+     "def_team": 1319,
+     "def_team_name": "Coviran Granada",
+     "game": 114243,
+     "general_u": -0.014694525291652728,
+     "mean_u": 0.012102242284040046,
+     "n_stifled": 14,
+     "secondary_rate": 0.8571428571428571,
+     "team_game": "114243|1319"
+    },
+    {
+     "date": "2025-10-11T19:00:00Z",
+     "def_team": 1330,
+     "def_team_name": "BAXI Manresa",
+     "game": 114243,
+     "general_u": 0.015114903864991588,
+     "mean_u": 0.04941098838285714,
+     "n_stifled": 14,
+     "secondary_rate": 0.6428571428571429,
+     "team_game": "114243|1330"
+    },
+    {
+     "date": "2026-03-21T18:00:00Z",
+     "def_team": 1332,
+     "def_team_name": "BC MoraBanc Andorra",
+     "game": 178442,
+     "general_u": -0.01625738020319107,
+     "mean_u": -0.015672791230489307,
+     "n_stifled": 15,
+     "secondary_rate": 1.0,
+     "team_game": "178442|1332"
+    },
+    {
+     "date": "2026-03-21T18:00:00Z",
+     "def_team": 1335,
+     "def_team_name": "Bilbao Basket",
+     "game": 178442,
+     "general_u": -0.01943715511471254,
+     "mean_u": -0.044273317132179385,
+     "n_stifled": 15,
+     "secondary_rate": 0.7333333333333333,
+     "team_game": "178442|1335"
+    },
+    {
+     "date": "2026-04-12T10:30:00Z",
+     "def_team": 1325,
+     "def_team_name": "Valencia BC",
+     "game": 179612,
+     "general_u": -0.004720868201410396,
+     "mean_u": -0.13010513804543558,
+     "n_stifled": 13,
+     "secondary_rate": 0.7692307692307693,
+     "team_game": "179612|1325"
+    },
+    {
+     "date": "2026-04-12T10:30:00Z",
+     "def_team": 1339,
+     "def_team_name": "Malaga",
+     "game": 179612,
+     "general_u": -0.014722407255932084,
+     "mean_u": 0.10517922565095356,
+     "n_stifled": 8,
+     "secondary_rate": 0.75,
+     "team_game": "179612|1339"
+    },
+    {
+     "date": "2026-04-19T17:00:00Z",
+     "def_team": 1333,
+     "def_team_name": "Lenovo Tenerife",
+     "game": 184439,
+     "general_u": -0.08309746280310476,
+     "mean_u": -0.14761933554782133,
+     "n_stifled": 10,
+     "secondary_rate": 1.0,
+     "team_game": "184439|1333"
+    },
+    {
+     "date": "2026-04-19T17:00:00Z",
+     "def_team": 1338,
+     "def_team_name": "Real Madrid",
+     "game": 184439,
+     "general_u": 0.03352801886949164,
+     "mean_u": 0.047995268097924614,
+     "n_stifled": 13,
+     "secondary_rate": 0.9230769230769231,
+     "team_game": "184439|1338"
+    },
+    {
+     "date": "2026-05-03T17:00:00Z",
+     "def_team": 1328,
+     "def_team_name": "Dreamland Gran Canaria",
+     "game": 188630,
+     "general_u": 0.02214205501399358,
+     "mean_u": 0.09398058987091656,
+     "n_stifled": 12,
+     "secondary_rate": 0.75,
+     "team_game": "188630|1328"
+    },
+    {
+     "date": "2026-05-03T17:00:00Z",
+     "def_team": 1340,
+     "def_team_name": "BC Barcelona",
+     "game": 188630,
+     "general_u": 0.06167658555525879,
+     "mean_u": 0.0789078850516003,
+     "n_stifled": 13,
+     "secondary_rate": 0.9230769230769231,
+     "team_game": "188630|1340"
+    },
+    {
+     "date": "2026-05-29T18:30:00Z",
+     "def_team": 1322,
+     "def_team_name": "Leche Rio Breogan",
+     "game": 191313,
+     "general_u": 0.019621072411353573,
+     "mean_u": -0.06803754675739268,
+     "n_stifled": 9,
+     "secondary_rate": 0.7777777777777778,
+     "team_game": "191313|1322"
+    },
+    {
+     "date": "2026-05-29T18:30:00Z",
+     "def_team": 1331,
+     "def_team_name": "Casademont Zaragoza",
+     "game": 191313,
+     "general_u": -0.03811733388748538,
+     "mean_u": 0.06989621902837355,
+     "n_stifled": 9,
+     "secondary_rate": 0.5555555555555556,
+     "team_game": "191313|1331"
+    }
+   ],
+   "window_frames": 50
+  },
+  "sens_B_window": {
+   "T1_gaining": {
+    "ci95": [
+     0.0033411128919502067,
+     0.04232654718836494
+    ],
+    "games": 7,
+    "mean": 0.0234582340096423,
+    "n": 511
+   },
+   "T1_stifled": {
+    "ci95": [
+     -0.11901687808934767,
+     -0.01846741408979621
+    ],
+    "games": 7,
+    "mean": -0.06812924382080982,
+    "n": 170
+   },
+   "T2_team_difference": {
+    "p": 0.34666533346665335,
+    "permutations": 10000,
+    "statistic": 0.011518749481852109
+   },
+   "T3_specificity": {
+    "p": 0.609039096090391,
+    "permutations": 10000,
+    "statistic": 0.008876597822383191
+   },
+   "analysis": "sens_B_window",
+   "by_family": {
+    "handoffs": {
+     "primaries": 74,
+     "stifled": 23
+    },
+    "off_ball_screens": {
+     "primaries": 301,
+     "stifled": 68
+    },
+    "picks": {
+     "primaries": 415,
+     "stifled": 79
+    }
+   },
+   "ep": "forward",
+   "gaining": 511,
+   "games": [
+    114086,
+    114099,
+    178442,
+    179612,
+    184439,
+    188630,
+    191313
+   ],
+   "heterogeneity": {
+    "bootstrap_draws": 2000,
+    "ci95": [
+     0.0,
+     0.08037690028576469
+    ],
+    "sd": 0.0
+   },
+   "primaries": 790,
+   "resolved": 109,
+   "secondary_gain_gaining": {
+    "ci95": [
+     0.07569968220896918,
+     0.13015265496379483
+    ],
+    "games": 7,
+    "mean": 0.10269250521890717,
+    "n": 220
+   },
+   "secondary_gain_stifled": {
+    "ci95": [
+     0.02363760169892167,
+     0.08227008818949719
+    ],
+    "games": 7,
+    "mean": 0.05587738748847478,
+    "n": 99
+   },
+   "secondary_rate_gaining": {
+    "ci95": [
+     0.44693877551020406,
+     0.5606060606060606
+    ],
+    "games": 7,
+    "mean": 0.5068493150684932,
+    "n": 511
+   },
+   "secondary_rate_stifled": {
+    "ci95": [
+     0.5284090909090909,
+     0.7485380116959064
+    ],
+    "games": 7,
+    "mean": 0.6294117647058823,
+    "n": 170
+   },
+   "stifle_cut": 0.0,
+   "stifle_mode": "zero",
+   "stifled": 170,
+   "team_games": [
+    {
+     "date": "2026-02-08T17:00:00Z",
+     "def_team": 1326,
+     "def_team_name": "Bitci Baskonia",
+     "game": 114086,
+     "general_u": 0.05062889580065089,
+     "mean_u": -0.13596843012344373,
+     "n_stifled": 8,
+     "secondary_rate": 0.75,
+     "team_game": "114086|1326"
+    },
+    {
+     "date": "2026-02-08T17:00:00Z",
+     "def_team": 1328,
+     "def_team_name": "Dreamland Gran Canaria",
+     "game": 114086,
+     "general_u": 0.0006195095802294523,
+     "mean_u": 0.06341265074177166,
+     "n_stifled": 9,
+     "secondary_rate": 0.7777777777777778,
+     "team_game": "114086|1328"
+    },
+    {
+     "date": "2026-01-31T20:00:00Z",
+     "def_team": 1315,
+     "def_team_name": "Basquet Girona",
+     "game": 114099,
+     "general_u": -0.05706435896945632,
+     "mean_u": -0.08457420672089787,
+     "n_stifled": 17,
+     "secondary_rate": 0.7647058823529411,
+     "team_game": "114099|1315"
+    },
+    {
+     "date": "2026-01-31T20:00:00Z",
+     "def_team": 1316,
+     "def_team_name": "San Pablo Burgos",
+     "game": 114099,
+     "general_u": 0.045435054008025805,
+     "mean_u": 0.03331935161254129,
+     "n_stifled": 10,
+     "secondary_rate": 0.7,
+     "team_game": "114099|1316"
+    },
+    {
+     "date": "2026-03-21T18:00:00Z",
+     "def_team": 1332,
+     "def_team_name": "BC MoraBanc Andorra",
+     "game": 178442,
+     "general_u": -0.013332647649952631,
+     "mean_u": -0.015441758626628582,
+     "n_stifled": 15,
+     "secondary_rate": 0.5333333333333333,
+     "team_game": "178442|1332"
+    },
+    {
+     "date": "2026-03-21T18:00:00Z",
+     "def_team": 1335,
+     "def_team_name": "Bilbao Basket",
+     "game": 178442,
+     "general_u": -0.018067266624035537,
+     "mean_u": -0.22583000536842796,
+     "n_stifled": 8,
+     "secondary_rate": 0.5,
+     "team_game": "178442|1335"
+    },
+    {
+     "date": "2026-04-12T10:30:00Z",
+     "def_team": 1325,
+     "def_team_name": "Valencia BC",
+     "game": 179612,
+     "general_u": 0.001963288418551322,
+     "mean_u": -0.1023549466579654,
+     "n_stifled": 12,
+     "secondary_rate": 0.5833333333333334,
+     "team_game": "179612|1325"
+    },
+    {
+     "date": "2026-04-12T10:30:00Z",
+     "def_team": 1339,
+     "def_team_name": "Malaga",
+     "game": 179612,
+     "general_u": -0.020146861827762912,
+     "mean_u": -0.061493454242337764,
+     "n_stifled": 16,
+     "secondary_rate": 0.375,
+     "team_game": "179612|1339"
+    },
+    {
+     "date": "2026-04-19T17:00:00Z",
+     "def_team": 1333,
+     "def_team_name": "Lenovo Tenerife",
+     "game": 184439,
+     "general_u": -0.08368442310489593,
+     "mean_u": -0.1081952658158298,
+     "n_stifled": 8,
+     "secondary_rate": 0.75,
+     "team_game": "184439|1333"
+    },
+    {
+     "date": "2026-04-19T17:00:00Z",
+     "def_team": 1338,
+     "def_team_name": "Real Madrid",
+     "game": 184439,
+     "general_u": 0.04543260696576794,
+     "mean_u": -0.020064593324503516,
+     "n_stifled": 13,
+     "secondary_rate": 0.5384615384615384,
+     "team_game": "184439|1338"
+    },
+    {
+     "date": "2026-05-03T17:00:00Z",
+     "def_team": 1328,
+     "def_team_name": "Dreamland Gran Canaria",
+     "game": 188630,
+     "general_u": 0.0222821036308189,
+     "mean_u": 0.08292004727727033,
+     "n_stifled": 7,
+     "secondary_rate": 0.8571428571428571,
+     "team_game": "188630|1328"
+    },
+    {
+     "date": "2026-05-03T17:00:00Z",
+     "def_team": 1340,
+     "def_team_name": "BC Barcelona",
+     "game": 188630,
+     "general_u": 0.06444711160361395,
+     "mean_u": 0.014222242133324023,
+     "n_stifled": 17,
+     "secondary_rate": 0.8823529411764706,
+     "team_game": "188630|1340"
+    },
+    {
+     "date": "2026-05-29T18:30:00Z",
+     "def_team": 1322,
+     "def_team_name": "Leche Rio Breogan",
+     "game": 191313,
+     "general_u": 0.019581952015498397,
+     "mean_u": -0.02655313811686628,
+     "n_stifled": 15,
+     "secondary_rate": 0.5333333333333333,
+     "team_game": "191313|1322"
+    },
+    {
+     "date": "2026-05-29T18:30:00Z",
+     "def_team": 1331,
+     "def_team_name": "Casademont Zaragoza",
+     "game": 191313,
+     "general_u": -0.036122560622780124,
+     "mean_u": -0.333831223512373,
+     "n_stifled": 15,
+     "secondary_rate": 0.4666666666666667,
+     "team_game": "191313|1331"
+    }
+   ],
+   "window_frames": 25
+  },
+  "sens_C_tercile": {
+   "T1_gaining": {
+    "ci95": [
+     -0.021716619277280795,
+     0.05002645411020594
+    ],
+    "games": 7,
+    "mean": 0.012715190095303633,
+    "n": 429
+   },
+   "T1_stifled": {
+    "ci95": [
+     -0.06283771912528716,
+     0.045383777956183514
+    ],
+    "games": 7,
+    "mean": -0.008537661539474417,
+    "n": 215
+   },
+   "T2_team_difference": {
+    "p": 0.7643235676432357,
+    "permutations": 10000,
+    "statistic": 0.006832720078099191
+   },
+   "T3_specificity": {
+    "p": 0.9475052494750525,
+    "permutations": 10000,
+    "statistic": 0.005239637862380815
+   },
+   "analysis": "sens_C_tercile",
+   "by_family": {
+    "handoffs": {
+     "primaries": 74,
+     "stifled": 24
+    },
+    "off_ball_screens": {
+     "primaries": 301,
+     "stifled": 99
+    },
+    "picks": {
+     "primaries": 415,
+     "stifled": 92
+    }
+   },
+   "ep": "forward",
+   "gaining": 429,
+   "games": [
+    114086,
+    114099,
+    178442,
+    179612,
+    184439,
+    188630,
+    191313
+   ],
+   "heterogeneity": {
+    "bootstrap_draws": 2000,
+    "ci95": [
+     0.0,
+     0.06838362896068732
+    ],
+    "sd": 0.038282836698367455
+   },
+   "primaries": 790,
+   "resolved": 146,
+   "secondary_gain_gaining": {
+    "ci95": [
+     0.15072960937863333,
+     0.22982949248120352
+    ],
+    "games": 7,
+    "mean": 0.18260643725072362,
+    "n": 205
+   },
+   "secondary_gain_stifled": {
+    "ci95": [
+     0.0715674461827766,
+     0.1233723287545916
+    ],
+    "games": 7,
+    "mean": 0.09796647593728221,
+    "n": 139
+   },
+   "secondary_rate_gaining": {
+    "ci95": [
+     0.4939759036144578,
+     0.6478679334209807
+    ],
+    "games": 7,
+    "mean": 0.5710955710955711,
+    "n": 429
+   },
+   "secondary_rate_stifled": {
+    "ci95": [
+     0.6716417910447762,
+     0.7802716776329576
+    ],
+    "games": 7,
+    "mean": 0.7255813953488373,
+    "n": 215
+   },
+   "stifle_cut": 0.02276147478866052,
+   "stifle_mode": "tercile",
+   "stifled": 215,
+   "team_games": [
+    {
+     "date": "2026-02-08T17:00:00Z",
+     "def_team": 1326,
+     "def_team_name": "Bitci Baskonia",
+     "game": 114086,
+     "general_u": 0.050468546386535626,
+     "mean_u": -0.018086964675867744,
+     "n_stifled": 14,
+     "secondary_rate": 0.7142857142857143,
+     "team_game": "114086|1326"
+    },
+    {
+     "date": "2026-02-08T17:00:00Z",
+     "def_team": 1328,
+     "def_team_name": "Dreamland Gran Canaria",
+     "game": 114086,
+     "general_u": 0.0005386039906199893,
+     "mean_u": 0.05882272504634216,
+     "n_stifled": 13,
+     "secondary_rate": 0.6923076923076923,
+     "team_game": "114086|1328"
+    },
+    {
+     "date": "2026-01-31T20:00:00Z",
+     "def_team": 1315,
+     "def_team_name": "Basquet Girona",
+     "game": 114099,
+     "general_u": -0.056715916392432904,
+     "mean_u": -0.14673408035075192,
+     "n_stifled": 15,
+     "secondary_rate": 0.7333333333333333,
+     "team_game": "114099|1315"
+    },
+    {
+     "date": "2026-01-31T20:00:00Z",
+     "def_team": 1316,
+     "def_team_name": "San Pablo Burgos",
+     "game": 114099,
+     "general_u": 0.0460473477289565,
+     "mean_u": -0.07342164376830666,
+     "n_stifled": 16,
+     "secondary_rate": 0.9375,
+     "team_game": "114099|1316"
+    },
+    {
+     "date": "2026-03-21T18:00:00Z",
+     "def_team": 1332,
+     "def_team_name": "BC MoraBanc Andorra",
+     "game": 178442,
+     "general_u": -0.013576189952229922,
+     "mean_u": 0.021799521185842212,
+     "n_stifled": 20,
+     "secondary_rate": 0.75,
+     "team_game": "178442|1332"
+    },
+    {
+     "date": "2026-03-21T18:00:00Z",
+     "def_team": 1335,
+     "def_team_name": "Bilbao Basket",
+     "game": 178442,
+     "general_u": -0.019139269214054132,
+     "mean_u": 0.08908772915724543,
+     "n_stifled": 11,
+     "secondary_rate": 0.5454545454545454,
+     "team_game": "178442|1335"
+    },
+    {
+     "date": "2026-04-12T10:30:00Z",
+     "def_team": 1325,
+     "def_team_name": "Valencia BC",
+     "game": 179612,
+     "general_u": 0.0016121258942365464,
+     "mean_u": -0.009773984846725564,
+     "n_stifled": 16,
+     "secondary_rate": 0.8125,
+     "team_game": "179612|1325"
+    },
+    {
+     "date": "2026-04-12T10:30:00Z",
+     "def_team": 1339,
+     "def_team_name": "Malaga",
+     "game": 179612,
+     "general_u": -0.019472187101113956,
+     "mean_u": -0.1427437777703616,
+     "n_stifled": 19,
+     "secondary_rate": 0.5789473684210527,
+     "team_game": "179612|1339"
+    },
+    {
+     "date": "2026-04-19T17:00:00Z",
+     "def_team": 1333,
+     "def_team_name": "Lenovo Tenerife",
+     "game": 184439,
+     "general_u": -0.08405911117227491,
+     "mean_u": -0.03253382358172378,
+     "n_stifled": 11,
+     "secondary_rate": 0.9090909090909091,
+     "team_game": "184439|1333"
+    },
+    {
+     "date": "2026-04-19T17:00:00Z",
+     "def_team": 1338,
+     "def_team_name": "Real Madrid",
+     "game": 184439,
+     "general_u": 0.04501670317106165,
+     "mean_u": 0.06849665063625918,
+     "n_stifled": 17,
+     "secondary_rate": 0.7058823529411765,
+     "team_game": "184439|1338"
+    },
+    {
+     "date": "2026-05-03T17:00:00Z",
+     "def_team": 1328,
+     "def_team_name": "Dreamland Gran Canaria",
+     "game": 188630,
+     "general_u": 0.022056799070305003,
+     "mean_u": 0.0774219994153774,
+     "n_stifled": 19,
+     "secondary_rate": 0.6842105263157895,
+     "team_game": "188630|1328"
+    },
+    {
+     "date": "2026-05-03T17:00:00Z",
+     "def_team": 1340,
+     "def_team_name": "BC Barcelona",
+     "game": 188630,
+     "general_u": 0.06384753981368763,
+     "mean_u": 0.11934336911000401,
+     "n_stifled": 16,
+     "secondary_rate": 0.875,
+     "team_game": "188630|1340"
+    },
+    {
+     "date": "2026-05-29T18:30:00Z",
+     "def_team": 1322,
+     "def_team_name": "Leche Rio Breogan",
+     "game": 191313,
+     "general_u": 0.01986449732859688,
+     "mean_u": -0.05339292859405475,
+     "n_stifled": 19,
+     "secondary_rate": 0.631578947368421,
+     "team_game": "191313|1322"
+    },
+    {
+     "date": "2026-05-29T18:30:00Z",
+     "def_team": 1331,
+     "def_team_name": "Casademont Zaragoza",
+     "game": 191313,
+     "general_u": -0.03763134169798476,
+     "mean_u": -0.07681942306864636,
+     "n_stifled": 9,
+     "secondary_rate": 0.5555555555555556,
+     "team_game": "191313|1331"
+    }
+   ],
+   "window_frames": 50
+  }
+ },
+ "decision": {
+  "forward_vs_held_spearman": 0.0989010989010989,
+  "qualified": false,
+  "shared_team_games": 14,
+  "specific": false,
+  "stop_rule_applied": true
+ },
+ "prereg_sha256": "e04aa6e35e532138eb002788499379dda71a0b353cd40f781dbf3efcdf2cc5d4",
+ "team_names": {
+  "1315": "Basquet Girona",
+  "1316": "San Pablo Burgos",
+  "1319": "Coviran Granada",
+  "1322": "Leche Rio Breogan",
+  "1325": "Valencia BC",
+  "1326": "Bitci Baskonia",
+  "1328": "Dreamland Gran Canaria",
+  "1330": "BAXI Manresa",
+  "1331": "Casademont Zaragoza",
+  "1332": "BC MoraBanc Andorra",
+  "1333": "Lenovo Tenerife",
+  "1334": "CB UCAM Murcia",
+  "1335": "Bilbao Basket",
+  "1336": "Club Joventut Badalona",
+  "1338": "Real Madrid",
+  "1339": "Malaga",
+  "1340": "BC Barcelona"
+ }
+}

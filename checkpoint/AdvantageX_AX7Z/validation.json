@@ -1,0 +1,32 @@
+{
+ "checks": 12,
+ "failed": [],
+ "passed": 12,
+ "stage_validators": {
+  "HC/AX7W": {
+   "checks": 78,
+   "failed": [],
+   "passed": 78,
+   "status": "PASS"
+  },
+  "HC/AX7Y": {
+   "checks": 34,
+   "failed": [],
+   "passed": 34,
+   "status": "PASS"
+  },
+  "HC2/AX7W": {
+   "checks": 78,
+   "failed": [],
+   "passed": 78,
+   "status": "PASS"
+  },
+  "HC2/AX7Y": {
+   "checks": 34,
+   "failed": [],
+   "passed": 34,
+   "status": "PASS"
+  }
+ },
+ "status": "PASS"
+}

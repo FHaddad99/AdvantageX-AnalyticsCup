@@ -1,0 +1,287 @@
+{
+  "bootstrap_replicates": 200,
+  "classes": [
+    "drives",
+    "handoffs",
+    "isolations",
+    "off_ball_screens",
+    "picks",
+    "posts",
+    "none",
+    "simultaneous"
+  ],
+  "horizons": {
+    "4": {
+      "baseline": 0.33091454230398937,
+      "fixed": {
+        "action_direct": {
+          "10": 0.31416989004984996,
+          "100": 0.31462778348524556,
+          "1000": 0.317275794802736,
+          "10000": 0.3256312303032824
+        },
+        "action_hurdle": {
+          "10": 0.3113103419149081,
+          "100": 0.31503108993016127,
+          "1000": 0.32542235068461967,
+          "10000": 0.33023140434061315
+        },
+        "context_direct": {
+          "10": 0.3181836150506437,
+          "100": 0.3179345838554612,
+          "1000": 0.31883029206743363,
+          "10000": 0.32597794576429306
+        },
+        "context_hurdle": {
+          "10": 0.31648298766347954,
+          "100": 0.3171397393991196,
+          "1000": 0.325799762276056,
+          "10000": 0.33027107885554136
+        }
+      },
+      "games_matched_direct_better": 8,
+      "matched_action_direct": 0.31462778348524556,
+      "matched_action_hurdle": 0.3113103419149081,
+      "mean_top_gap": 0.03064266386315303,
+      "median_win_probability": 0.99,
+      "n": 1307,
+      "nested": {
+        "action_direct": 0.31416989004984996,
+        "action_hurdle": 0.3113103419149081,
+        "context_direct": 0.3179345838554612,
+        "context_hurdle": 0.31648298766347954
+      },
+      "positive_lower": 605,
+      "rankable": 954,
+      "selected": [
+        {
+          "game": 114086,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 10
+          }
+        },
+        {
+          "game": 114099,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 10
+          }
+        },
+        {
+          "game": 114169,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 10
+          }
+        },
+        {
+          "game": 114234,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 10
+          }
+        },
+        {
+          "game": 114243,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 10
+          }
+        },
+        {
+          "game": 178442,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 10
+          }
+        },
+        {
+          "game": 179612,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 10
+          }
+        },
+        {
+          "game": 184439,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 10
+          }
+        },
+        {
+          "game": 188630,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 10
+          }
+        },
+        {
+          "game": 191313,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 10
+          }
+        }
+      ],
+      "stable": 605
+    },
+    "6": {
+      "baseline": 0.4549983676594116,
+      "fixed": {
+        "action_direct": {
+          "10": 0.43717548836431014,
+          "100": 0.4384209582100665,
+          "1000": 0.442041080044481,
+          "10000": 0.4498413319359635
+        },
+        "action_hurdle": {
+          "10": 0.43669373737029366,
+          "100": 0.44030558196420455,
+          "1000": 0.4475084306354498,
+          "10000": 0.45377707308077386
+        },
+        "context_direct": {
+          "10": 0.44402136499115324,
+          "100": 0.44362169556432923,
+          "1000": 0.44371031742868966,
+          "10000": 0.45013189197074654
+        },
+        "context_hurdle": {
+          "10": 0.44320334375462583,
+          "100": 0.44277232395323957,
+          "1000": 0.44797966423887864,
+          "10000": 0.4538330819216516
+        }
+      },
+      "games_matched_direct_better": 9,
+      "matched_action_direct": 0.44096118459308964,
+      "matched_action_hurdle": 0.44030558196420455,
+      "mean_top_gap": 0.06635489602895359,
+      "median_win_probability": 1.0,
+      "n": 1305,
+      "nested": {
+        "action_direct": 0.43717548836431014,
+        "action_hurdle": 0.43669373737029366,
+        "context_direct": 0.4456293260246833,
+        "context_hurdle": 0.44277232395323957
+      },
+      "positive_lower": 871,
+      "rankable": 952,
+      "selected": [
+        {
+          "game": 114086,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 1000,
+            "context_hurdle": 100
+          }
+        },
+        {
+          "game": 114099,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 100
+          }
+        },
+        {
+          "game": 114169,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 100
+          }
+        },
+        {
+          "game": 114234,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 100
+          }
+        },
+        {
+          "game": 114243,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 1000,
+            "context_hurdle": 100
+          }
+        },
+        {
+          "game": 178442,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 1000,
+            "context_hurdle": 100
+          }
+        },
+        {
+          "game": 179612,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 1000,
+            "context_hurdle": 100
+          }
+        },
+        {
+          "game": 184439,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 100
+          }
+        },
+        {
+          "game": 188630,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 100
+          }
+        },
+        {
+          "game": 191313,
+          "penalties": {
+            "action_direct": 10,
+            "action_hurdle": 10,
+            "context_direct": 100,
+            "context_hurdle": 100
+          }
+        }
+      ],
+      "stable": 871
+    }
+  }
+}

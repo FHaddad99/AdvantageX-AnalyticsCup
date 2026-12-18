@@ -1,0 +1,8 @@
+{
+ "stage": "AX8J",
+ "written_utc": "2026-12-18T21:10:56Z",
+ "title": "Display only: game clock and score for the 60 viewer possessions",
+ "requested_by": "Fadi 2026-12-18 21:10 UTC",
+ "design": "No model or test. Per-frame gameClock from SkillCorner tracking (tracking_data.md) at each viewer sample; score at the start of the possession from the chance fields homeStartScore/awayStartScore, oriented offence/defence with game_data homeTeam; period from the chance.",
+ "checks": ["every viewer sample has a game clock or null", "game clock never increases within a possession except when stopped (non-increasing)", "start-of-possession clock within 0.5 s of the chance startGameClock at frontcourt start where frames coincide", "replay byte-identical"]
+}

@@ -1,0 +1,17 @@
+{
+  "candidate_bytes": 241140665,
+  "candidate_payloads": 315,
+  "candidate_sha256": "48decb02051aa8034fa995f0737487be9fc1db33bcdda0bdbaaa400253dacd75",
+  "replayed_count": 6,
+  "replayed_outputs": {
+    "acceptance.json": "002419432a782438e61862f5d58a2b16ffb193dd96386b06862742f77ff239db",
+    "fit_receipts.json": "d254df691c777065d43b3cee4472aec293b46afabce06301ea6e0195bb733659",
+    "inner_predictions.npy.gz": "ab757324786280faa44a679a70bae81ae1ae118ac895153d2961dc7e50c3aacb",
+    "masks.npy.gz": "947d3530f989d325572695e2191897641f82cb732f8004d51225e366fbcace74",
+    "predictions.npy.gz": "10f63e25af5ec512c27a698496fea6b30d7f2b90ab2760d7c8a4d35e0042b65b",
+    "summary.json": "182e499af450fd6cc2c475f025b941c371b0d4f9202e7c89e92f76ab6f8234ca"
+  },
+  "scope": "Fresh candidate extraction; AX6G six outputs exact including independent validator. Earlier stages authenticated, not rerun.",
+  "source_sha256": "58147c8849cde2ec2fca6f518f22d8cb09b7286c07bcdf4ebd569725a52e4534",
+  "status": "PASS"
+}

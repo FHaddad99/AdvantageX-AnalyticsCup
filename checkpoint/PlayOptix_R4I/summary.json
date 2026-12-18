@@ -1,0 +1,624 @@
+{
+  "classes": [
+    "drives",
+    "handoffs",
+    "isolations",
+    "off_ball_screens",
+    "picks",
+    "posts",
+    "none",
+    "simultaneous"
+  ],
+  "horizons": {
+    "4": {
+      "matched": {
+        "additive": {
+          "direct": 0.31416989004984996
+        },
+        "aggregate_interaction": {
+          "direct": 0.3141226639673021
+        },
+        "geometry_interaction": {
+          "direct": 0.311016806976117
+        },
+        "personnel_additive": {
+          "direct": 0.3132280193725197
+        },
+        "personnel_interaction": {
+          "direct": 0.31232842878517486
+        }
+      },
+      "n": 1307,
+      "nested": {
+        "additive": {
+          "direct": 0.31416989004984996
+        },
+        "aggregate_interaction": {
+          "direct": 0.311882990377688
+        },
+        "geometry_interaction": {
+          "direct": 0.31216945460508205
+        },
+        "personnel_additive": {
+          "direct": 0.313912205357481
+        },
+        "personnel_interaction": {
+          "direct": 0.31075873756659333
+        }
+      },
+      "rankable": 954,
+      "rankings": {
+        "additive": {
+          "direct": {
+            "changed_from_additive": 0,
+            "counts": {
+              "drives": 113,
+              "handoffs": 1,
+              "off_ball_screens": 36,
+              "picks": 804
+            },
+            "games_better_than_additive": 0
+          }
+        },
+        "aggregate_interaction": {
+          "direct": {
+            "changed_from_additive": 198,
+            "counts": {
+              "drives": 111,
+              "handoffs": 44,
+              "off_ball_screens": 152,
+              "picks": 647
+            },
+            "games_better_than_additive": 7
+          }
+        },
+        "geometry_interaction": {
+          "direct": {
+            "changed_from_additive": 118,
+            "counts": {
+              "drives": 111,
+              "handoffs": 17,
+              "off_ball_screens": 102,
+              "picks": 724
+            },
+            "games_better_than_additive": 7
+          }
+        },
+        "personnel_additive": {
+          "direct": {
+            "changed_from_additive": 135,
+            "counts": {
+              "drives": 113,
+              "handoffs": 9,
+              "off_ball_screens": 139,
+              "picks": 693
+            },
+            "games_better_than_additive": 7
+          }
+        },
+        "personnel_interaction": {
+          "direct": {
+            "changed_from_additive": 157,
+            "counts": {
+              "drives": 112,
+              "handoffs": 28,
+              "off_ball_screens": 130,
+              "picks": 684
+            },
+            "games_better_than_additive": 8
+          }
+        }
+      },
+      "selected": [
+        {
+          "game": 114086,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              100
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 114099,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 114169,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              100
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 114234,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              100
+            ],
+            "personnel_additive": [
+              100
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 114243,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              100
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 178442,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 179612,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 184439,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 188630,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 191313,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        }
+      ]
+    },
+    "6": {
+      "matched": {
+        "additive": {
+          "direct": 0.43717548836431014
+        },
+        "aggregate_interaction": {
+          "direct": 0.4450676213988811
+        },
+        "geometry_interaction": {
+          "direct": 0.4369019906070156
+        },
+        "personnel_additive": {
+          "direct": 0.4366414116479399
+        },
+        "personnel_interaction": {
+          "direct": 0.43706627186992647
+        }
+      },
+      "n": 1305,
+      "nested": {
+        "additive": {
+          "direct": 0.43717548836431014
+        },
+        "aggregate_interaction": {
+          "direct": 0.44335293106106005
+        },
+        "geometry_interaction": {
+          "direct": 0.44070917157652256
+        },
+        "personnel_additive": {
+          "direct": 0.4366414116479399
+        },
+        "personnel_interaction": {
+          "direct": 0.4408034345336311
+        }
+      },
+      "rankable": 952,
+      "rankings": {
+        "additive": {
+          "direct": {
+            "changed_from_additive": 0,
+            "counts": {
+              "drives": 113,
+              "off_ball_screens": 8,
+              "picks": 831
+            },
+            "games_better_than_additive": 0
+          }
+        },
+        "aggregate_interaction": {
+          "direct": {
+            "changed_from_additive": 69,
+            "counts": {
+              "drives": 92,
+              "handoffs": 5,
+              "off_ball_screens": 46,
+              "picks": 809
+            },
+            "games_better_than_additive": 2
+          }
+        },
+        "geometry_interaction": {
+          "direct": {
+            "changed_from_additive": 43,
+            "counts": {
+              "drives": 100,
+              "handoffs": 7,
+              "off_ball_screens": 24,
+              "picks": 821
+            },
+            "games_better_than_additive": 2
+          }
+        },
+        "personnel_additive": {
+          "direct": {
+            "changed_from_additive": 11,
+            "counts": {
+              "drives": 113,
+              "off_ball_screens": 19,
+              "picks": 820
+            },
+            "games_better_than_additive": 5
+          }
+        },
+        "personnel_interaction": {
+          "direct": {
+            "changed_from_additive": 87,
+            "counts": {
+              "drives": 93,
+              "handoffs": 8,
+              "off_ball_screens": 61,
+              "picks": 790
+            },
+            "games_better_than_additive": 5
+          }
+        }
+      },
+      "selected": [
+        {
+          "game": 114086,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              10
+            ]
+          }
+        },
+        {
+          "game": 114099,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              10
+            ]
+          }
+        },
+        {
+          "game": 114169,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              100
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              10
+            ]
+          }
+        },
+        {
+          "game": 114234,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              100
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 114243,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              1000
+            ],
+            "geometry_interaction": [
+              100
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 178442,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              1000
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 179612,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 184439,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              1000
+            ],
+            "geometry_interaction": [
+              100
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 188630,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              100
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              100
+            ]
+          }
+        },
+        {
+          "game": 191313,
+          "penalties": {
+            "additive": [
+              10
+            ],
+            "aggregate_interaction": [
+              100
+            ],
+            "geometry_interaction": [
+              10
+            ],
+            "personnel_additive": [
+              10
+            ],
+            "personnel_interaction": [
+              10
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "interaction_scale": 0.3,
+  "specifications": [
+    "additive",
+    "geometry_interaction",
+    "personnel_additive",
+    "personnel_interaction",
+    "aggregate_interaction"
+  ]
+}

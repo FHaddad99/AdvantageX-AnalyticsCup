@@ -1,0 +1,138 @@
+{
+  "anchors_total": 1511,
+  "carrier_anchors": 1307,
+  "choice_uncertainty": {
+    "bootstrap_95": [
+      [
+        0.21208031200167743,
+        0.049600537124711276
+      ],
+      [
+        0.31591421590397983,
+        0.09777862094525808
+      ]
+    ],
+    "comparisons": [
+      "baseline-adaptive",
+      "geometry-adaptive"
+    ],
+    "game_mean_improvement": [
+      0.2585765027201438,
+      0.07128538364829486
+    ],
+    "games_improved": [
+      10,
+      10
+    ]
+  },
+  "horizons": {
+    "2": {
+      "mean": 0.030045461319016423,
+      "n": 1307,
+      "positive": 40
+    },
+    "4": {
+      "mean": 0.1029993488483969,
+      "n": 1307,
+      "positive": 132
+    },
+    "6": {
+      "mean": 0.22452084118196333,
+      "n": 1305,
+      "positive": 287
+    }
+  },
+  "matched_pick": 510,
+  "models": {
+    "adaptive": {
+      "accuracy": 0.6235654169854629,
+      "brier": 0.5295528259310373,
+      "logloss": 0.953170131302017,
+      "screener_top1_given_match": 0.7196078431372549
+    },
+    "baseline": {
+      "accuracy": 0.6097934200459066,
+      "brier": 0.5907025203128132,
+      "logloss": 1.2108168227250098,
+      "screener_top1_given_match": 0.1980392156862745
+    },
+    "geometry": {
+      "accuracy": 0.6097934200459066,
+      "brier": 0.5622684630361301,
+      "logloss": 1.023239951356235,
+      "screener_top1_given_match": 0.6509803921568628
+    }
+  },
+  "other_reasons": {
+    "different_handler_or_unlisted": 85,
+    "no_pick": 712
+  },
+  "pairs": 5228,
+  "scoring": {
+    "2": {
+      "context": 0.1772418001672831,
+      "mean": 0.18426043816477367,
+      "observed_choice": 0.17665228479511394
+    },
+    "4": {
+      "context": 0.32165154897254566,
+      "mean": 0.33091454230398937,
+      "observed_choice": 0.3217556016974403
+    },
+    "6": {
+      "context": 0.44592244895033756,
+      "mean": 0.4549983676594116,
+      "observed_choice": 0.4446828156966923
+    }
+  },
+  "support": {
+    "0-10": {
+      "observed_selected": 45,
+      "pairs": 210
+    },
+    "10-20": {
+      "observed_selected": 242,
+      "pairs": 1054
+    },
+    "20-30": {
+      "observed_selected": 167,
+      "pairs": 1556
+    },
+    "30-1000": {
+      "observed_selected": 56,
+      "pairs": 2408
+    }
+  },
+  "thresholds": {
+    "10": {
+      "observed_retained": 45,
+      "pairs": 210,
+      "states_with_candidate": 187
+    },
+    "15": {
+      "observed_retained": 157,
+      "pairs": 614,
+      "states_with_candidate": 498
+    },
+    "20": {
+      "observed_retained": 287,
+      "pairs": 1264,
+      "states_with_candidate": 873
+    },
+    "25": {
+      "observed_retained": 392,
+      "pairs": 2059,
+      "states_with_candidate": 1121
+    },
+    "30": {
+      "observed_retained": 454,
+      "pairs": 2820,
+      "states_with_candidate": 1264
+    },
+    "40": {
+      "observed_retained": 506,
+      "pairs": 4208,
+      "states_with_candidate": 1307
+    }
+  }
+}

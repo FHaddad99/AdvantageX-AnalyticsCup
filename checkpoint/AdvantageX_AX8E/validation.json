@@ -1,0 +1,36 @@
+{
+ "checks": [
+  {
+   "check": "prereg hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "spacing features and outcome recomputed (40 possessions)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "possession count",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "P2 coefficient (sklearn)",
+   "ok": true,
+   "detail": "(np.float64(0.037573582493642364), 0.03757295118152136)"
+  },
+  {
+   "check": "P1 relative MSE (sklearn)",
+   "ok": true,
+   "detail": "(np.float64(0.0055135504764685095), 0.005513737977886901)"
+  },
+  {
+   "check": "decisions follow rules",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 6,
+ "total": 6
+}

@@ -1,0 +1,25 @@
+{
+  "code_files": {
+    "PROTOCOL.md": "7021fa47b2be9a60c0286c83063b7c9e4dc22869cddad356310fc9a1a1a46ccd",
+    "README.md": "11499ff423c731e72a7447e878df2cb41ae9a88826a439caeae54aebb00dea3d",
+    "build.py": "7dc2b50cd51086e2419f9f17b3bec7541cefbf9b4e6ae97b58dc637f4834cd27",
+    "validate.py": "3dd8a0be82add9643f8f785ffb41363bc08924cb616a68fb1ca6649458895a18"
+  },
+  "prior_checkpoint_sha256": "234ca6e635ac2a262ee8a6108ae7ca2abd85fd7a47943f52dfc04d28137e42ae",
+  "prior_payloads": 342,
+  "replay_code_sha256": "914a1a8643e310f6fda5c0d516ef64d2ecb90e78998568b6d2d830546e65988d",
+  "replayed_count": 8,
+  "replayed_outputs": {
+    "acceptance.json": "664e368c663e2f21b082010964bf437087e2132f2260be667cdfd6a554c8a7df",
+    "events.json": "cabc9c9425a9cee0d31642377165d8d463d8b78d7703f6c76f9e3a7a44e68406",
+    "fit_receipts.json": "57a0bf96d047465dcf140d4b58d8a4e8f96dbf2b3abcc9c99602284703d1837b",
+    "game_diagnostics.json": "087c4cdff350d6a270634b645b13604063420fde7681c18b931384cdfa76141c",
+    "labels.npy.gz": "1f1969b5d50c50154342291691ba003da522b7672e005df29929a7592a930b1e",
+    "score.npy.gz": "0d916b36e94334bae0d81d438adc86ed81ce6245f200d2aeff50007652f90304",
+    "summary.json": "42cee20a35bce2de39d86de4ff8a0c70a9e84e04652d1ee2cc275757a0b57519",
+    "triggers.json": "a3c20bfa0156011ec176f1916dbd66466d7d9843a85113260e606c0b1a36413b"
+  },
+  "scope": "Fresh extraction of authenticated AX6I checkpoint and separate AX6J code archive (four SHA-matched files), independent build and validator produced eight exact outputs. Earlier stages authenticated not rerun. Final cumulative package separately validated.",
+  "source_sha256": "58147c8849cde2ec2fca6f518f22d8cb09b7286c07bcdf4ebd569725a52e4534",
+  "status": "PASS"
+}

@@ -1,0 +1,62 @@
+{
+ "held_r2": {
+  "M2_move": 0.4928509538036211,
+  "M3": 0.5740135994849445
+ },
+ "kept": true,
+ "movement_coefficients": {
+  "handler": {
+   "beyond_arc": -0.008049017110567207,
+   "own_space": 0.017896908381029072,
+   "space_beyond_arc": -0.0010811809325114818,
+   "spacing": -0.0024240981431235507,
+   "toward_rim": 0.03534154603120798
+  },
+  "off_ball": {
+   "beyond_arc": 0.00040329897101060874,
+   "own_space": 0.0040937440787168055,
+   "space_beyond_arc": 0.00031937784636912157,
+   "spacing": -0.00022563197823798577,
+   "toward_rim": 0.0028732345759842678
+  }
+ },
+ "n_units": 41920,
+ "pass_coefficients": {
+  "own_space": 0.02622061462249874,
+  "per_pass": -0.012469313609667894,
+  "space_beyond_arc": -0.010570900595546176,
+  "toward_rim": 0.011463853031458268
+ },
+ "pass_value_q": [
+  -0.07425,
+  0.03325,
+  0.2510699999999998
+ ],
+ "passes_complete_hc_events": 3840,
+ "passes_count_only": 4,
+ "passes_with_geometry": 7559,
+ "prereg_sha256": "3c457ffba808291e20735399124481d63180f809cb3518ddf2db0e7ed59ccd19",
+ "shot_selection": {
+  "mean": 0.41154471787188784,
+  "n": 893,
+  "q10_50_90": [
+   -0.07436664483206192,
+   0.4546741384900843,
+   0.8421811026045388
+  ],
+  "sd": 0.349002385819857
+ },
+ "test": {
+  "ci": [
+   -0.20106337065280364,
+   -0.12095879785910355
+  ],
+  "games": 10,
+  "games_better": 10,
+  "kept": true,
+  "rel_mse": -0.16003706659816053
+ },
+ "viewer_passes": 124,
+ "viewer_passes_skipped": 7,
+ "windows_with_pass": 7526
+}

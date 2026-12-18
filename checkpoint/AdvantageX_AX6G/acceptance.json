@@ -1,0 +1,16 @@
+{
+  "base_fits": 124,
+  "calibrator_fits": 96,
+  "exact_fallback_states": 5457,
+  "inner_prediction_rows": 1304426,
+  "max_gradient": 9.685746105159154e-08,
+  "max_probability_conservation_error": 4.440892098500626e-16,
+  "max_reapplication_error": 0.0,
+  "metric_cohorts": 1105,
+  "outer_folds": 17,
+  "prior_comparators_exact": true,
+  "source_chances": 1581,
+  "source_rows": 55013,
+  "source_tactical_masks": 15,
+  "status": "PASS"
+}

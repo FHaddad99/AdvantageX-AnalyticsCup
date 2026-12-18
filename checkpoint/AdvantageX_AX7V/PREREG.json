@@ -1,0 +1,17 @@
+{
+ "stage": "AX7V",
+ "written_utc": "2026-12-18T08:25:51Z",
+ "title": "Measurement-validity battery for the advantage line, suppression and recovery",
+ "inputs": "AX6F states; HLGS held/forward near-term EP (AX6M) and its 3 s target y (shotQuality x points of the first shot within 3 s, else 0); AX6Q primaries/secondaries via its authenticated prefix (sha256 8b038c6e...aadd, up to 'def analysis'); AX7C xrest; AX7E onset rules; tracking_conf.npz from tracking_conf.py (provider isDetected/predError per state, ids canonicalised with player_id_aliases.csv).",
+ "bootstrap": "whole-game, 2,000 draws, seed 62031 (10,000 for H1 variants as in AX6Q)",
+ "tests": {
+  "T1_line_calibration": {"what": "HLGS held EP vs y: calibration slope (OLS of y on EP) and mean bias (y - EP)", "groups": ["all", "shot clock <=8 / 8-16 / >16", "transition vs half-court (provider chance.transition)", "tracking: all 10 detected vs not", "each game"], "flag": "slope 95% CI entirely outside [0.8, 1.2] or bias 95% CI entirely outside [-0.02, 0.02] EP per state (games: point estimates with within-game chance bootstrap)"},
+  "T2_tracking_error": {"what": "recompute AX7E T50 (SEP, BEAT), AX7D carry slopes (0-1 s, 1-2 s) and T1 slope on states whose onset/anchor state has all 10 players detected", "pass": "estimate inside the full-sample 95% CI"},
+  "T3_regression_to_mean": {"what": "AX7E with a three-state onset rule (instead of two) and with all-detected onsets", "pass": "T50 within +-0.4 s of the primary and R(2 s) <= 0.5"},
+  "T4_context": {"what": "AX7E T50 and AX7D 0-1 s carry by shot clock (<=8 vs >8 s at onset/anchor) and transition vs half-court", "report": "estimates with CIs; flag a subgroup whose CI excludes the pooled estimate (descriptive heterogeneity, the pooled claim is a league average)"},
+  "T5_one_game_influence": {"what": "drop each game in turn: AX7E T50 (both), AX7D 0-1 s and 1-2 s carry, H1 held estimate", "pass": "every drop keeps the sign and the qualitative conclusion (T50 < 2.5 s; carry 0-1 s > 0; H1 < 0)"},
+  "T6_suppression_H1": {"what": "AX6Q H1 re-estimated with the same OLS and whole-game bootstrap under: V1 non-overlapping windows only (secondary start fS >= f0 + 50); V2 adding EP level at fS as a covariate (mean reversion); V3 both; V4 strict stifle (EP change <= -0.02)", "pass": "H1 stands only if V3 has a held 95% CI below 0 and a forward estimate below 0; otherwise H1 is downgraded to not robust in all reports"},
+  "T7_selection": {"what": "chances excluded by the provider usable flag (qualityIndex < 3) vs included: transition share, points per chance, start type mix", "report": "descriptive"}
+ },
+ "consequence": "Every claim in AX6Q, AX7C, AX7D and AX7E is kept, qualified or withdrawn according to these results; the viewer shows only kept measures."
+}

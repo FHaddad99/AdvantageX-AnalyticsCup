@@ -1,0 +1,45 @@
+{
+  "game": 114086,
+  "home": "Dreamland Gran Canaria",
+  "away": "Bitci Baskonia",
+  "counts": {
+    "frames": 124796,
+    "ambiguous_possession": 147,
+    "ambiguous_chance": 127,
+    "complete_geometry": 92188,
+    "possession_frames": 118573,
+    "chance_frames": 59301,
+    "eligible_geometry": 54510,
+    "control_unknown": 70721,
+    "eligible_touch_supported": 44232,
+    "frames_with_matchups": 39855,
+    "control_touch_supported": 47082,
+    "control_pass_interval": 3921,
+    "control_ambiguous_event_support": 505,
+    "control_shot_interval": 2567,
+    "missing_frame_indices": 1760,
+    "unreached_interval_starts": 0,
+    "unreached_point_events": 0,
+    "shots": 139,
+    "shots_with_quality": 135
+  },
+  "missing_intervals": [
+    [
+      32019,
+      32847
+    ],
+    [
+      66932,
+      67669
+    ],
+    [
+      96799,
+      96991
+    ]
+  ],
+  "source_sha256": {
+    "114086_game_data.json": "52c69256ba20100c6d21d26652c7a45b52dd81998e1bfbdcadcdc178950c0698",
+    "114086_dynamic_events.json": "d2867d13bd877d315e2b98097328f8832e26272a4114e058280ae88c05175da4",
+    "114086_tracking_data.jsonl.gz": "df4043c143a6f7e3996089d4e20f19b25608a90b40f9a449d927dce89b0da846"
+  }
+}

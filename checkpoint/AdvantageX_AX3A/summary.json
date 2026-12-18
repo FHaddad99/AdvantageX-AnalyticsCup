@@ -1,0 +1,89 @@
+{
+  "groups": {
+    "catch_release": {
+      "clock_exceeded": 18,
+      "clock_known": 531,
+      "context_mae": 0.17407787620412743,
+      "games_improved": 2,
+      "interval_coverage": 0.8273921200750469,
+      "median_mae": 0.17313320825515952,
+      "n": 533,
+      "quantiles": [
+        0.6,
+        0.68,
+        0.8,
+        1.0,
+        1.12
+      ]
+    },
+    "drive_all": {
+      "clock_exceeded": 35,
+      "clock_known": 653,
+      "context_mae": 0.6540378782926785,
+      "games_improved": 9,
+      "interval_coverage": 0.8125,
+      "median_mae": 0.6904878048780487,
+      "n": 656,
+      "quantiles": [
+        1.4,
+        1.8,
+        2.32,
+        2.8,
+        3.4
+      ]
+    },
+    "drive_to_shot": {
+      "clock_exceeded": 14,
+      "clock_known": 242,
+      "context_mae": 0.45970693376684557,
+      "games_improved": 9,
+      "interval_coverage": 0.8073770491803278,
+      "median_mae": 0.4908196721311476,
+      "n": 244,
+      "quantiles": [
+        1.8,
+        2.04,
+        2.44,
+        2.8,
+        3.12
+      ]
+    },
+    "pass": {
+      "clock_exceeded": 59,
+      "clock_known": 2975,
+      "context_mae": 0.09965929643383781,
+      "games_improved": 10,
+      "interval_coverage": 0.8503857765850386,
+      "median_mae": 0.15559879235155988,
+      "n": 2981,
+      "quantiles": [
+        0.12,
+        0.2,
+        0.32,
+        0.4,
+        0.6
+      ]
+    },
+    "pass_to_release": {
+      "clock_exceeded": 18,
+      "clock_known": 531,
+      "context_mae": 0.19551099906294678,
+      "games_improved": 10,
+      "interval_coverage": 0.8255159474671669,
+      "median_mae": 0.21861163227016883,
+      "n": 533,
+      "quantiles": [
+        0.92,
+        1.0,
+        1.2,
+        1.4,
+        1.6
+      ]
+    }
+  },
+  "source_counts": {
+    "catch_shots_total": 615,
+    "drives_total": 660,
+    "passes_total": 4786
+  }
+}

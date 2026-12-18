@@ -1,0 +1,577 @@
+{
+  "games": [
+    114086,
+    114099,
+    114169,
+    114234,
+    114243,
+    178442,
+    179612,
+    184439,
+    188630,
+    191313
+  ],
+  "raw": {
+    "chances": 2055,
+    "possessions": 1564,
+    "shots": 1459,
+    "rebounds": 768,
+    "turnovers": 248,
+    "free_throws": 430,
+    "fouls": 443,
+    "timeouts": 65,
+    "passes": 4786,
+    "touches": 6662,
+    "dribbles": 13962,
+    "picks": 1520,
+    "isolations": 180,
+    "handoffs": 417,
+    "drives": 660,
+    "posts": 105,
+    "off_ball_screens": 1103,
+    "closeouts": 601,
+    "chance_players": 20540,
+    "matchups": 14416
+  },
+  "unlinked": {},
+  "issues": {
+    "action_context_mismatch": 36
+  },
+  "valid_lineups": 2051,
+  "unique_offensive_lineups": 408,
+  "unique_defensive_lineups": 407,
+  "unique_lineup_pairs": 672,
+  "pair_singletons": 180,
+  "pair_ge10": 18,
+  "pair_max": 25,
+  "eligible": 1319,
+  "initial": {
+    "off_ball_screens": 429,
+    "picks": 589,
+    "drives": 105,
+    "handoffs": 135,
+    "posts": 28,
+    "isolations": 33
+  },
+  "unique_sequences": 365,
+  "sequence_ge5": 52,
+  "top_sequences": [
+    [
+      "picks",
+      168
+    ],
+    [
+      "picks>drives",
+      76
+    ],
+    [
+      "picks>picks",
+      46
+    ],
+    [
+      "drives>picks",
+      42
+    ],
+    [
+      "off_ball_screens",
+      36
+    ],
+    [
+      "handoffs>picks",
+      30
+    ],
+    [
+      "off_ball_screens>picks",
+      27
+    ],
+    [
+      "drives",
+      25
+    ],
+    [
+      "off_ball_screens>off_ball_screens>picks",
+      22
+    ],
+    [
+      "handoffs",
+      20
+    ],
+    [
+      "posts",
+      19
+    ],
+    [
+      "off_ball_screens>off_ball_screens",
+      18
+    ],
+    [
+      "picks>drives>picks",
+      17
+    ],
+    [
+      "off_ball_screens>picks>drives",
+      15
+    ],
+    [
+      "picks>handoffs",
+      14
+    ],
+    [
+      "off_ball_screens>handoffs>picks",
+      14
+    ],
+    [
+      "isolations>drives",
+      12
+    ],
+    [
+      "off_ball_screens>handoffs",
+      12
+    ],
+    [
+      "picks>isolations",
+      12
+    ],
+    [
+      "picks>isolations>drives",
+      11
+    ]
+  ],
+  "coverage": [
+    [
+      "picks",
+      "bhrDefType",
+      "over",
+      1004
+    ],
+    [
+      "picks",
+      "scrDefType",
+      "show",
+      615
+    ],
+    [
+      "off_ball_screens",
+      "cutterDefType",
+      "trail",
+      602
+    ],
+    [
+      "off_ball_screens",
+      "screenerDefType",
+      "drop",
+      807
+    ],
+    [
+      "off_ball_screens",
+      "cutterDefType",
+      "switch",
+      56
+    ],
+    [
+      "off_ball_screens",
+      "screenerDefType",
+      "switch",
+      56
+    ],
+    [
+      "picks",
+      "scrDefType",
+      "soft",
+      663
+    ],
+    [
+      "picks",
+      "bhrDefType",
+      "under",
+      280
+    ],
+    [
+      "handoffs",
+      "receiverDefType",
+      "over",
+      123
+    ],
+    [
+      "handoffs",
+      "setterDefType",
+      "show",
+      105
+    ],
+    [
+      "off_ball_screens",
+      "screenerDefType",
+      "show",
+      62
+    ],
+    [
+      "picks",
+      "bhrDefType",
+      "switch",
+      218
+    ],
+    [
+      "picks",
+      "scrDefType",
+      "switch",
+      218
+    ],
+    [
+      "off_ball_screens",
+      "screenerDefType",
+      "jam",
+      178
+    ],
+    [
+      "handoffs",
+      "receiverDefType",
+      "switch",
+      51
+    ],
+    [
+      "handoffs",
+      "setterDefType",
+      "switch",
+      51
+    ],
+    [
+      "handoffs",
+      "receiverDefType",
+      "under",
+      243
+    ],
+    [
+      "handoffs",
+      "setterDefType",
+      "soft",
+      261
+    ],
+    [
+      "off_ball_screens",
+      "cutterDefType",
+      "whip",
+      442
+    ],
+    [
+      "picks",
+      "bhrDefType",
+      "ice",
+      14
+    ],
+    [
+      "picks",
+      "scrDefType",
+      "ice",
+      14
+    ],
+    [
+      "picks",
+      "scrDefType",
+      "none",
+      6
+    ],
+    [
+      "picks",
+      "bhrDefType",
+      "blitz",
+      4
+    ],
+    [
+      "picks",
+      "scrDefType",
+      "blitz",
+      4
+    ],
+    [
+      "off_ball_screens",
+      "cutterDefType",
+      "top lock",
+      3
+    ]
+  ],
+  "role_configurations": {
+    "picks": 933,
+    "off_ball_screens": 839,
+    "drives": 375,
+    "posts": 80,
+    "handoffs": 367,
+    "isolations": 143
+  },
+  "missing_quality": 26,
+  "repetition": [
+    [
+      "picks",
+      true,
+      145,
+      0.9379310344827586
+    ],
+    [
+      "off_ball_screens",
+      true,
+      77,
+      0.7402597402597403
+    ],
+    [
+      "off_ball_screens",
+      false,
+      127,
+      0.8976377952755905
+    ],
+    [
+      "picks",
+      false,
+      177,
+      0.8361581920903954
+    ],
+    [
+      "handoffs",
+      false,
+      46,
+      0.717391304347826
+    ],
+    [
+      "drives",
+      false,
+      45,
+      0.6888888888888889
+    ],
+    [
+      "handoffs",
+      true,
+      8,
+      1.25
+    ],
+    [
+      "posts",
+      false,
+      12,
+      1.25
+    ],
+    [
+      "drives",
+      true,
+      5,
+      1
+    ],
+    [
+      "isolations",
+      false,
+      13,
+      1
+    ],
+    [
+      "isolations",
+      true,
+      2,
+      1
+    ]
+  ],
+  "transitions": [
+    [
+      "picks",
+      "picks",
+      145
+    ],
+    [
+      "off_ball_screens",
+      "off_ball_screens",
+      77
+    ],
+    [
+      "drives",
+      "off_ball_screens",
+      19
+    ],
+    [
+      "picks",
+      "off_ball_screens",
+      81
+    ],
+    [
+      "off_ball_screens",
+      "picks",
+      112
+    ],
+    [
+      "picks",
+      "handoffs",
+      24
+    ],
+    [
+      "picks",
+      "drives",
+      15
+    ],
+    [
+      "handoffs",
+      "picks",
+      37
+    ],
+    [
+      "posts",
+      "picks",
+      2
+    ],
+    [
+      "handoffs",
+      "off_ball_screens",
+      19
+    ],
+    [
+      "posts",
+      "off_ball_screens",
+      7
+    ],
+    [
+      "off_ball_screens",
+      "drives",
+      22
+    ],
+    [
+      "handoffs",
+      "handoffs",
+      8
+    ],
+    [
+      "off_ball_screens",
+      "posts",
+      3
+    ],
+    [
+      "isolations",
+      "picks",
+      7
+    ],
+    [
+      "drives",
+      "picks",
+      19
+    ],
+    [
+      "drives",
+      "drives",
+      5
+    ],
+    [
+      "off_ball_screens",
+      "handoffs",
+      16
+    ],
+    [
+      "drives",
+      "handoffs",
+      2
+    ],
+    [
+      "off_ball_screens",
+      "isolations",
+      5
+    ],
+    [
+      "isolations",
+      "drives",
+      1
+    ],
+    [
+      "drives",
+      "posts",
+      4
+    ],
+    [
+      "posts",
+      "drives",
+      2
+    ],
+    [
+      "picks",
+      "posts",
+      4
+    ],
+    [
+      "picks",
+      "isolations",
+      7
+    ],
+    [
+      "isolations",
+      "handoffs",
+      2
+    ],
+    [
+      "posts",
+      "handoffs",
+      2
+    ],
+    [
+      "isolations",
+      "isolations",
+      2
+    ],
+    [
+      "drives",
+      "isolations",
+      1
+    ],
+    [
+      "handoffs",
+      "drives",
+      5
+    ],
+    [
+      "isolations",
+      "posts",
+      1
+    ],
+    [
+      "isolations",
+      "off_ball_screens",
+      1
+    ]
+  ],
+  "action_counts": {
+    "picks": 1520,
+    "handoffs": 417,
+    "off_ball_screens": 1073,
+    "drives": 656,
+    "isolations": 178,
+    "posts": 105
+  },
+  "initial_stats": {
+    "off_ball_screens": {
+      "n": 429,
+      "actual_points": 0.8694638694638694,
+      "expected_fg_points": 0.6755716851507554,
+      "games": 10
+    },
+    "picks": {
+      "n": 589,
+      "actual_points": 0.8556876061120543,
+      "expected_fg_points": 0.7114994184749642,
+      "games": 10
+    },
+    "drives": {
+      "n": 105,
+      "actual_points": 0.9142857142857143,
+      "expected_fg_points": 0.6331822511582147,
+      "games": 10
+    },
+    "handoffs": {
+      "n": 135,
+      "actual_points": 0.7333333333333333,
+      "expected_fg_points": 0.6755948844485813,
+      "games": 10
+    },
+    "posts": {
+      "n": 28,
+      "actual_points": 0.8571428571428571,
+      "expected_fg_points": 0.752794337272644,
+      "games": 8
+    },
+    "isolations": {
+      "n": 33,
+      "actual_points": 0.9696969696969697,
+      "expected_fg_points": 0.8313193839788436,
+      "games": 10
+    }
+  }
+}

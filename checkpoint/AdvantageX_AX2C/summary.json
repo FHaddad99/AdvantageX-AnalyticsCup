@@ -1,0 +1,335 @@
+{
+  "anchor_direct": 457,
+  "cells": {
+    "10:3": {
+      "directional_moving": {
+        "conflict": 70,
+        "full": 16,
+        "mean_matched": 1.7078870496592016
+      },
+      "directional_static": {
+        "conflict": 47,
+        "full": 6,
+        "mean_matched": 1.3583252190847128
+      },
+      "speed": {
+        "conflict": 106,
+        "full": 486,
+        "mean_matched": 4.18889970788705
+      }
+    },
+    "10:4": {
+      "directional_moving": {
+        "conflict": 85,
+        "full": 44,
+        "mean_matched": 2.157740993184031
+      },
+      "directional_static": {
+        "conflict": 49,
+        "full": 17,
+        "mean_matched": 1.741966893865628
+      },
+      "speed": {
+        "conflict": 113,
+        "full": 552,
+        "mean_matched": 4.329113924050633
+      }
+    },
+    "10:6": {
+      "directional_moving": {
+        "conflict": 104,
+        "full": 160,
+        "mean_matched": 3.0701071080817917
+      },
+      "directional_static": {
+        "conflict": 73,
+        "full": 105,
+        "mean_matched": 2.598831548198637
+      },
+      "speed": {
+        "conflict": 101,
+        "full": 673,
+        "mean_matched": 4.547224926971762
+      }
+    },
+    "10:8": {
+      "directional_moving": {
+        "conflict": 102,
+        "full": 354,
+        "mean_matched": 3.8003894839337877
+      },
+      "directional_static": {
+        "conflict": 88,
+        "full": 281,
+        "mean_matched": 3.3515092502434274
+      },
+      "speed": {
+        "conflict": 79,
+        "full": 770,
+        "mean_matched": 4.694255111976631
+      }
+    },
+    "20:3": {
+      "directional_moving": {
+        "conflict": 75,
+        "full": 559,
+        "mean_matched": 4.319376825705939
+      },
+      "directional_static": {
+        "conflict": 78,
+        "full": 301,
+        "mean_matched": 3.4186952288218113
+      },
+      "speed": {
+        "conflict": 46,
+        "full": 910,
+        "mean_matched": 4.878286270691334
+      }
+    },
+    "20:4": {
+      "directional_moving": {
+        "conflict": 71,
+        "full": 620,
+        "mean_matched": 4.445959104186953
+      },
+      "directional_static": {
+        "conflict": 84,
+        "full": 361,
+        "mean_matched": 3.614410905550146
+      },
+      "speed": {
+        "conflict": 38,
+        "full": 934,
+        "mean_matched": 4.903602726387536
+      }
+    },
+    "20:6": {
+      "directional_moving": {
+        "conflict": 68,
+        "full": 735,
+        "mean_matched": 4.626095423563778
+      },
+      "directional_static": {
+        "conflict": 86,
+        "full": 476,
+        "mean_matched": 3.9727361246348587
+      },
+      "speed": {
+        "conflict": 28,
+        "full": 962,
+        "mean_matched": 4.933787731256086
+      }
+    },
+    "20:8": {
+      "directional_moving": {
+        "conflict": 63,
+        "full": 811,
+        "mean_matched": 4.748782862706913
+      },
+      "directional_static": {
+        "conflict": 86,
+        "full": 580,
+        "mean_matched": 4.244401168451802
+      },
+      "speed": {
+        "conflict": 14,
+        "full": 985,
+        "mean_matched": 4.959104186952288
+      }
+    },
+    "25:3": {
+      "directional_moving": {
+        "conflict": 56,
+        "full": 824,
+        "mean_matched": 4.762414800389484
+      },
+      "directional_static": {
+        "conflict": 84,
+        "full": 532,
+        "mean_matched": 4.104186952288218
+      },
+      "speed": {
+        "conflict": 14,
+        "full": 985,
+        "mean_matched": 4.959104186952288
+      }
+    },
+    "25:4": {
+      "directional_moving": {
+        "conflict": 53,
+        "full": 863,
+        "mean_matched": 4.81110029211295
+      },
+      "directional_static": {
+        "conflict": 85,
+        "full": 579,
+        "mean_matched": 4.223953261927946
+      },
+      "speed": {
+        "conflict": 10,
+        "full": 995,
+        "mean_matched": 4.968841285296982
+      }
+    },
+    "25:6": {
+      "directional_moving": {
+        "conflict": 39,
+        "full": 907,
+        "mean_matched": 4.868549172346641
+      },
+      "directional_static": {
+        "conflict": 67,
+        "full": 670,
+        "mean_matched": 4.440116845180136
+      },
+      "speed": {
+        "conflict": 9,
+        "full": 1004,
+        "mean_matched": 4.977604673807205
+      }
+    },
+    "25:8": {
+      "directional_moving": {
+        "conflict": 28,
+        "full": 948,
+        "mean_matched": 4.917234664070107
+      },
+      "directional_static": {
+        "conflict": 62,
+        "full": 729,
+        "mean_matched": 4.594936708860759
+      },
+      "speed": {
+        "conflict": 5,
+        "full": 1016,
+        "mean_matched": 4.989289191820838
+      }
+    }
+  },
+  "direct": 413,
+  "drives": {
+    "False": {
+      "behind": 9,
+      "behind_1ft": 5,
+      "mean_distance": 6.406683321966597,
+      "mean_goal_side": 5.46702905646615,
+      "n": 481
+    },
+    "True": {
+      "behind": 36,
+      "behind_1ft": 20,
+      "mean_distance": 5.535853500362035,
+      "mean_goal_side": 2.1401329077738493,
+      "n": 139
+    }
+  },
+  "envelope": {
+    "10:False": {
+      "acc_inside": 663,
+      "both_inside": 663,
+      "close_pairs": 338,
+      "n": 665,
+      "retained_pairs": 338,
+      "speed_inside": 665
+    },
+    "10:True": {
+      "acc_inside": 1948,
+      "both_inside": 1948,
+      "close_pairs": 992,
+      "n": 1950,
+      "retained_pairs": 992,
+      "speed_inside": 1950
+    },
+    "20:False": {
+      "acc_inside": 1010,
+      "both_inside": 1010,
+      "close_pairs": 517,
+      "n": 1010,
+      "retained_pairs": 517,
+      "speed_inside": 1010
+    },
+    "20:True": {
+      "acc_inside": 1880,
+      "both_inside": 1880,
+      "close_pairs": 1022,
+      "n": 1880,
+      "retained_pairs": 1022,
+      "speed_inside": 1880
+    },
+    "25:False": {
+      "acc_inside": 1180,
+      "both_inside": 1180,
+      "close_pairs": 583,
+      "n": 1180,
+      "retained_pairs": 583,
+      "speed_inside": 1180
+    },
+    "25:True": {
+      "acc_inside": 1865,
+      "both_inside": 1865,
+      "close_pairs": 1017,
+      "n": 1865,
+      "retained_pairs": 1017,
+      "speed_inside": 1865
+    }
+  },
+  "event_excluded": {
+    "drive_detection": 37,
+    "drive_metadata": 3,
+    "pick_detection": 78
+  },
+  "excluded": {
+    "input": 1,
+    "past_boundary": 279
+  },
+  "goal_side": {
+    "3": {
+      "behind": 12,
+      "behind_1ft": 5,
+      "behind_and_losing_ground": 4,
+      "n": 64
+    },
+    "4": {
+      "behind": 14,
+      "behind_1ft": 7,
+      "behind_and_losing_ground": 6,
+      "n": 140
+    },
+    "6": {
+      "behind": 20,
+      "behind_1ft": 13,
+      "behind_and_losing_ground": 8,
+      "n": 338
+    },
+    "8": {
+      "behind": 25,
+      "behind_1ft": 18,
+      "behind_and_losing_ground": 12,
+      "n": 534
+    }
+  },
+  "n": 1027,
+  "obstruction": {
+    "1": 11,
+    "1.5": 16,
+    "2": 21
+  },
+  "picks": {
+    "all": {
+      "interior_2ft": 79,
+      "n": 1442
+    },
+    "over": {
+      "interior_2ft": 28,
+      "n": 955
+    },
+    "switch": {
+      "interior_2ft": 12,
+      "n": 203
+    },
+    "under": {
+      "interior_2ft": 39,
+      "n": 267
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+ "checks": [
+  {
+   "check": "prereg hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "unit count",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "M3 relative MSE vs M2_move (independent passes, sklearn)",
+   "ok": true,
+   "detail": "(np.float64(-0.16003706659816053), -0.16003706659816053)"
+  },
+  {
+   "check": "M3 games better",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "check": "keep decision follows rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "viewer pass values consistent with coefficients (60 passes)",
+   "ok": true,
+   "detail": "0"
+  }
+ ],
+ "passed": 6,
+ "total": 6
+}

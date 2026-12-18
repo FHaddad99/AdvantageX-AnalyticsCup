@@ -1,0 +1,26 @@
+{
+ "stage": "AX8D",
+ "written_utc": "2026-12-18T19:29:39Z",
+ "title": "Spacing and screen value added (Fadi request 19:26 UTC), half-court",
+ "base": "AX8C units, target, baseline M0 and kept movement model M1 (same AX6F states, HLGS held EP, AX7Z half-court scope, leave-one-game-out).",
+ "part_A_spacing": {
+  "player_state_functions": {"s4": "spacing: distance (ft) to the nearest teammate, capped at 25", "s5": "beyond the arc: 1 if distance to rim > 22.15 ft else 0"},
+  "M2_move": "M1 + for each role (handler, off-ball) the summed 1 s change in s4 and s5 (4 features); credits each attacker for spacing moves",
+  "M2_level": "M1 + team spacing levels at t: mean s4 of the four off-ball attackers, count of off-ball attackers beyond the arc, convex-hull area of the five attackers (3 features)",
+  "keep_rule": "each block kept if it lowers held-out MSE versus M1 with the 95% whole-game bootstrap interval (2,000 draws, seed 62051) of the relative change entirely below 0 and in at least 7 of 10 games",
+  "display": "if M2_move is kept, viewer value added uses M2_move coefficients (movement + spacing); if only M2_level is kept, it is reported as team context, not credited to players; if neither, the viewer keeps AX8C"
+ },
+ "part_B_screens": {
+  "events": "SkillCorner picks, off_ball_screens and handoffs in half-court chances. User = ballhandler / cutter / receiver; screener = screenerId / screenerId / setterId (aliases canonicalised). Anchor t = AX6F state in the same chance nearest the event frame (within 5 frames); end = state at t + 50 frames (2 s, within 5 frames). User and screener must both be among the five attackers and differ.",
+  "space_gain": "gain = user's distance to nearest defender at t+2 s minus at t (ft)",
+  "expected_gain": "leave-one-game-out OLS of gain on: event type (3), user's defender coverage label (provider bhrDefType / cutterDefType / receiverDefType; categories with >=30 events, rest pooled), user space at t, user distance to rim at t, shot clock at t",
+  "effectiveness": "eff = gain - expected_gain (held-out)",
+  "H_S1_value": "does eff explain y2 = EP(t+2 s) - EP(t) beyond baseline B2 (19 AX6F features + EP(t))? LOGO; S0 = B2, S1 = B2 + eff; same keep rule (seed 62052)",
+  "H_S2_screener": "is the extra space down to the screener's execution? contact = minimum distance (ft) between the screener and the user's defender (provider DefId slot, else the user's nearest defender at t) over states within 0.4 s of t. LOGO; eff ~ 1 versus eff ~ contact; same keep rule (seed 62053)",
+  "display": "if H_S1 kept: each screen in the viewer feed shows the user's space gained versus expected (ft) and its EP equivalent (H_S1 coefficient x eff). If H_S2 is also kept the screen is credited to the screener as screen value; if not, it is labelled space created for the user, not credited to the screener. Screen value is shown separately and never added to the movement value lines (no double counting with the user's own-space credit).",
+  "per_player": "screener reliability is not tested: most screeners appear in one game (AX7X gate); no screener ratings"
+ },
+ "stop_rule": "anything that fails its keep rule is not shown as model output",
+ "not_claimed": "not causal; not ratings; ten games",
+ "limits": "provider event frames are detection times; 2 s window may include the next action"
+}

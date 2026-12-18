@@ -1,0 +1,25 @@
+{
+ "stage": "AX7B",
+ "written_utc": "2026-12-18T07:56:38Z",
+ "title": "Possession-horizon advantage and physical breakpoints (bend but not break, take 2)",
+ "motivation": ["AX7A found no thresholds using near-term (3 s) EP and a chance-level stop label.", "DATA_AUDIT.md D1: 477 of 1,302 zero-point chances did not end the possession, so the chance label misclassified stops.", "A calibrated probability of scoring cannot have a breakpoint against its own outcome: P(stop | A=a) = 1-a by construction. Thresholds must therefore be sought on physical advantage dimensions, with the calibrated model used as the continuous curve."],
+ "states": "AX6F authenticated state set (55,013 usable 5 Hz states, 10 games).",
+ "outcome": "stop = the possession scores 0 points from the current chance onward (current chance plus later chances of the same possession).",
+ "part_A_curve": {
+   "models": {"B0": "training base rate", "B1": "logistic on HLGS held near-term EP (the AX7A ruler, recalibrated to the possession outcome)", "B2": "HistGradientBoostingClassifier(max_iter=200, learning_rate=0.05, max_leaf_nodes=15, min_samples_leaf=200, l2_regularization=1.0, early_stopping=False, random_state=62031) on the 19 AX5B state features + seconds elapsed in chance + chance startType one-hot (DEFOB, FGDRB, FGORB, FTDRB, FTORB, JMP, TO, FTM, FGM)"},
+   "evaluation": "leave-one-game-out (10) and forward (games with >=3 earlier games); per-state log loss; whole-game bootstrap 10,000 draws seed 62031",
+   "tier1": "B2 beats B1 in >= 7 of 10 held-out games",
+   "tier2_promote": "B2-B1 held interval below 0 and forward mean difference below 0; calibration slope of B2 held logit within [0.8, 1.2]",
+   "stop_rule": "if not promoted, the viewer curve uses B1 and no new advantage model is claimed"
+ },
+ "part_B_breakpoints": {
+   "dimensions": {"P1_separation": "ball-carrier distance to nearest defender, ft (AX5B access[0], X column 11)", "P2_goalside_margin": "primary defender position along the carrier-rim axis relative to the carrier, ft; negative = defender beaten (access[2], X column 13)", "P3_open_teammate": "largest teammate distance to nearest defender, ft (access[5], X column 16)"},
+   "model_family": "identical to AX7A: 200 global quantile cells per dimension; M0 linear logit, M1 three-segment hinge (grid 5th-95th pct step 2.5, >= 10 apart), M2 cubic B-spline 4 quantile knots ridge 1; outcome = stop as defined above; for P2 the advantage axis is -margin so that larger = more offensive advantage",
+   "tier1_per_dimension": "(i) M1-M0 held LOGO interval below 0, (ii) M1-M2 upper bound < .001, (iv) middle slope steeper (more negative) than both outer slopes",
+   "tier2_only_for_tier1_survivors": "(iii) knot bootstrap (2,000 whole-game draws) k1 and k2 95% intervals do not overlap; forward M1-M0 mean below 0",
+   "claim": "a dimension gets an optimum and breakpoint only if all five pass; no multiplicity relief is taken (all five must pass for each)",
+   "stop_rule": "if no dimension passes, report the smooth curves and claim no universal thresholds"
+ },
+ "sensitivities": {"S1": "AX7A near-term EP ruler re-tested with the corrected possession outcome (separates the label fix from the ruler change)", "S2": "Part B without states in the last 1 s of each chance"},
+ "limits": "Ten games; within-possession states share one outcome, so all intervals resample whole games. Associational, not causal."
+}

@@ -1,0 +1,42 @@
+{
+ "stage": "AX6Q",
+ "title": "Secondary-action suppression: controlled test, safety-net creators, value for net rating, defensive traits",
+ "written_before_results": "2026-12-18T06:52Z",
+ "inputs": "AX6P primaries (same definitions: primary, 2 s stifle window, secondary within (f0, f0+125]) rebuilt by the AX6P code; AX5B states (positions, velocities, effective shot clock); HLGS forward and held EP; possessions and chances (points, teams) from the 10-game dynamic events; player season aggregates (shots, drives) from the same zip. No refit of any model.",
+ "analyses": {"forward": "7 forward games, O0 triggers, HLGS forward EP (primary)", "held": "10 games, AX6J held causal triggers, HLGS held EP (confirmation)"},
+ "bootstrap": "whole-game bootstrap, 10,000 draws, seed 62031, refitting any regression in each draw; permutation tests within game, 10,000 permutations, seed 62031",
+ "H1_gap_controlled": {
+  "population": "primaries (stifled or gaining) whose first secondary action has states at fS and fS+50",
+  "model": "OLS: secondary gain ~ stifled + effective shot clock at fS + seconds since chance start at fS + secondary family dummies",
+  "rule": "Confirmed if the stifled coefficient's 95% interval lies below 0 in forward AND in held"
+ },
+ "H2_safety_net": {
+  "creator_trait": "Season self-creation of each player: off-dribble field-goal points per game played (shots aggregates od_total_points / games_played; season context, includes these games). Lineup creator = max over the 5 offensive players on court at the stifle state, standardised over all primaries in the analysis.",
+  "outcome": "r = y - EP at the stifle (or 2 s) state: realised minus expected near-term value (positive = offence beats the model)",
+  "model": "OLS: r ~ creator + stifled + creator x stifled",
+  "rule": "Safety-net effect detected if the creator x stifled interaction 95% interval lies above 0 in forward (Holm across H2-H4 primary tests at 0.05 using bootstrap p) and has the same sign in held",
+  "sensitivity": "creator = isolation drives per game x points per drive (drives aggregates); descriptive list of post-stifle shooters, exploratory only"
+ },
+ "H3_offence_net_rating": {
+  "measure": "Offensive post-stifle efficiency per team-game = mean r over that offence's stifled primaries",
+  "net_rating": "Team-game net rating = 100 x (points scored / own possessions - points allowed / opponent possessions) from the possessions table",
+  "test": "Spearman correlation across team-games; p by permutation of the efficiency values across team-games (10,000, seed 62031)",
+  "rule": "Associated if p < 0.05 (Holm with H2, H4) in forward, same sign in held",
+  "caveat": "Only 14 (forward) or 20 (held) team-games; points after stifles are part of net rating, so association is partly mechanical"
+ },
+ "H4_multi_suppression_value": {
+  "definition": "Among stifled primaries with a measurable secondary gain: multi-suppressed = secondary gain <= 0 (the second action was stifled too)",
+  "chance_value": "Difference in chance points (ptsScored) between multi-suppressed and secondary-gained chances, whole-game bootstrap",
+  "translation": "Points per 100 possessions implied by +10 percentage points of multi-suppression rate = 0.10 x (stifled-with-secondary chances per 100 possessions) x chance-points difference; reported with its bootstrap interval",
+  "team_test": "Spearman across team-games between defensive multi-suppression rate and points allowed per 100 possessions; permutation p",
+  "rule": "Chance-level value confirmed if the points-difference interval lies below 0 in forward (Holm with H2, H3) and same sign in held"
+ },
+ "H5_defensive_traits": {
+  "traits_at_stifle_state": ["tightness: mean distance (ft) from each defender to his min-cost assigned attacker", "ball pressure: distance (ft) from the nearest defender to the ball carrier", "paint protection: mean defender distance (ft) to the rim", "activity: mean defender speed (ft/s)"],
+  "outcome": "secondary gain after stifled primaries (population of H1 restricted to stifled)",
+  "model": "Four separate OLS slopes on the standardised trait, whole-game bootstrap p, Holm across the four",
+  "rule": "A trait is associated with suppression if Holm-adjusted p < 0.05 in forward and the held slope has the same sign. Associations, not causal effects."
+ },
+ "stop_rule": "One round. No new outcomes, traits or windows after results; nulls are reported. Exploratory lists are labelled as such.",
+ "scope_limits": "Season aggregates are player-season totals with no game results or opponent data, so no season-level net rating or win-loss link is possible without external data (not allowed). Ten games give 20 team-games and 10 results: win-loss effects are not estimable; value is reported in points per 100 possessions."
+}

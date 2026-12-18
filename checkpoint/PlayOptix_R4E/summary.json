@@ -1,0 +1,49 @@
+{
+  "anchors": {
+    "n": 1511,
+    "pick_within_4s": 623
+  },
+  "classes": [
+    "over|show",
+    "over|soft",
+    "switch|switch",
+    "under|soft",
+    "under|show",
+    "other"
+  ],
+  "counts": [
+    482,
+    474,
+    208,
+    159,
+    107,
+    24
+  ],
+  "models": {
+    "adaptive": {
+      "baseline_brier": 0.7504448159588164,
+      "conditional_rmse": 0.5237880804395512,
+      "coverage_brier": 0.7060990952808603,
+      "coverage_only_rmse": 0.5180929355341041,
+      "direct_rmse": 0.5238023726012738,
+      "mean_rmse": 0.5181264354704145
+    },
+    "geometry": {
+      "baseline_brier": 0.7504448159588164,
+      "conditional_rmse": 0.5194214269703095,
+      "coverage_brier": 0.7188847706995916,
+      "coverage_only_rmse": 0.5181938784223201,
+      "direct_rmse": 0.5194190675486392,
+      "mean_rmse": 0.5181264354704145
+    }
+  },
+  "n": 1454,
+  "snapshot_status": {
+    "invalid_geometry": 7,
+    "ok": 1454,
+    "outside_or_not_before_action": 4
+  },
+  "source_picks": 1465,
+  "target_n": 1443,
+  "unique_chances": 1042
+}

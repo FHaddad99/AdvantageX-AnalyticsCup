@@ -1,0 +1,12 @@
+{
+  "aggregate_rows": 40,
+  "grid_configs": 36,
+  "grid_rows": 756,
+  "independent_policy_reapplications": 102,
+  "pair_states": 1773200,
+  "saved_triggers": 19392,
+  "scope": "Authenticated AX6J scores; independent causal emission reapplication, preceding-game policy selection, identity, timing, one-to-one and concurrent/sequence metrics. Other grid results reproduced by isolated rerun. No independent video.",
+  "selections": 21,
+  "states": 88660,
+  "status": "PASS"
+}

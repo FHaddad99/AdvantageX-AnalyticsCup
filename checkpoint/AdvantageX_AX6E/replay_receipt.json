@@ -1,0 +1,15 @@
+{
+  "candidate_archive_sha256": "b982edefbc6431434344d663329cdcb850282e39bd61c4853e9cb3138c85e53a",
+  "candidate_manifest_files": 291,
+  "exact_outputs": {
+    "acceptance.json": "fea095ececb2d97ad4aee18e42c60125cd35b43b55e9c1ee2c294fc4e1287e54",
+    "fit_receipts.json": "4b1d6bc42c992dbd2c1bdaa934ebe7ef4f1824291cb0381fda7e0760066d1bab",
+    "masks.npy.gz": "9d011d52c7aa2423c7fd6aa13f28f25daf4a66a497b045e71a3752437850bfdc",
+    "predictions.npy.gz": "90080df0db63291d2c1a8fab4e90ab367e981eacd70dcd55996febcb553022e4",
+    "profiles.jsonl.gz": "9ce7b31091c3f56d1ba7e82ed8c263ca1b004080e9a33895d583d260a3b5fc3a",
+    "summary.json": "821ded15e1c736d48c606adc4564869908adf1c691ffce01131fd9cb0526d718"
+  },
+  "immutable_source_sha256": "58147c8849cde2ec2fca6f518f22d8cb09b7286c07bcdf4ebd569725a52e4534",
+  "scope": "AX6E build and independent validation from freshly extracted candidate; prior stages authenticated, not rerun.",
+  "status": "PASS"
+}

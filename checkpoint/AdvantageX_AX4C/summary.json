@@ -1,0 +1,76 @@
+{
+  "audit": {
+    "missing_endpoint": 12,
+    "next_sequences": 1226,
+    "no_common": 48,
+    "rebound_start_sequences": 20,
+    "rebound_start_shots": 8,
+    "rebound_start_windows": 57,
+    "unique_shots": 239,
+    "windows": 2380
+  },
+  "chance_start_types": {
+    "DEFOB": 549,
+    "FGDRB": 462,
+    "FGM": 487,
+    "FGORB": 180,
+    "FTDRB": 44,
+    "FTM": 172,
+    "FTORB": 7,
+    "JMP": 11,
+    "TO": 143
+  },
+  "models": {
+    "all": {
+      "combined": {
+        "mae": 0.24401911590622652,
+        "rmse": 0.3198665153548807
+      },
+      "conditional": {
+        "mae": 0.24800983764952272,
+        "rmse": 0.32097564204855783
+      },
+      "context": {
+        "mae": 0.2457572340085845,
+        "rmse": 0.31876816034181377
+      },
+      "games": 10,
+      "geometry": {
+        "mae": 0.24130735476067625,
+        "rmse": 0.3171759794810006
+      },
+      "n": 179,
+      "rim_weighted": {
+        "mae": 0.24756942070560867,
+        "rmse": 0.32046858402257355
+      }
+    },
+    "non_rebound_nonoverlap": {
+      "combined": {
+        "mae": 0.20127372047631983,
+        "rmse": 0.2562415692735256
+      },
+      "conditional": {
+        "mae": 0.21153588075064125,
+        "rmse": 0.26508984526665
+      },
+      "context": {
+        "mae": 0.21234370902518152,
+        "rmse": 0.26384812836236365
+      },
+      "games": 10,
+      "geometry": {
+        "mae": 0.19956766668546652,
+        "rmse": 0.25538313002187796
+      },
+      "n": 137,
+      "rim_weighted": {
+        "mae": 0.2109813203338388,
+        "rmse": 0.2649627369914716
+      }
+    }
+  },
+  "qualified": 179,
+  "rebound_qualified": 8,
+  "receiver_qualified": 162
+}

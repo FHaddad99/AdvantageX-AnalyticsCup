@@ -1,0 +1,537 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.ax{max-width:1080px;margin:0 auto;font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.ax h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0 0 var(--cds-gap-sm)}
+.ax h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-xl) 0 var(--cds-gap-sm)}
+.ax h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.ax p,.ax li{line-height:1.55}
+.ax .muted{color:var(--color-fg-muted)}
+.ax .cap{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ax .lede{font-size:var(--cds-font-size-heading);line-height:1.45;max-width:62ch}
+.ax .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.ax .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md);margin:var(--cds-gap-lg) 0}
+.ax .tile .v{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.ax .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--cds-gap-md)}
+.ax .chart{position:relative;min-height:300px}
+.ax .chart svg{display:block;width:100%;overflow:visible}
+.ax .chart text{font-size:var(--cds-font-size-caption);fill:var(--cds-text-secondary)}
+.ax .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 8px;font-size:var(--cds-font-size-caption);line-height:1.4;white-space:nowrap;z-index:2}
+.ax .legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:var(--cds-gap-xs) 0}
+.ax .sw{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-2px}
+.ax .sw.hollow{background:transparent!important;border:2px solid}
+.ax .bar{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-gap-sm);margin-bottom:var(--cds-gap-sm)}
+.ax .tablewrap{overflow-x:auto}
+.ax table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:var(--cds-font-size-body)}
+.ax th,.ax td{padding:6px 10px;border-bottom:1px solid var(--color-border-line);text-align:right}
+.ax th:first-child,.ax td:first-child{text-align:left}
+.ax th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted)}
+.ax .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:var(--cds-font-size-caption);border:1px solid var(--color-border-line)}
+.ax .ok{color:var(--color-ok)}.ax .bad{color:var(--color-bad)}.ax .warn{color:var(--color-warn)}
+.ax ol.steps{padding-left:1.2em}.ax ol.steps li{margin-bottom:var(--cds-gap-sm)}
+.ax .road{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--cds-gap-md)}
+.ax .road .when{font-size:var(--cds-font-size-caption);text-transform:uppercase;letter-spacing:.04em;color:var(--color-fg-muted)}
+.ax details{margin-top:var(--cds-gap-xl)}
+.ax summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.ax .alert{border-left:4px solid var(--color-warn)}
+</style><style>
+.ax .vx-plays{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.ax .vx-btn{font:inherit;font-size:var(--cds-font-size-caption);padding:4px 10px;border-radius:999px;border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg);cursor:pointer}
+.ax .vx-btn.on{border-color:var(--color-fg);font-weight:600}
+.ax .vx-ctrl{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.ax .vx-ctrl input[type=range]{flex:1;min-width:140px}
+.ax .vx-ctrl select{font:inherit;font-size:var(--cds-font-size-caption)}
+.ax .vx-court{width:100%}
+.ax .vx-flag{color:var(--color-warn)}
+</style>
+<style>
+.ax .vx-sb{display:flex;align-items:center;justify-content:center;gap:12px;background:#111;color:#fff;border-radius:8px;padding:6px 12px;margin-bottom:6px;font-variant-numeric:tabular-nums;flex-wrap:wrap}.ax .vx-sb .tm{font-size:12px;opacity:.85;max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ax .vx-sb .sc{font-size:20px;font-weight:800;letter-spacing:.02em}.ax .vx-sb .pd{font-size:12px;border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:1px 6px}.ax .vx-sb .gc{font-size:18px;font-weight:700;color:#ffb020;min-width:58px;text-align:center}.ax .vx-sb small{flex-basis:100%;text-align:center;font-size:10px;opacity:.6;margin-top:-2px}
+.ax .vx-advstrip{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:2px 0 8px;font-size:12px}.ax .vx-slab{font-weight:600;margin-right:2px}.ax .vx-wchip{border:1px solid var(--color-border-line);background:transparent;color:var(--color-fg);border-radius:999px;padding:2px 10px;cursor:pointer;font-size:12px}.ax .vx-wchip span{color:var(--color-fg-muted)}.ax .vx-wchip.now{border-color:var(--color-warn);box-shadow:inset 0 0 0 1px var(--color-warn)}.ax .vx-wend{margin-left:auto}
+.ax .vx-bdpanel .vx-bdcard{box-shadow:none;max-height:none;width:auto;margin-top:4px;padding:12px 14px}.ax .vx-bdpanel .vx-bdhd .cap{margin-right:auto}.ax .vx-bdpanel .vx-bdhd b{flex:0 1 auto}.ax .vx-bdpanel .vx-bdtot .n{font-size:24px}.ax .vx-bdpanel .vx-bdrow{grid-template-columns:150px 1fr 56px 34px}
+.ax .vx-pchips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 6px}.ax .vx-pchip{display:flex;align-items:center;gap:6px;border:1px solid var(--color-border-line);background:transparent;color:var(--color-fg);border-radius:999px;padding:3px 10px;cursor:pointer;font-size:12px}.ax .vx-pchip.on{border-color:var(--color-fg);box-shadow:inset 0 0 0 1px var(--color-fg);font-weight:600}
+.ax .vx-bd{position:fixed;inset:0;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.ax .vx-bdcard{background:var(--color-panel,#fff);color:var(--color-fg);border:1px solid var(--color-border-line);border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.25);width:min(640px,100%);max-height:92vh;overflow:auto;padding:16px 18px}
+.ax .vx-bdhd{display:flex;align-items:center;gap:8px;font-size:16px}.ax .vx-bdhd b{flex:1}.ax .vx-bdsw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.ax .vx-bdnav,.ax .vx-bdx{border:1px solid var(--color-border-line);background:transparent;color:var(--color-fg);border-radius:6px;width:28px;height:28px;cursor:pointer;font-size:16px;line-height:1}
+.ax .vx-bdtabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 8px}.ax .vx-bdtab{border:1px solid var(--color-border-line);background:transparent;color:var(--color-fg);border-radius:8px;padding:4px 10px;cursor:pointer;text-align:left;display:flex;flex-direction:column;font-size:12px}
+.ax .vx-bdtab small{color:var(--color-fg-muted);font-size:11px}.ax .vx-bdtab.on{border-color:var(--color-fg);box-shadow:inset 0 0 0 1px var(--color-fg);font-weight:600}
+.ax .vx-bdtot{margin:6px 0 4px}.ax .vx-bdtot .n{font-size:28px;font-weight:700;font-variant-numeric:tabular-nums}
+.ax .vx-bdeq{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:4px 0 12px;font-size:12.5px}.ax .vx-bdeq .op{color:var(--color-fg-muted);font-weight:700}
+.ax .vx-bdeq .chip{border-radius:999px;padding:2px 9px;font-variant-numeric:tabular-nums}.ax .vx-bdeq .pos{background:rgba(43,138,62,.14);color:#2b8a3e}.ax .vx-bdeq .neg{background:rgba(198,40,40,.12);color:#c62828}.ax .vx-bdeq .tot{border:1px solid var(--color-fg);font-weight:700}
+.ax .vx-bdrow{display:grid;grid-template-columns:190px 1fr 60px 38px;align-items:center;gap:10px;padding:6px 0;border-top:1px solid var(--color-border-line)}.ax .vx-bdrow.zero{opacity:.5}
+.ax .vx-bdrow .lb{display:flex;flex-direction:column}.ax .vx-bdrow .lb small{color:var(--color-fg-muted);font-size:11px;line-height:1.25}
+.ax .vx-bdrow .tr{position:relative;height:14px;background:var(--cds-chart-grid);border-radius:7px}.ax .vx-bdrow .tr .mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--color-fg-muted)}
+.ax .vx-bdrow .tr .f{position:absolute;top:0;bottom:0;border-radius:7px}.ax .vx-bdrow .tr .f.neg{background:#c62828;opacity:.75}
+.ax .vx-bdrow .vv{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}.ax .vx-bdrow .sh{text-align:right;color:var(--color-fg-muted);font-size:12px;font-variant-numeric:tabular-nums}
+.ax .vx-bdft{margin-top:10px}.ax table tbody tr.sel{box-shadow:inset 3px 0 0 var(--color-fg);font-weight:600}
+@media (max-width:560px){.ax .vx-bdrow{grid-template-columns:120px 1fr 52px}.ax .vx-bdrow .sh{display:none}}
+.ax .vx-more{margin:4px 0 8px}
+.ax .vx-more summary{cursor:pointer;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ax .vx-more p{font-size:var(--cds-font-size-caption);max-width:70ch}
+.ax header .lede{margin-bottom:2px}
+.ax .vx-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0}
+.ax .vx-tile{border:1px solid var(--color-border-line);border-radius:8px;padding:6px 10px;background:var(--color-panel)}
+.ax .vx-tile.hot{border-color:var(--color-warn);box-shadow:inset 3px 0 0 var(--color-warn)}
+.ax .vx-val{font-size:1.15em;font-weight:600;font-variant-numeric:tabular-nums}
+.ax table tbody tr:hover{background:var(--cds-chart-grid)}
+.ax .vx-lineup ul{list-style:none;margin:4px 0 12px;padding:0}
+.ax .vx-lineup li{display:flex;align-items:center;gap:8px;padding:3px 6px;border-radius:6px;font-size:var(--cds-font-size-caption)}
+.ax .vx-lineup li.hb .vx-num{box-shadow:0 0 0 2px var(--color-panel),0 0 0 4px var(--color-fg)}.ax .vx-lineup li.sel{outline:2px solid var(--selc);background:color-mix(in srgb,var(--selc) 18%,transparent);font-weight:600}
+.ax .vx-num{display:inline-block;min-width:24px;text-align:center;border-radius:999px;color:#fff;font-weight:700;font-variant-numeric:tabular-nums;padding:1px 4px}
+.ax .vx-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.ax .vx-team{margin-top:4px}
+.ax .vx-lineup li .vx-nm{flex:1;min-width:0}
+.ax .vx-vabar{position:relative;display:inline-block;width:44px;height:8px;background:var(--cds-chart-grid);border-radius:4px;overflow:hidden}
+.ax .vx-vabar i{position:absolute;top:0;bottom:0;width:0}
+.ax .vx-va{min-width:40px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.ax .vx-pc{display:inline-block;width:8px;height:8px;border-radius:2px}
+.ax .vx-tag{font-size:var(--cds-font-size-caption);font-weight:500;border:1px solid var(--color-border-line);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.ax .vx-split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:760px){.ax .vx-split{grid-template-columns:1fr}}
+.ax .vx-lineup{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ax .vx-tiles-sm{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:0}
+.ax .vx-split{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.ax .vx-tiles-sm .vx-val{font-size:1em}
+.ax .vx-result{display:flex;align-items:baseline;gap:10px;min-height:38px;padding:6px 12px;border-radius:8px;color:#fff;visibility:hidden;margin-bottom:6px}
+.ax .vx-result.show{visibility:visible}
+.ax .vx-result b{font-size:1.4em;letter-spacing:.02em}
+.ax .vx-result{flex-wrap:wrap}
+.ax .vx-result span{font-size:var(--cds-font-size-caption)}
+.ax .vx-result i{flex-basis:100%;font-style:normal;font-size:var(--cds-font-size-caption);opacity:.95}
+.ax .vx-feed{list-style:none;margin:4px 0 10px;padding:0;max-height:260px;overflow:auto}
+.ax .vx-feed li{display:flex;flex-wrap:wrap;opacity:.6;gap:8px;padding:3px 6px;border-bottom:1px solid var(--color-border-line);font-size:var(--cds-font-size-caption);cursor:pointer}
+.ax .vx-feed li.past{opacity:1}
+.ax .vx-feed li.now{background:var(--cds-chart-grid)}
+.ax .vx-feed li .res{margin-left:auto}
+.ax .vx-spoil{display:inline-flex;align-items:center;gap:4px;cursor:pointer}
+.ax .vx-feed li b{min-width:92px}
+.ax .vx-feed li .cap{min-width:40px}
+</style>
+<div class="ax">
+<header id="top">
+<p class="cap">AdvantageX · SkillCorner × PySport Analytics Cup 2.0 (basketball) · Stage AX8B · 18 Dec 2026</p>
+<h1>Watch the offence create an advantage and the defence take it back</h1>
+<p class="lede">Half-court sets from SkillCorner tracking. The space bar plays or pauses.</p>
+<details class="vx-more"><summary>Learn more</summary><p>A pure analytics tool for half-court sets. Our advantage measures come straight from SkillCorner player and ball positions. The one model of ours, value added, credits each attacker for how their movement, spacing, dribbling and passing shifted the team's advantage, and it was tested on unseen games. There are no player or team ratings. SkillCorner's own markings sit beside them: shot quality, contest level, nearest defender at the shot, and the actions it detects (picks and their coverage, handoffs, off-ball screens, drives and blow-bys, isolations, post-ups, closeouts). Pick a game and a possession and press play. Press the space bar at any time to play or pause. Play slows down around each shot. The result appears when the ball reaches the rim, or from the start if you tick “Show shot results from the start”. The court is shown head-on, with the basket at the top and the offence attacking up the screen, the way players see it. It shows the ten players and the ball every 0.2 seconds. The chart beside it shows the whole possession, with a cursor that follows the play: how much space the ball handler has, whether the nearest defender is still goal-side, and how open the best teammate is. Shaded bands mark the moments the offence held an advantage, and they end when the defence recovers or the ball moves.</p></details>
+</header>
+<section id="viewer-sec">
+<div class="card" id="viewer-card" data-embeddable>
+<div class="vx-ctrl"><label class="cap" for="vx-game">Game</label><span data-draw="gamesel" data-source="plays"></span></div>
+<div class="vx-plays" data-draw="playbtns" data-source="plays"></div>
+<p class="cap" data-draw="playinfo" data-source="plays"></p>
+<div class="vx-advstrip" data-draw="advstrip" data-source="plays states"></div>
+<div class="vx-ctrl" data-draw="controls" data-source="states"></div>
+<div class="vx-split">
+<div class="vx-left">
+<div class="vx-sb" data-draw="scoreboard" data-source="plays states"></div>
+<div class="vx-result" aria-live="polite"><b></b><span></span><i></i></div>
+<div class="vx-court" data-draw="court" data-source="states plays"></div>
+<div class="legend"><span><span class="sw" data-sw="0"></span>Offence</span><span><span class="sw" data-sw="1"></span>Defence</span><span>Numbers: jerseys</span><span>Dashed halo, “MOST OPEN”: most open teammate</span><span>Shot clock above the basket (red at 5 s and under)</span><span>Small dark dot: ball</span><span>Ring: ball handler, joined to the nearest defender</span></div>
+<div class="vx-lineup" data-draw="lineup" data-source="plays va"></div>
+<div class="vx-bdpanel" data-draw="bdpanel" data-source="states plays va"></div>
+</div>
+<div class="vx-right">
+<div class="vx-tiles vx-tiles-sm" data-draw="readout" data-source="states plays"></div>
+<h3>Value added by each attacker, last second <span class="vx-tag">model, tested on unseen games</span> <span class="vx-tag">click a name for its breakdown</span></h3>
+<div class="chart" data-draw="vachart" data-source="states plays va" style="min-height:230px"></div>
+<details class="vx-more"><summary>How to read this chart</summary><p class="cap">The lineup shows each attacker’s net value for the whole possession (it does not change during playback). Click a player’s name or value here, their name in the lineup, or their dot on the court to select them: their row is highlighted in their colour everywhere, and the panel under the lineup shows their breakdown: how much came from getting open, moving toward the rim, space beyond the arc, spacing, dribbling and passing, for the last second, any advantage window or the whole possession. Click an advantage window under the game picker to open the panel on it. One row per attacker in their colour. The number on the right is how much that player moved the team's scoring chance over the last second (expected points), the highlighted row is the selected player, and ▲ marks the player adding the most right now. Area above a row's line adds value; red below takes it away. Ticks mark that player's dribbles. Credit comes from movement, spacing, dribbling and passes (each pass to the passer). On unseen games this explains 58% of second-to-second change in the advantage line, against 13% for the situation alone. Not causal and not a rating.</p></details>
+<h3>Where the value comes from, one player at a time <span class="vx-tag">same model, split into its parts</span></h3>
+<div class="chart" data-draw="partschart" data-source="states plays va" style="min-height:270px"></div>
+<details class="vx-more"><summary>How to read this chart</summary><p class="cap">Pick an attacker. Each row is one part of their value added over the last second, measured every 0.2 s through the whole possession: getting open, moving toward the rim, space beyond the arc, spacing, dribbling and passing. The six rows add up exactly to that player’s row in the chart above. Area above a line adds value; red below takes it away. The number on the right is the part’s value right now, and the highlighted row is the part doing the most. Dashed lines mark shots. Hover for values, click to jump there. It follows the selected player.</p></details>
+<h3>SkillCorner markings for the whole possession</h3>
+<div data-draw="feed" data-source="plays"></div>
+<details class="vx-more"><summary>About the markings</summary><p class="cap">Labels along the top of the value chart: SkillCorner's action markings (hover for details, click to jump there). Shots: a dotted line at the release, then a green (made) or red (missed) line when the ball reaches the rim. Short ticks along the bottom: passes. Advantage windows (the table below): an advantage starts at 9 ft of separation between the ball handler and the nearest defender (top 10% of half-court moments) or a goal-side margin of 0.45 ft (bottom 10%), and ends when the defence recovers or the ball moves.</p></details>
+</div>
+</div>
+</div>
+</section>
+<section id="context">
+<h2>Across all 60 possessions</h2>
+<div class="vx-tiles" data-draw="overall" data-source="plays"></div>
+<p class="cap">League context from the full half-court data (validated in AX7E, AX7V and AX7Z): when the ball handler gets 9 ft of space, half of it is gone in about 1.2 seconds. When the nearest defender is beaten, half of the lost ground is back in about 1.6 seconds.</p>
+</section>
+<section id="how">
+<h2>How to read it</h2>
+<ul>
+<li><b>Separation</b> is the distance from the ball handler to the closest defender. Rising means the offence is creating space. Falling means the defence is closing it.</li>
+<li><b>Goal-side margin</b> compares how far the ball handler and that defender are from the rim. Positive means the defender is between the ball and the basket. Near zero or negative means the defender has been beaten.</li>
+<li><b>Most open teammate</b> shows whether the defence has left someone else free while it deals with the ball.</li>
+<li><b>Advantage windows</b> start when a measure crosses its line for two samples in a row (0.4 s) with the same ball handler. They end when the defence pushes it back across the line (recovered), when the ball leaves the handler (pass, shot or loose ball), or when the possession ends.</li>
+</ul>
+</section>
+<section id="scope">
+<h2>What this tool does and doesn't claim</h2>
+<ul>
+<li><b>Shows:</b> measured positions and distances, and when an advantage started and ended. These can be checked by eye against the animation. SkillCorner's own fields are shown as delivered and labelled as theirs.</li>
+<li><b>Shot quality</b> is SkillCorner's 0–100 score for each attempt. In these games it behaves like the chance the shot goes in (AX7C). SkillCorner publishes no possession-value or EPV field for basketball, so none is shown.</li>
+<li><b>Value added</b> (AX8C movement, AX8D spacing, AX8F passing, AX8G dribbling) is the one model of ours in the tool. For each attacker it credits the change in the team's expected points over the last second that their own movement accounts for (space from their defender, getting closer to the rim, spacing), plus the value of each pass they make (from the passer's position at release to the receiver's at the catch) and an extra term for ground gained toward the rim on the dribble. Fitted with the situation held fixed and checked on unseen games: 13% of second-to-second change explained by the situation alone, 49% with movement, 57% with passing, 58% with dribbling (each step better in all ten games). Across 6,759 dribbles, the handler's movement gains about 0.02 expected points per dribble on the first two of a touch, 0.08 on dribbles three to nine, and 0.05 from the tenth on. Screen value was tested and did not pass; shots are not scored (no like-for-like baseline). A description of the play, not causal, and not a rating.</li><li><b>Inside-out</b> (AX8H): a three is tagged inside-out when the ball was touched in the paint or at the rim in the 6 seconds before it. In these games such threes had higher SkillCorner shot quality (+3.2 points, interval +2.1 to +4.4) and the nearest defender was 0.9 ft farther away, with shot type, corner and shot clock held fixed; defences had 1.8 players in the paint when a touch started there, against 1.1 otherwise. League points per shot by zone (season data): rim 1.35, corner three 1.13, above-the-break three 1.05, paint 0.98, mid-range 0.81. Weighting ground gained by these zone values did not pass its test on unseen games, so value added does not use it. Associational, not causal.</li>
+<li><b>Doesn't show:</b> scores against expectation or player and team grades. Our tests found that ten games can't support those reliably (AX7X–AX8A), so they stay in the research write-up, not in the tool.</li>
+<li><b>Choice of possessions:</b> six per game, by a rule fixed before any possession was looked at. Three have a space advantage, two have a beaten defender, and one has neither, picked at random within each group. Fast breaks are excluded.</li>
+<li><b>Data caveats:</b> the shot clock is SkillCorner's own per-frame clock from the tracking feed. The ball handler is the attacker within 4 ft of the ball. SkillCorner doesn't publish player positions, so the lineup shows names and jersey numbers only.</li>
+</ul>
+</section>
+</div>
+<script>
+window.AX={
+  rows(id){const d=dash.data(id);return d.status==='ok'&&Array.isArray(d.data)?d.data:null;},
+  split:{clock:'forward',tests:'held',calib:'held',models:'held'},
+  color(i){return dash.colors[i%dash.colors.length];},
+  tip(el){let t=el.querySelector(':scope > .tip');if(!t){t=document.createElement('div');t.className='tip';t.hidden=true;el.appendChild(t);}return t;},
+  show(el,t,html,ev){t.replaceChildren();html.forEach((line,i)=>{const d=document.createElement('div');d.textContent=line;if(i===0)d.style.fontWeight='600';t.appendChild(d);});t.hidden=false;const b=el.getBoundingClientRect();let x=ev.clientX-b.left+12,y=ev.clientY-b.top+12;t.style.left='0px';t.style.top='0px';const w=t.offsetWidth;if(x+w>b.width)x=Math.max(0,ev.clientX-b.left-w-12);t.style.left=x+'px';t.style.top=y+'px';}
+};
+for(const [id,key] of [['clock-split','clock'],['tests-split','tests'],['calib-split','calib'],['models-split','models']]){
+  document.querySelectorAll('#'+id).forEach(s=>s.addEventListener('change',()=>{AX.split[key]=s.value;dash.draw(key);}));
+}
+document.querySelectorAll('[data-sw]').forEach(s=>{const k=s.dataset.sw;const c=k==='ok'?'var(--color-ok)':k==='bad'?'var(--color-bad)':k==='muted'?'var(--cds-chart-muted)':AX.color(+k);s.style.background=c;s.style.borderColor=c;});
+
+dash.draw('num',el=>{
+  const rows=AX.rows(el.dataset.source);
+  if(!rows){el.textContent='—';return;}
+  const cond=Object.fromEntries(el.dataset.where.split('&').map(p=>p.split('=').map(decodeURIComponent)));
+  const r=rows.find(r=>Object.entries(cond).every(([k,v])=>String(r[k])===v));
+  if(!r){el.textContent='—';return;}
+  const v=+r[el.dataset.field],f=el.dataset.fmt;
+  el.textContent=f==='int'?d3.format(',')(v):f==='pct'?v.toFixed(1)+'%':f==='pp'?(v>0?'+':'')+v.toFixed(2)+'%':f==='ppabs'?Math.abs(v).toFixed(1)+'%':f==='f3'?v.toFixed(3):f==='f2'?v.toFixed(2):String(v);
+});
+
+
+AX.fail=(el,id)=>{el.querySelectorAll('svg').forEach(s=>s.remove());let p=el.querySelector('.msg');if(!p){p=document.createElement('p');p.className='msg cap';el.appendChild(p);}p.textContent=dash.data(id).status==='error'?'This chart failed to load.':'—';};
+AX.ok=el=>{el.querySelectorAll('svg').forEach(s=>s.remove());el.querySelectorAll('.msg').forEach(m=>m.remove());};
+AX.table=(el,id,cols)=>{const rows=AX.rows(id);if(!rows){el.textContent='—';return;}el.replaceChildren();const t=document.createElement('table');const h=t.createTHead().insertRow();cols.forEach(c=>{const th=document.createElement('th');th.textContent=c[1];h.appendChild(th);});const b=t.createTBody();rows.forEach(r=>{const tr=b.insertRow();cols.forEach(c=>{const td=tr.insertCell();const v=r[c[0]];if(c[2]==='pill'){const s=document.createElement('span');s.className='pill '+(v==='Yes'?'ok':'bad');s.textContent=v==='Yes'?'Met':'Not met';td.appendChild(s);}else td.textContent=c[2]?c[2](v,r):String(v);});});el.appendChild(t);};
+
+
+window.AXV=window.AXV||{play:1,i:0,timer:null,speed:1,game:null,spoil:false};
+AXV.T={sep:9.04,gm:0.455};
+AXV.plays=()=>AX.rows('plays')||[];
+AXV.P=()=>AXV.plays().find(q=>+q.play===AXV.play);
+AXV.L=p=>{try{return p&&p.lineup?JSON.parse(p.lineup):[];}catch(e){return [];}};
+AXV.S=p=>{try{return p&&p.shot_events?JSON.parse(p.shot_events):[];}catch(e){return [];}};
+AXV.OUT={TO:'Turnover','Out of Bounds':'Ball out of bounds',FOU:'Foul drawn (no shot)'};
+AXV.shotState=(t,R)=>{const p=AXV.P();if(!p||!R.length)return null;const last=+R[R.length-1].t,E=AXV.S(p),L=AXV.L(p);let st=null;
+  E.forEach(e=>{const te=Math.min(e.t_end,last);const who=e.shooter>=0&&L[e.shooter]?'#'+L[e.shooter].jersey+' '+L[e.shooter].name:'';const kind=(e.three?'3-pt ':'2-pt ')+e.type+(AXV.io(e.t)?' · inside-out (after a paint touch)':'');
+    if(t>=e.t-1e-9&&t<te-1e-9)st={phase:'air',text:'Shot in the air',sub:[kind,who].filter(Boolean).join(' · '),m:AXV.metrics(e),q:e.quality,at:e.t};
+    else if(t>=te-1e-9)st={phase:'done',made:e.made,text:e.made?(e.three?'MADE 3':'MADE 2'):(e.blocked?'BLOCKED':'MISSED'),sub:[kind,who,e.fouled?'fouled':''].filter(Boolean).join(' · '),m:AXV.metrics(e),q:e.quality,at:e.t};});
+  if(AXV.spoil&&E.length&&(!st||st.phase!=='done')){const e=E[E.length-1];const who=e.shooter>=0&&L[e.shooter]?'#'+L[e.shooter].jersey+' '+L[e.shooter].name:'';
+    st={phase:'done',early:true,made:e.made,text:(e.made?(e.three?'MADE 3':'MADE 2'):(e.blocked?'BLOCKED':'MISSED')),sub:['Final shot at '+e.t.toFixed(1)+' s',(e.three?'3-pt ':'2-pt ')+e.type,who,e.fouled?'fouled':''].filter(Boolean).join(' · '),m:AXV.metrics(e),q:e.quality,at:e.t};}
+  if(!E.length&&(AXV.spoil||t>=last-1e-9)&&AXV.OUT[p.outcome])st={phase:'done',made:null,text:AXV.OUT[p.outcome],sub:'No shot in this possession',at:last};
+  return st;};
+AXV.A=p=>{try{return p&&p.actions?JSON.parse(p.actions):[];}catch(e){return [];}};
+AXV.CONT={open:'open',light:'light contest',average:'average contest',plus:'heavy contest',blocked:'blocked'};
+AXV.metrics=e=>[e.quality!==null&&e.quality!==undefined?`SkillCorner shot quality ${(+e.quality).toFixed(0)}/100`:'',e.contest?AXV.CONT[e.contest]||e.contest:'',e.closest_def!==null&&e.closest_def!==undefined?`nearest defender ${(+e.closest_def).toFixed(1)} ft`:'',e.catch_shoot?'catch-and-shoot':'',e.assisted?'assisted':''].filter(Boolean).join(' · ');
+AXV.PC=['#2b8a3e','#e67700','#5f3dc4','#c2255c','#0b7285'];
+AXV.io=t=>{const M=AXV.va(AXV.play);if(!M)return false;const k=Math.round(t/0.2);return [k-1,k,k+1].some(q=>{const r=M.get(q);return !!(r&&+r.io===1);});};AXV.vaCache={};AXV.va=p=>{if(AXV.vaCache[p])return AXV.vaCache[p];const V=AX.rows('va');if(!V)return null;const m=new Map(V.filter(r=>+r.play===p).map(r=>[+r.i,r]));if(m.size)AXV.vaCache[p]=m;return m;};
+AXV.fv=v=>(v>0?'+':'')+(+v).toFixed(2);
+AXV.slow=t=>AXV.S(AXV.P()).some(e=>t>=e.t-0.6&&t<=e.t_end+0.8);
+AXV.W=p=>{try{return p&&p.windows?JSON.parse(p.windows):[];}catch(e){return [];}};
+AXV.cache={};
+AXV.rowsOf=p=>{if(AXV.cache[p])return AXV.cache[p];const S=AX.rows('states');if(!S)return [];const R=S.filter(r=>+r.play===p).sort((a,b)=>a.i-b.i);if(R.length)AXV.cache[p]=R;return R;};
+AXV.f=(v,d=1)=>v===null||v===undefined||v===''?'—':(+v).toFixed(d);
+AXV.set=i=>{const R=AXV.rowsOf(AXV.play);if(!R.length)return;AXV.i=Math.max(0,Math.min(R.length-1,i));const r=R[AXV.i],t=+r.t;
+  const c=AXV.ctl;if(c){c.scrub.max=R.length-1;c.scrub.value=AXV.i;c.time.textContent=t.toFixed(1)+' s'+(r.sc!==null&&r.sc!==undefined?' · shot clock '+(+r.sc).toFixed(0):'');}
+  if(AXV.sx){document.querySelectorAll('.vx-court svg .pl').forEach((el,k)=>{el.setAttribute('cx',AXV.sx(+r['x'+k],+r['y'+k]));el.setAttribute('cy',AXV.sy(+r['x'+k],+r['y'+k]));});
+    document.querySelectorAll('.vx-court svg .num').forEach((el,k)=>{el.setAttribute('x',AXV.sx(+r['x'+k],+r['y'+k]));el.setAttribute('y',AXV.sy(+r['x'+k],+r['y'+k]));});
+    document.querySelectorAll('.vx-lineup li').forEach(li=>li.classList.toggle('hb',li.dataset.slot!=='d'&&+li.dataset.slot===+r.h));
+    {const NV=AXV.net(AXV.play),lim=NV?Math.max(.1,...NV.map(Math.abs)):.1;document.querySelectorAll('.vx-lineup li').forEach(li=>{if(li.dataset.slot==='d')return;const v=NV?NV[+li.dataset.slot]:null;const t2=li.querySelector('.vx-va'),f=li.querySelector('.vx-vabar i');if(!t2)return;
+      t2.textContent=v===null?'—':AXV.fv(v);t2.style.color=v>0.005?'#2b8a3e':v<-0.005?'#c62828':'';const w=Math.min(50,Math.abs(v||0)/lim*50);f.style.width=w+'%';f.style.left=(v||0)>=0?'50%':(50-w)+'%';f.style.background=(v||0)>=0?'#2b8a3e':'#c62828';});}
+    const h=+r.h,has=h>=0&&r.sep!==null;
+    document.querySelectorAll('.vx-court svg .ring').forEach(el=>{el.style.display=h>=0?null:'none';if(h>=0){el.setAttribute('cx',AXV.sx(+r['x'+h],+r['y'+h]));el.setAttribute('cy',AXV.sy(+r['x'+h],+r['y'+h]));}});
+    {let best=-1,bd=-1;for(let q=0;q<5;q++){if(q===h)continue;let m=1e9;for(let d=5;d<10;d++){m=Math.min(m,Math.hypot(r['x'+q]-r['x'+d],r['y'+q]-r['y'+d]));}if(m>bd){bd=m;best=q;}}
+     document.querySelectorAll('.vx-court svg .openmk').forEach(gq=>{gq.style.display=best>=0?null:'none';if(best>=0){const cx=+AXV.sx(+r['x'+best],+r['y'+best]),cy=+AXV.sy(+r['x'+best],+r['y'+best]);
+       gq.querySelector('circle').setAttribute('cx',cx);gq.querySelector('circle').setAttribute('cy',cy);const fs=AXV.ofs||8,y2=cy-2.35*(AXV.scale||8),l1=gq.querySelector('.l1'),l2=gq.querySelector('.l2');l1.setAttribute('x',cx);l1.setAttribute('y',y2-fs*1.1);l2.setAttribute('x',cx);l2.setAttribute('y',y2);}});}
+    document.querySelectorAll('.vx-court svg .ball').forEach(el=>{const ok=r.bx!==null&&r.bx!==undefined;el.style.display=ok?null:'none';if(ok){el.setAttribute('cx',AXV.sx(+r.bx,+r.by));el.setAttribute('cy',AXV.sy(+r.bx,+r.by));}});
+    document.querySelectorAll('.vx-court svg .link').forEach(el=>{el.style.display=has?null:'none';if(has){let j=5,b=1e9;for(let q=5;q<10;q++){const d=Math.hypot(r['x'+q]-r['x'+h],r['y'+q]-r['y'+h]);if(d<b){b=d;j=q;}}
+      el.setAttribute('x1',AXV.sx(+r['x'+h],+r['y'+h]));el.setAttribute('y1',AXV.sy(+r['x'+h],+r['y'+h]));el.setAttribute('x2',AXV.sx(+r['x'+j],+r['y'+j]));el.setAttribute('y2',AXV.sy(+r['x'+j],+r['y'+j]));
+      const adv=(+r.sep>=AXV.T.sep)||(+r.gm<=AXV.T.gm);el.style.stroke=adv?'var(--color-warn)':'var(--cds-chart-reference)';el.setAttribute('stroke-width',adv?2.5:1.2);}});}
+  {const ss=AXV.shotState(t,R),col=ss&&ss.phase==='done'?(ss.made===true?'#1a7f37':ss.made===false?'#c62828':'#666'):'#666';
+   document.querySelectorAll('.vx-result').forEach(d=>{d.classList.toggle('show',!!ss);d.style.background=ss?(ss.phase==='air'?'#555':col):'';d.querySelector('b').textContent=ss?ss.text:'';d.querySelector('span').textContent=ss?ss.sub:'';const mm=d.querySelector('i');if(mm)mm.textContent=ss&&ss.m?ss.m:'';});
+   document.querySelectorAll('.vx-court svg .rimflash').forEach(c=>{const on=ss&&ss.phase==='done'&&!ss.early&&ss.made!==null;c.style.display=on?null:'none';if(on)c.style.stroke=col;});
+   if(AXV.ro&&AXV.ro.q){AXV.ro.q.textContent=ss&&ss.q!==null&&ss.q!==undefined?(+ss.q).toFixed(0)+' / 100':'—';}
+   document.querySelectorAll('.vx-feed li').forEach(li=>{const lt=+li.dataset.t;li.classList.toggle('past',lt<=t+1e-9);li.classList.toggle('now',lt<=t+1e-9&&lt>t-1.0);
+     const rs=li.querySelector('.res');if(rs){const show=AXV.spoil||t>=+rs.dataset.te-1e-9;rs.textContent=show?rs.dataset.txt:'result hidden until the shot lands';rs.style.color=show?rs.dataset.c:'';}});
+   const last=R.length?+R[R.length-1].t:0;document.querySelectorAll('.vx-live .vx-res').forEach(n=>{n.style.display=(AXV.spoil||t>=Math.min(+n.dataset.te,last)-1e-9)?null:'none';});
+   if(AXV.ro&&AXV.ro.shot){AXV.ro.shot.textContent=ss?ss.text:'—';AXV.ro.shot.style.color=ss&&ss.phase==='done'&&ss.made!==null?col:'';}}
+  document.querySelectorAll('.vx-court svg .sclock').forEach(gq=>{const v=r.sc;gq.style.display=v===null||v===undefined?'none':null;if(v!==null&&v!==undefined){const tx=gq.querySelector('.scv');const n=+v;
+    tx.textContent=n<5?Math.max(0,n).toFixed(1):String(Math.ceil(n-1e-9));tx.style.fill=n<=5?'#ff4d4f':'#ffb020';}});
+  document.querySelectorAll('.vx-cursor').forEach(l=>{const x=l.__x;if(x){l.setAttribute('x1',x(t));l.setAttribute('x2',x(t));}});
+  if(AXV.vaUpd)AXV.vaUpd(r);
+  const ro=AXV.ro;if(ro){
+    const w=AXV.W(AXV.P()).filter(w=>t>=w.t0&&t<w.t1+1e-9);ro.state.textContent=w.length?w.map(x=>x.kind==='Separation'?'Space advantage':'Defender beaten').join(' + '):(+r.h>=0?'Defence holding':'Ball not held');
+    ro.stateTile.classList.toggle('hot',w.length>0);}};
+AXV.stop=()=>{if(AXV.timer){clearTimeout(AXV.timer);AXV.timer=null;}if(AXV.ctl)AXV.ctl.btn.textContent='Play';};
+AXV.start=()=>{AXV.stop();const R=AXV.rowsOf(AXV.play);if(AXV.i>=R.length-1)AXV.set(0);if(AXV.ctl)AXV.ctl.btn.textContent='Pause';
+  const step=()=>{const R2=AXV.rowsOf(AXV.play);if(AXV.i>=R2.length-1){AXV.stop();return;}AXV.set(AXV.i+1);const tt=+R2[AXV.i].t;AXV.timer=setTimeout(step,(AXV.slow(tt)?2.5:1)*200/AXV.speed);};
+  AXV.timer=setTimeout(step,200/AXV.speed);};
+AXV.choose=p=>{AXV.stop();AXV.play=p;AXV.i=0;['playbtns','playinfo','court','lineup','live','vachart','feed','wintable','controls','readout','partschart','bdpanel','advstrip','scoreboard'].forEach(k=>dash.draw(k));};
+dash.draw('gamesel',{mount(el){el.replaceChildren();const s=document.createElement('select');s.id='vx-game';s.addEventListener('change',e=>{AXV.game=+e.target.value;const p=AXV.plays().find(q=>+q.game===AXV.game);dash.draw('playbtns');if(p)AXV.choose(+p.play);});el.appendChild(s);return {s};},
+  update(el,m){const P=AXV.plays();const G=[];P.forEach(p=>{if(!G.find(g=>g.game===+p.game))G.push({game:+p.game,lab:''});});
+    G.forEach(g=>{const T=[...new Set(P.filter(p=>+p.game===g.game).flatMap(p=>[p.offence,p.defence]))].sort();g.lab=T.join(' vs ');});
+    if(AXV.game===null&&G.length)AXV.game=G[0].game;m.s.replaceChildren(...G.map(g=>new Option(g.lab,g.game)));m.s.value=AXV.game;}});
+dash.draw('playbtns',el=>{const P=AXV.plays();if(!P.length){el.textContent='—';return;}el.replaceChildren();
+  if(AXV.game===null)AXV.game=+P[0].game;P.filter(p=>+p.game===AXV.game).forEach((p,k)=>{const b=document.createElement('button');b.type='button';b.className='vx-btn'+(+p.play===AXV.play?' on':'');
+    b.textContent=`${k+1}. ${p.kind}`;b.setAttribute('aria-pressed',+p.play===AXV.play);b.addEventListener('click',()=>AXV.choose(+p.play));el.appendChild(b);});});
+dash.draw('playinfo',el=>{const p=AXV.P();if(!p){el.textContent='—';return;}const n=+p.n_windows;
+  el.textContent=`${p.offence} attacking ${p.defence} · period ${p.period} · ${(+p.seconds).toFixed(1)} s in the half court · ${n} advantage window${n===1?'':'s'}`;});
+dash.draw('controls',{mount(el){el.replaceChildren();
+  const btn=document.createElement('button');btn.type='button';btn.className='vx-btn';btn.textContent='Play';btn.addEventListener('click',()=>AXV.timer?AXV.stop():AXV.start());
+  const scrub=document.createElement('input');scrub.type='range';scrub.min=0;scrub.max=1;scrub.step=1;scrub.value=0;scrub.setAttribute('aria-label','Time in possession');scrub.addEventListener('input',e=>{AXV.stop();AXV.set(+e.target.value);});
+  const time=document.createElement('span');time.className='cap';time.textContent='0.0 s';
+  const sp=document.createElement('select');sp.setAttribute('aria-label','Speed');[['1','1×'],['0.5','0.5×'],['0.25','0.25×'],['2','2×']].forEach(([v,t])=>sp.appendChild(new Option(t,v)));sp.addEventListener('change',e=>{AXV.speed=+e.target.value;if(AXV.timer)AXV.start();});
+  const lab=document.createElement('label');lab.className='cap vx-spoil';const cb=document.createElement('input');cb.type='checkbox';cb.checked=AXV.spoil;cb.addEventListener('change',e=>{AXV.spoil=e.target.checked;AXV.set(AXV.i);});
+  lab.append(cb,document.createTextNode(' Show shot results from the start'));
+  el.append(btn,scrub,time,sp,lab);AXV.ctl={btn,scrub,time};return AXV.ctl;},
+  update(el,made){AXV.ctl=made;AXV.set(AXV.i);},unmount(){AXV.stop();AXV.ctl=null;}});
+dash.draw('readout',{mount(el){el.replaceChildren();const mk=(lab,cls)=>{const d=document.createElement('div');d.className='vx-tile'+(cls?' '+cls:'');const l=document.createElement('div');l.className='cap';l.textContent=lab;const v=document.createElement('div');v.className='vx-val';v.textContent='—';d.append(l,v);el.appendChild(d);return [d,v];};
+  const [st,state]=mk('Right now');const shot=mk('Shot')[1],q=mk('Shot quality (SkillCorner)')[1];AXV.ro={state,stateTile:st,shot,q};return AXV.ro;},
+  update(el,m){AXV.ro=m;AXV.set(AXV.i);},unmount(){AXV.ro=null;}});
+dash.draw('court',el=>{const R=AXV.rowsOf(AXV.play);if(!R.length)return AX.fail(el,'states');AX.ok(el);el.replaceChildren();
+  // head-on view: basket at the top, offence attacking up the screen; attacker's left on screen left
+  const Wc=el.clientWidth||340,ymin=-26,ymax=26,xtop=57,xbot=-2,sc=Math.min(Wc/(ymax-ymin),500/(xtop-xbot)),W=(ymax-ymin)*sc,H=(xtop-xbot)*sc;
+  AXV.scale=sc;AXV.sx=(x,y)=>((y-ymin)*sc).toFixed(1);AXV.sy=(x,y)=>((xtop-x)*sc).toFixed(1);
+  const svg=d3.select(el).append('svg').attr('viewBox',`0 0 ${W.toFixed(1)} ${H.toFixed(1)}`).style('max-width',W.toFixed(0)+'px').style('display','block').style('margin','0 auto').attr('role','img').attr('aria-label','Court animation of the possession, basket at the top');
+  const L='var(--cds-chart-grid)',g=svg.append('g').style('fill','none').style('stroke','var(--cds-chart-reference)').attr('stroke-width',1.2);
+  const P=(x,y)=>[+AXV.sx(x,y),+AXV.sy(x,y)],rx=41.8,bl=46.97;
+  g.append('path').attr('d',`M${P(0,-24.6)} L${P(bl,-24.6)} L${P(bl,24.6)} L${P(0,24.6)} Z`).style('stroke',L);
+  g.append('path').attr('d',`M${P(bl,-8.04)} L${P(bl-19.03,-8.04)} L${P(bl-19.03,8.04)} L${P(bl,8.04)}`);
+  g.append('path').attr('d',`M${P(bl-19.03,-5.9)} A${5.9*sc} ${5.9*sc} 0 0 0 ${P(bl-19.03,5.9)}`);
+  const r3=22.15,cy=21.65,cx=rx-Math.sqrt(r3*r3-cy*cy);
+  g.append('path').attr('d',`M${P(bl,-cy)} L${P(cx,-cy)} A${r3*sc} ${r3*sc} 0 0 0 ${P(cx,cy)} L${P(bl,cy)}`);
+  g.append('path').attr('d',`M${P(rx,-4.1)} A${4.1*sc} ${4.1*sc} 0 0 0 ${P(rx,4.1)}`).style('opacity',.6);
+  g.append('line').attr('x1',P(bl-4,-3)[0]).attr('y1',P(bl-4,-3)[1]).attr('x2',P(bl-4,3)[0]).attr('y2',P(bl-4,3)[1]).attr('stroke-width',2.5);
+  g.append('circle').attr('cx',AXV.sx(rx,0)).attr('cy',AXV.sy(rx,0)).attr('r',.75*sc).style('stroke','#e8590c').attr('stroke-width',2);
+  g.append('path').attr('d',`M${P(0,-6)} A${6*sc} ${6*sc} 0 0 1 ${P(0,6)}`);
+  // shot clock mounted behind the basket, above the baseline: never over the court, the rim or a ball in flight
+  const scg=svg.append('g').attr('class','sclock').attr('role','img').attr('aria-label','Shot clock');const bw=12*sc,bh=6.6*sc,bx=+AXV.sx(0,0)-bw/2,by=+AXV.sy(55.9,0);
+  scg.append('rect').attr('x',bx).attr('y',by).attr('width',bw).attr('height',bh).attr('rx',.8*sc).style('fill','#111').style('stroke','#444').attr('stroke-width',1);
+  scg.append('text').attr('x',bx+bw/2).attr('y',by+1.35*sc).attr('text-anchor','middle').attr('dominant-baseline','central').style('fill','#bbb').style('font-size',Math.max(7,1.05*sc)+'px').style('letter-spacing','.12em').style('font-weight',700).text('SHOT CLOCK');
+  scg.append('text').attr('class','scv').attr('x',bx+bw/2).attr('y',by+4.15*sc).attr('text-anchor','middle').attr('dominant-baseline','central').style('font-family','ui-monospace,Menlo,Consolas,monospace').style('font-weight',800).style('font-size',Math.max(14,4*sc)+'px').style('font-variant-numeric','tabular-nums');
+  svg.append('line').attr('class','link').style('stroke','var(--cds-chart-reference)');
+  const og=svg.append('g').attr('class','openmk').style('pointer-events','none');og.append('circle').attr('r',2.15*sc).style('fill','none').style('stroke',AX.color(0)).attr('stroke-width',2).attr('stroke-dasharray','3 2.5');
+  {const fs=Math.max(7,0.9*sc),ot=og.append('text').attr('text-anchor','middle').style('font-size',fs+'px').style('font-weight',700).style('fill',AX.color(0)).style('letter-spacing','.04em').style('line-height',1);ot.append('tspan').attr('class','l1').text('MOST');ot.append('tspan').attr('class','l2').text('OPEN');AXV.ofs=fs;}
+  svg.append('circle').attr('class','ring').attr('r',2*sc).style('fill','none').style('stroke','var(--color-fg)').attr('stroke-width',2);
+  const LU=AXV.L(AXV.P());for(let k=0;k<10;k++){const c=svg.append('circle').attr('class','pl').attr('r',1.35*sc).style('fill',AX.color(k<5?0:1)).style('stroke','var(--color-panel)').attr('stroke-width',1);if(k<5){c.style('cursor','pointer').on('click',()=>AXV.select(k)).append('title').text('Click to select this attacker');}}
+  for(let k=0;k<10;k++)svg.append('text').attr('class','num').text(LU[k]?LU[k].jersey:'').attr('text-anchor','middle').attr('dominant-baseline','central').style('fill','#fff').style('font-size',Math.max(8,1.35*sc)+'px').style('font-weight',700).style('pointer-events','none');
+  svg.append('circle').attr('class','rimflash').attr('cx',AXV.sx(rx,0)).attr('cy',AXV.sy(rx,0)).attr('r',2.6*sc).style('fill','none').attr('stroke-width',4).style('display','none');
+  svg.append('circle').attr('class','ball').attr('r',.55*sc).style('fill','var(--color-fg)').style('stroke','var(--color-panel)').attr('stroke-width',1);
+  AXV.set(AXV.i);});
+dash.draw('live',el=>{const R=AXV.rowsOf(AXV.play);if(!R.length)return AX.fail(el,'states');AX.ok(el);el.replaceChildren();
+  const H=270,W=el.clientWidth||340,m={t:30,r:12,b:30,l:40},tmax=d3.max(R,r=>+r.t)||1,uid='vxc'+AXV.play;
+  const svg=d3.select(el).append('svg').attr('viewBox',`0 0 ${W} ${H}`).attr('role','img').attr('aria-label','Live chart of separation, goal-side margin and most open teammate');
+  const x=d3.scaleLinear().domain([0,tmax]).range([m.l,W-m.r]);
+  const lo=Math.min(-2,d3.min(R,r=>r.gm===null?0:+r.gm)),hi=Math.max(12,d3.max(R,r=>Math.max(r.sep===null?0:+r.sep,+r.open)));
+  const y=d3.scaleLinear().domain([lo,hi]).nice().range([H-m.b,m.t]);
+  svg.append('g').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).ticks(8).tickFormat(d=>d+' s')).call(g=>g.select('.domain').remove());
+  svg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d=>d+' ft')).call(g=>g.select('.domain').remove()).call(g=>g.selectAll('line').attr('x2',W-m.l-m.r).style('stroke','var(--cds-chart-grid)'));
+  [[AXV.T.sep,2],[AXV.T.gm,3]].forEach(([v,c])=>svg.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y(v)).attr('y2',y(v)).style('stroke',AX.color(c)).attr('stroke-dasharray','4 3').style('opacity',.7));
+  el.classList.add('vx-live');const g=svg.append('g');const p=AXV.P();
+  const AB={'Pick and roll':'PnR','Handoff':'DHO','Off-ball screen':'Screen','Drive':'Drive','Isolation':'Iso','Post-up':'Post','Closeout':'Close'};const lane=svg.append('g');let lastX=-1e9,row=0;
+  AXV.A(p).forEach(a=>{const xx=x(Math.min(a.t,tmax));row=xx-lastX<34?(row+1)%2:0;lastX=xx;const yy=4+row*11;
+    const gg=lane.append('g').style('cursor','pointer');gg.append('line').attr('x1',xx).attr('x2',xx).attr('y1',yy+8).attr('y2',m.t).style('stroke','var(--color-fg-muted)').attr('stroke-width',1);
+    gg.append('text').attr('x',xx+2).attr('y',yy+7).style('font-size','9.5px').style('fill','var(--color-fg)').text(AB[a.kind]||a.kind);gg.append('title').text(`${a.t.toFixed(1)} s · ${a.kind}: ${a.text}`);
+    gg.on('click',()=>{AXV.stop();AXV.set(Math.max(0,R.findIndex(r=>+r.t>=a.t-1e-9)));});});
+  AXV.W(p).forEach(w=>g.append('rect').attr('x',x(w.t0)).attr('width',Math.max(2,x(w.t1)-x(w.t0))).attr('y',m.t).attr('height',H-m.t-m.b).style('fill',AX.color(w.kind==='Separation'?2:3)).style('opacity',.13));
+  AXV.S(p).forEach(e=>{const v=Math.min(e.t,tmax),ve=Math.min(e.t_end,tmax),c=e.made?'#1a7f37':'#c62828';g.append('line').attr('x1',x(v)).attr('x2',x(v)).attr('y1',m.t).attr('y2',H-m.b).style('stroke','var(--color-fg)').attr('stroke-dasharray','3 2').attr('stroke-width',1.5);
+    g.append('text').attr('x',x(v)-3).attr('y',m.t+11).attr('text-anchor','end').style('font-size','11px').style('font-weight',700).style('fill','var(--color-fg)').text('Shot');
+    g.append('rect').attr('x',x(v)).attr('width',Math.max(1,x(ve)-x(v))).attr('y',m.t).attr('height',H-m.t-m.b).style('fill','var(--color-fg-muted)').style('opacity',.08);
+    const rg=g.append('g').attr('class','vx-res').attr('data-te',e.t_end);rg.append('line').attr('x1',x(ve)).attr('x2',x(ve)).attr('y1',m.t).attr('y2',H-m.b).style('stroke',c).attr('stroke-width',2.5);
+    rg.append('text').attr('x',Math.min(x(ve)+3,W-m.r-2)).attr('y',m.t+24).attr('text-anchor',x(ve)>W-90?'end':'start').style('fill',c).style('font-weight',700).style('font-size','12px').text(e.made?(e.three?'Made 3 ✓':'Made 2 ✓'):(e.blocked?'Blocked ✗':'Missed ✗'));});
+  if(p&&p.passes)String(p.passes).split(';').filter(s=>s!==''&&+s<=tmax).forEach(s=>g.append('line').attr('x1',x(+s)).attr('x2',x(+s)).attr('y1',H-m.b-8).attr('y2',H-m.b).style('stroke','var(--color-fg-muted)').attr('stroke-width',1.5));
+  [{k:'open',c:'muted',w:1.6,dash:'5 3'},{k:'gm',c:3,w:2.2},{k:'sep',c:2,w:2.4}].forEach(s=>g.append('path').datum(R).attr('d',d3.line().defined(r=>r[s.k]!==null&&r[s.k]!==undefined).x(r=>x(+r.t)).y(r=>y(+r[s.k])))
+    .style('fill','none').style('stroke',s.c==='muted'?'var(--cds-chart-muted)':AX.color(s.c)).attr('stroke-width',s.w).attr('stroke-dasharray',s.dash||null));
+  const cur=svg.append('line').attr('class','vx-cursor').attr('y1',m.t).attr('y2',H-m.b).style('stroke','var(--color-fg)').attr('stroke-width',1.5);cur.node().__x=x;
+  const near=tt=>R.reduce((a,b)=>Math.abs(b.t-tt)<Math.abs(a.t-tt)?b:a);const tip=AX.tip(el);
+  svg.append('rect').attr('x',m.l).attr('y',m.t).attr('width',W-m.l-m.r).attr('height',H-m.t-m.b).style('fill','transparent').style('cursor','pointer')
+    .on('mousemove',ev=>{const r=near(x.invert(d3.pointer(ev)[0]));AX.show(el,tip,[`${(+r.t).toFixed(1)} s`,`Separation: ${AXV.f(r.sep)} ft`,`Goal-side margin: ${AXV.f(r.gm,2)} ft`,`Most open teammate: ${AXV.f(r.open)} ft`],ev);})
+    .on('mouseleave',()=>{tip.hidden=true;}).on('click',ev=>{const r=near(x.invert(d3.pointer(ev)[0]));AXV.stop();AXV.set(R.indexOf(r));});
+  AXV.set(AXV.i);});
+dash.draw('wintable',el=>{const p=AXV.P();el.replaceChildren();const W=AXV.W(p);
+  if(!W.length){const q=document.createElement('p');q.className='cap';q.textContent='No advantage window in this possession: the defence never let separation reach 9 ft or the defender fall behind.';el.appendChild(q);return;}
+  const t=document.createElement('table');const h=t.createTHead().insertRow();['Advantage','Starts','Ends','Lasted','How it ended'].forEach(c=>{const th=document.createElement('th');th.textContent=c;h.appendChild(th);});
+  const b=t.createTBody();W.slice().sort((a,c)=>a.t0-c.t0).forEach(w=>{const tr=b.insertRow();[w.kind==='Separation'?'Space (9 ft+)':'Defender beaten',w.t0.toFixed(1)+' s',w.t1.toFixed(1)+' s',w.dur.toFixed(1)+' s',w.how==='defence recovered'?'Defence recovered':w.how==='ball moved'?'Ball moved (pass or shot)':'Possession ended'].forEach(v=>{tr.insertCell().textContent=v;});
+    tr.style.cursor='pointer';tr.addEventListener('click',()=>{AXV.selWin=w;AXV.bdS=null;b.querySelectorAll('tr').forEach(z=>z.classList.remove('sel'));tr.classList.add('sel');if(AXV.bdQ!=null)AXV.bdOpen(AXV.bdQ);const R=AXV.rowsOf(AXV.play);AXV.stop();AXV.set(R.findIndex(r=>+r.t>=w.t0-1e-9));});});el.appendChild(t);});
+dash.draw('overall',el=>{const P=AXV.plays();if(!P.length){el.textContent='—';return;}el.replaceChildren();const W=P.flatMap(p=>AXV.W(p));
+  const med=a=>{if(!a.length)return null;const s=a.slice().sort((x,y)=>x-y),k=s.length>>1;return s.length%2?s[k]:(s[k-1]+s[k])/2;};
+  const rec=k=>W.filter(w=>w.kind===k&&w.how==='defence recovered');const sp=W.filter(w=>w.kind==='Separation'),bt=W.filter(w=>w.kind!=='Separation');
+  const share=a=>a.length?Math.round(100*a.filter(w=>w.how==='defence recovered').length/a.length)+'%':'—';
+  [['Possessions',P.length],['Advantage windows',W.length],['Space windows closed by the defence',share(sp)],['Median length before the defence closed it',AXV.f(med(rec('Separation').map(w=>w.dur)))+' s'],
+   ['Beaten-defender windows recovered',share(bt)],['Median length before the defender recovered',AXV.f(med(rec('Beaten defender').map(w=>w.dur)))+' s']].forEach(([l,v])=>{const d=document.createElement('div');d.className='vx-tile';
+    const a=document.createElement('div');a.className='cap';a.textContent=l;const b=document.createElement('div');b.className='vx-val';b.textContent=String(v);d.append(a,b);el.appendChild(d);});});
+
+dash.draw('lineup',el=>{const p=AXV.P();el.replaceChildren();if(!p){el.textContent='—';return;}const L=AXV.L(p);
+  [['offence',p.offence,0,'On offence'],['defence',p.defence,1,'On defence']].forEach(([side,team,c,lab])=>{const h=document.createElement('div');h.className='vx-team';
+    const sw=document.createElement('span');sw.className='vx-dot';sw.style.background=AX.color(c);const tn=document.createElement('b');tn.textContent=team;const cap=document.createElement('span');cap.className='cap';cap.textContent=' · '+lab+(side==='offence'?' · net value, whole possession':'');
+    h.append(sw,tn,cap);const box=document.createElement('div');box.appendChild(h);el.appendChild(box);const ul=document.createElement('ul');
+    L.filter(x=>x.side===side).slice().sort((a,b)=>(+a.jersey)-(+b.jersey)).forEach(x=>{const li=document.createElement('li');li.dataset.slot=side==='offence'?x.slot:'d';
+      const n=document.createElement('span');n.className='vx-num';n.style.background=AX.color(c);n.textContent=x.jersey;const nm=document.createElement('span');nm.className='vx-nm';nm.textContent=x.name;li.append(n,nm);
+      if(side==='offence'){const sw2=document.createElement('span');sw2.className='vx-pc';sw2.style.background=AXV.PC[x.slot];const bar=document.createElement('span');bar.className='vx-vabar';const fill=document.createElement('i');bar.appendChild(fill);const v=document.createElement('span');v.className='vx-va';v.textContent='—';li.append(bar,v,sw2);li.title='Net value added over the whole possession (expected points). Click to select this player';li.style.cursor='pointer';li.addEventListener('click',()=>AXV.bdOpen(+x.slot));}
+      ul.appendChild(li);});
+    box.appendChild(ul);});
+  const R=AXV.rowsOf(AXV.play);if(R.length)AXV.set(AXV.i);});
+
+dash.draw('feed',el=>{const p=AXV.P();el.replaceChildren();if(!p)return;const L=AXV.L(p);
+  const items=AXV.A(p).map(a=>({t:a.t,k:a.kind,x:a.text})).concat(AXV.S(p).map(e=>({t:e.t,k:'Shot',x:`${e.shooter>=0&&L[e.shooter]?'#'+L[e.shooter].jersey+' ':''}${e.three?'3-pt':'2-pt'} ${e.type} · ${AXV.metrics(e)}`,
+    res:{te:e.t_end,txt:(e.made?(e.three?'Made 3 ✓':'Made 2 ✓'):(e.blocked?'Blocked ✗':'Missed ✗'))+(e.fouled?' (fouled)':''),c:e.made?'#1a7f37':'#c62828'}}))).sort((a,b)=>a.t-b.t);
+  if(!items.length){const q=document.createElement('p');q.className='cap';q.textContent='SkillCorner marked no actions in this possession.';el.appendChild(q);return;}
+  const ul=document.createElement('ul');ul.className='vx-feed';items.forEach(a=>{const li=document.createElement('li');li.dataset.t=a.t;const tt=document.createElement('span');tt.className='cap';tt.textContent=a.t.toFixed(1)+' s';
+    const k=document.createElement('b');k.textContent=a.k;const x=document.createElement('span');x.textContent=' '+a.x;li.append(tt,k,x);
+    if(a.res){const rs=document.createElement('b');rs.className='res';rs.dataset.te=a.res.te;rs.dataset.txt=a.res.txt;rs.dataset.c=a.res.c;li.appendChild(rs);}
+    li.addEventListener('click',()=>{const R=AXV.rowsOf(AXV.play);AXV.stop();AXV.set(Math.max(0,R.findIndex(r=>+r.t>=a.t-1e-9)));});ul.appendChild(li);});el.appendChild(ul);
+  const R=AXV.rowsOf(AXV.play);if(R.length)AXV.set(AXV.i);});
+
+if(!window.__vxSpace){window.__vxSpace=1;const isSpace=e=>e.code==='Space'||e.key===' '||e.key==='Spacebar';
+  window.addEventListener('keydown',e=>{if(!isSpace(e))return;e.preventDefault();e.stopPropagation();if(e.repeat)return;AXV.timer?AXV.stop():AXV.start();},true);
+  window.addEventListener('keyup',e=>{if(isSpace(e)){e.preventDefault();e.stopPropagation();}},true);
+  window.addEventListener('keypress',e=>{if(isSpace(e)){e.preventDefault();e.stopPropagation();}},true);}
+
+dash.draw('vachart',el=>{const R=AXV.rowsOf(AXV.play),M=AXV.va(AXV.play);if(!R.length||!M)return AX.fail(el,'va');AX.ok(el);el.replaceChildren();el.classList.add('vx-live');const p=AXV.P(),L=AXV.L(p);
+  const RH=46,LW=160,VW=58,W=el.clientWidth||520,m={t:34,b:22},H=m.t+5*RH+m.b,tmax=d3.max(R,r=>+r.t)||1;
+  const D=R.map(r=>{const x0=M.get(+r.i);return {t:+r.t,d:x0?+x0.d:0,h:+r.h,v:[0,1,2,3,4].map(q=>x0?+x0['v'+q]:0)};});
+  const lim=Math.max(.08,d3.quantile(D.flatMap(d=>d.v.map(Math.abs)),.99)||.08);
+  const svg=d3.select(el).append('svg').attr('viewBox',`0 0 ${W} ${H}`).attr('role','img').attr('aria-label','Value added for each attacker over the last second, one row per player');
+  const x=d3.scaleLinear().domain([0,tmax]).range([LW,W-VW]);
+  svg.append('g').attr('transform',`translate(0,${m.t+5*RH})`).call(d3.axisBottom(x).ticks(8).tickFormat(t=>t+' s')).call(g=>g.select('.domain').remove());
+  const rows=[];
+  [0,1,2,3,4].forEach(q=>{const y0=m.t+q*RH,mid=y0+RH/2,y=d3.scaleLinear().domain([-lim,lim]).range([y0+RH-3,y0+3]);const col=AXV.PC[q];
+    const g=svg.append('g').attr('class','vx-varow');
+    const bg=g.append('rect').attr('x',0).attr('y',y0).attr('width',W).attr('height',RH).style('fill',col).style('opacity',0);
+    g.append('line').attr('x1',LW).attr('x2',W-VW).attr('y1',mid).attr('y2',mid).style('stroke','var(--cds-chart-grid)');
+    const cl=v=>Math.max(-lim,Math.min(lim,v));const pos=d3.area().x(d=>x(d.t)).y0(mid).y1(d=>y(Math.max(0,cl(d.v[q])))),neg=d3.area().x(d=>x(d.t)).y0(mid).y1(d=>y(Math.min(0,cl(d.v[q]))));
+    g.append('path').datum(D).attr('d',pos).style('fill',col).style('opacity',.75);
+    g.append('path').datum(D).attr('d',neg).style('fill','#c62828').style('opacity',.45);
+    g.append('path').datum(D).attr('d',d3.line().x(d=>x(d.t)).y(d=>y(cl(d.v[q])))).style('fill','none').style('stroke',col).attr('stroke-width',1.2);
+    D.forEach((d,k)=>{if(!d.d)return;let hq=-1;for(let j=k;j>=Math.max(0,k-5);j--){if(D[j].h>=0){hq=D[j].h;break;}}if(hq!==q)return;
+      g.append('line').attr('class','vx-drib').attr('x1',x(d.t)).attr('x2',x(d.t)).attr('y1',y0+RH-7).attr('y2',y0+RH-1).style('stroke','var(--color-fg)').attr('stroke-width',1.2).style('opacity',.55);});
+    g.append('rect').attr('x',4).attr('y',mid-6).attr('width',10).attr('height',12).attr('rx',2).style('fill',col);
+    const lj=L[q]?L[q].jersey:'',ln=L[q]?L[q].name:'';const nm=ln.length>15?ln.slice(0,14)+'…':ln;
+    const lab=g.append('text').attr('x',19).attr('y',mid).attr('dominant-baseline','central').style('font-size','12px').style('fill','var(--color-fg)').text(`#${lj} ${nm}`);
+    lab.append('title').text(`#${lj} ${ln}`);
+    const val=g.append('text').attr('x',W-4).attr('y',mid).attr('text-anchor','end').attr('dominant-baseline','central').style('font-size','13px').style('font-weight',700).style('font-variant-numeric','tabular-nums');
+    [[0,LW],[W-VW,VW]].forEach(([xa,wa])=>g.append('rect').attr('x',xa).attr('y',y0).attr('width',wa).attr('height',RH).style('fill','transparent').style('cursor','pointer').on('click',()=>AXV.bdOpen(q)).append('title').text('Click for this player\u2019s value breakdown'));
+    rows.push({bg,lab,val});});AXV.vaRows=rows;
+  {const tmx=tmax,yb=m.t+5*RH,g=svg.append('g'),lane=svg.append('g');
+   const AB={'Pick and roll':'PnR','Handoff':'DHO','Off-ball screen':'Screen','Drive':'Drive','Isolation':'Iso','Post-up':'Post','Closeout':'Close'};let lastX=-1e9,row=0;
+   AXV.A(p).forEach(a=>{const xx=x(Math.min(a.t,tmx));row=xx-lastX<34?(row+1)%2:0;lastX=xx;const yy=2+row*11;
+     const gg=lane.append('g').style('cursor','pointer');gg.append('line').attr('x1',xx).attr('x2',xx).attr('y1',yy+8).attr('y2',m.t).style('stroke','var(--color-fg-muted)').attr('stroke-width',1);
+     gg.append('text').attr('x',xx+2).attr('y',yy+7).style('font-size','9.5px').style('fill','var(--color-fg)').text(AB[a.kind]||a.kind);gg.append('title').text(`${a.t.toFixed(1)} s · ${a.kind}: ${a.text}`);
+     gg.on('click',()=>{AXV.stop();AXV.set(Math.max(0,R.findIndex(r=>+r.t>=a.t-1e-9)));});});
+   AXV.S(p).forEach(e=>{const v=Math.min(e.t,tmx),ve=Math.min(e.t_end,tmx),c=e.made?'#1a7f37':'#c62828';
+     g.append('rect').attr('x',x(v)).attr('width',Math.max(1,x(ve)-x(v))).attr('y',m.t).attr('height',yb-m.t).style('fill','var(--color-fg-muted)').style('opacity',.08);
+     g.append('line').attr('x1',x(v)).attr('x2',x(v)).attr('y1',m.t).attr('y2',yb).style('stroke','var(--color-fg)').attr('stroke-dasharray','3 2').attr('stroke-width',1.5);
+     g.append('text').attr('x',x(v)-3).attr('y',m.t-3).attr('text-anchor','end').style('font-size','10.5px').style('font-weight',700).style('fill','var(--color-fg)').text('Shot');
+     const rg=g.append('g').attr('class','vx-res').attr('data-te',e.t_end);rg.append('line').attr('x1',x(ve)).attr('x2',x(ve)).attr('y1',m.t).attr('y2',yb).style('stroke',c).attr('stroke-width',2.5);
+     rg.append('text').attr('x',Math.min(x(ve)+3,W-VW-2)).attr('y',m.t+11).attr('text-anchor',x(ve)>W-VW-70?'end':'start').style('fill',c).style('font-weight',700).style('font-size','11px').text(e.made?(e.three?'Made 3 ✓':'Made 2 ✓'):(e.blocked?'Blocked ✗':'Missed ✗'));});
+   if(p&&p.passes)String(p.passes).split(';').filter(s=>s!==''&&+s<=tmx).forEach(s=>g.append('line').attr('x1',x(+s)).attr('x2',x(+s)).attr('y1',yb-6).attr('y2',yb+2).style('stroke','var(--color-fg-muted)').attr('stroke-width',1.5));}
+  const cur=svg.append('line').attr('class','vx-cursor').attr('y1',m.t).attr('y2',m.t+5*RH).style('stroke','var(--color-fg)').attr('stroke-width',1.5);cur.node().__x=x;
+  AXV.vaUpd=r=>{const x0=M.get(+r.i);if(!x0)return;const v=[0,1,2,3,4].map(q=>+x0['v'+q]);let best=-1,bv=0.005;v.forEach((a,q)=>{if(a>bv){bv=a;best=q;}});
+    AXV.vaBest=best;rows.forEach((o,q)=>{o.val.text((q===best?'▲ ':'')+(Math.abs(v[q])<0.005?'0.00':AXV.fv(v[q]))).style('fill',v[q]>0.005?'#2b8a3e':v[q]<-0.005?'#c62828':'var(--color-fg-muted)');o.bg.style('opacity',q===AXV.sel?.2:0);o.lab.style('font-weight',q===AXV.sel?700:400);});if(AXV.bdQ!=null&&AXV.bdS==='now')AXV.bdDraw();if(AXV.ptUpd)AXV.ptUpd(r);if(AXV.stripUpd)AXV.stripUpd(r);if(AXV.sbUpd)AXV.sbUpd(r);};
+  const tip=AX.tip(el);svg.append('rect').attr('x',LW).attr('y',m.t).attr('width',W-VW-LW).attr('height',5*RH).style('fill','transparent').style('cursor','pointer')
+    .on('mousemove',ev=>{const [px,py]=d3.pointer(ev);const tt=x.invert(px),q=Math.max(0,Math.min(4,Math.floor((py-m.t)/RH)));const d=D.reduce((a,b)=>Math.abs(b.t-tt)<Math.abs(a.t-tt)?b:a);
+      AX.show(el,tip,[`${d.t.toFixed(1)} s`+(d.d?` · dribble ${d.d} of this touch`:''),`#${L[q]?L[q].jersey:''} ${L[q]?L[q].name:''}: ${AXV.fv(d.v[q])}`],ev);})
+    .on('mouseleave',()=>{tip.hidden=true;}).on('click',ev=>{const tt=x.invert(d3.pointer(ev)[0]);AXV.stop();const k=R.findIndex(r=>Math.abs(+r.t-tt)<0.11);AXV.set(k>=0?k:AXV.i);});
+  AXV.set(AXV.i);});
+/* AX8I: value-added breakdown pop-up (exact split of the kept model into its parts) */
+AXV.PN=[['Getting open','space gained from the nearest defender'],['Toward the rim','ground gained toward the basket'],['Space beyond the arc','open space while outside the 3-point line'],['Spacing','distance kept from teammates, stepping out beyond the arc'],['Dribbling','extra value of ground gained on the dribble'],['Passing','advantage handed to a teammate with each pass (credited to the passer)']];
+AXV.partsCache={};AXV.parts=p=>{if(AXV.partsCache[p])return AXV.partsCache[p];const V=AX.rows('va');if(!V)return null;const m=new Map();V.forEach(r=>{if(+r.play===+p&&r.c)m.set(+r.i,String(r.c).split(',').map(x=>(+x)/1e5));});AXV.partsCache[p]=m;return m;};
+AXV.span=(q,s)=>{const R=AXV.rowsOf(AXV.play),M=AXV.parts(AXV.play),o=[0,0,0,0,0,0];if(!M)return o;R.forEach(r=>{const t=+r.t;if(!(t>s.a+1e-9&&t<=s.b+1e-9))return;const c=M.get(+r.i);if(!c)return;for(let j=0;j<6;j++)o[j]+=c[q*6+j];});return o;};
+AXV.spans=()=>{const R=AXV.rowsOf(AXV.play);if(!R.length)return [];const r=R[Math.max(0,Math.min(R.length-1,AXV.i))],t=+r.t,tmax=+R[R.length-1].t,dt=0.2;const S=[{id:'now',lab:'Last second',sub:`${Math.max(0,t-1).toFixed(1)}–${t.toFixed(1)} s, live`,a:t-1+dt/2,b:t+dt/2}];
+  AXV.W(AXV.P()).slice().sort((a,c)=>a.t0-c.t0).forEach((w,n)=>S.push({id:'w'+n,w,lab:`${w.kind==='Separation'?'Space (9 ft+)':'Defender beaten'} window`,sub:`${w.t0.toFixed(1)}–${w.t1.toFixed(1)} s`,a:w.t0+dt/2,b:w.t1+dt/2}));
+  S.push({id:'all',lab:'Whole possession',sub:`0–${tmax.toFixed(1)} s`,a:-1,b:tmax+1});return S;};
+AXV.bdOpen=q=>{AXV.bdQ=q;AXV.sel=q;if(AXV.pq!==q&&AXV.ptRender){AXV.pq=q;AXV.ptRender();}if(AXV.selMark)AXV.selMark();const S=AXV.spans();if(!AXV.bdS||!S.find(s=>s.id===AXV.bdS)){const R=AXV.rowsOf(AXV.play),t=R.length?+R[Math.max(0,AXV.i)].t:0;const sel=AXV.selWin?S.find(s=>s.w&&s.w.t0===AXV.selWin.t0&&s.w.kind===AXV.selWin.kind):null;const cur=S.find(s=>s.w&&t>=s.w.t0-1e-9&&t<=s.w.t1+1e-9);AXV.bdS=(sel||cur||S[0]).id;}AXV.bdDraw();};
+AXV.bdClose=()=>{AXV.bdQ=null;const o=document.querySelector('.ax .vx-bd');if(o)o.remove();};
+AXV.bdDraw=()=>{const q=AXV.bdQ;if(q==null)return;const p=AXV.P(),L=AXV.L(p),S=AXV.spans(),s=S.find(x=>x.id===AXV.bdS)||S[0];AXV.bdS=s.id;const v=AXV.span(q,s),tot=v.reduce((a,b)=>a+b,0);
+  const o=document.querySelector('.ax .vx-bdpanel');if(!o)return;o.replaceChildren();
+  const card=document.createElement('div');card.className='vx-bdcard';card.setAttribute('role','dialog');card.setAttribute('aria-label','Value added breakdown');o.appendChild(card);
+  const hd=document.createElement('div');hd.className='vx-bdhd';const sw=document.createElement('span');sw.className='vx-bdsw';sw.style.background=AXV.PC[q];const nm=document.createElement('b');nm.textContent=`#${L[q]?L[q].jersey:''} ${L[q]?L[q].name:''}`;
+  const pv=document.createElement('button');pv.className='vx-bdnav';pv.textContent='‹';pv.title='Previous attacker';pv.onclick=()=>AXV.select((q+4)%5);const nx=document.createElement('button');nx.className='vx-bdnav';nx.textContent='›';nx.title='Next attacker';nx.onclick=()=>AXV.select((q+1)%5);
+  const hint=document.createElement('span');hint.className='cap';hint.textContent='Value breakdown';hd.append(sw,nm,hint,pv,nx);card.appendChild(hd);
+  const tabs=document.createElement('div');tabs.className='vx-bdtabs';S.forEach(z=>{const b=document.createElement('button');b.className='vx-bdtab'+(z.id===s.id?' on':'');b.innerHTML='';const l1=document.createElement('span');l1.textContent=z.lab;const l2=document.createElement('small');l2.textContent=z.sub;b.append(l1,l2);b.onclick=()=>{AXV.bdS=z.id;AXV.bdDraw();};tabs.appendChild(b);});card.appendChild(tabs);
+  const big=document.createElement('div');big.className='vx-bdtot';const bn=document.createElement('span');bn.className='n';bn.textContent=(tot>0?'+':'')+tot.toFixed(3);bn.style.color=tot>0.0005?'#2b8a3e':tot<-0.0005?'#c62828':'var(--color-fg-muted)';const bl=document.createElement('span');bl.className='cap';bl.textContent=' expected points added, '+s.lab.toLowerCase()+' ('+s.sub+')';big.append(bn,bl);card.appendChild(big);
+  const eq=document.createElement('div');eq.className='vx-bdeq';const nz=v.map((a,j)=>[a,j]).filter(([a])=>Math.abs(a)>=0.0005);
+  if(!nz.length){eq.textContent='No measurable change in this span.';}else{nz.forEach(([a,j],n)=>{if(n){const op=document.createElement('span');op.className='op';op.textContent=a<0?'−':'+';eq.appendChild(op);}const c=document.createElement('span');c.className='chip '+(a>0?'pos':'neg');c.textContent=`${n===0&&a<0?'−':''}${Math.abs(a).toFixed(3)} ${AXV.PN[j][0].toLowerCase()}`;eq.appendChild(c);});const op=document.createElement('span');op.className='op';op.textContent='=';const c=document.createElement('span');c.className='chip tot';c.textContent=(tot>0?'+':tot<0?'−':'')+Math.abs(tot).toFixed(3);eq.append(op,c);}card.appendChild(eq);
+  const lim=Math.max(0.01,...v.map(Math.abs));const tb=document.createElement('div');tb.className='vx-bdbars';
+  v.forEach((a,j)=>{const r=document.createElement('div');r.className='vx-bdrow'+(Math.abs(a)<0.0005?' zero':'');const lb=document.createElement('div');lb.className='lb';const t1=document.createElement('b');t1.textContent=AXV.PN[j][0];const t2=document.createElement('small');t2.textContent=AXV.PN[j][1];lb.append(t1,t2);
+    const tr=document.createElement('div');tr.className='tr';const mid=document.createElement('i');mid.className='mid';const f=document.createElement('i');f.className='f '+(a>=0?'pos':'neg');const w=Math.abs(a)/lim*50;f.style.width=w+'%';f.style.left=a>=0?'50%':(50-w)+'%';if(a>=0)f.style.background=AXV.PC[q];tr.append(mid,f);
+    const vv=document.createElement('div');vv.className='vv';vv.textContent=Math.abs(a)<0.0005?'0.000':(a>0?'+':'−')+Math.abs(a).toFixed(3);vv.style.color=a>0.0005?'#2b8a3e':a<-0.0005?'#c62828':'var(--color-fg-muted)';
+    const sh=document.createElement('div');sh.className='sh';const ab=v.reduce((x,y)=>x+Math.abs(y),0);sh.textContent=ab>0.0005&&Math.abs(a)>=0.0005?Math.round(Math.abs(a)/ab*100)+'%':'';r.append(lb,tr,vv,sh);tb.appendChild(r);});card.appendChild(tb);
+  const ft=document.createElement('p');ft.className='cap vx-bdft';ft.textContent='Expected points. Each part is the kept model\u2019s weight times the change in that measure, so the parts add up exactly to the total; % is each part\u2019s share of all movement in the value. A pass counts for the passer at the release. Tested on unseen games; not causal and not a player rating.';card.appendChild(ft);};
+
+/* AX8I: continuous parts chart for one attacker (rolling last second, same as the value chart) */
+dash.draw('partschart',el=>{const R=AXV.rowsOf(AXV.play),M=AXV.parts(AXV.play);if(!R.length||!M)return AX.fail(el,'va');AX.ok(el);el.classList.add('vx-live');
+  const p=AXV.P(),L=AXV.L(p);if(AXV.pq==null)AXV.pq=0;
+  const render=()=>{el.replaceChildren();const q=AXV.pq,col=AXV.PC[q];
+    const chips=document.createElement('div');chips.className='vx-pchips';[0,1,2,3,4].forEach(i=>{const b=document.createElement('button');b.className='vx-pchip'+(i===q?' on':'');const sw=document.createElement('span');sw.className='vx-bdsw';sw.style.background=AXV.PC[i];const t=document.createElement('span');t.textContent=`#${L[i]?L[i].jersey:''} ${L[i]?L[i].name:''}`;b.append(sw,t);b.onclick=()=>AXV.select(i);chips.appendChild(b);});el.appendChild(chips);
+    const steps=R.map(r=>M.get(+r.i)||new Array(30).fill(0));
+    const D=R.map((r,k)=>{const v=[0,0,0,0,0,0];if(k>0)for(let j=Math.max(1,k-4);j<=k;j++)for(let c=0;c<6;c++)v[c]+=steps[j][q*6+c];return {t:+r.t,v};});
+    const RH=40,LW=170,VW=58,W=el.clientWidth||520,m={t:6,b:22},H=m.t+6*RH+m.b,tmax=d3.max(R,r=>+r.t)||1;
+    const lim=Math.max(.02,d3.quantile(D.flatMap(d=>d.v.map(Math.abs)),.995)||.02);
+    const svg=d3.select(el).append('svg').attr('viewBox',`0 0 ${W} ${H}`).attr('role','img').attr('aria-label','Value added by part for the selected attacker, last second, over the possession');
+    const x=d3.scaleLinear().domain([0,tmax]).range([LW,W-VW]);
+    svg.append('g').attr('transform',`translate(0,${m.t+6*RH})`).call(d3.axisBottom(x).ticks(8).tickFormat(t=>t+' s')).call(g=>g.select('.domain').remove());
+    const rows=[];
+    AXV.PN.forEach(([nm,ds],c)=>{const y0=m.t+c*RH,mid=y0+RH/2,y=d3.scaleLinear().domain([-lim,lim]).range([y0+RH-3,y0+3]);const g=svg.append('g');
+      const bg=g.append('rect').attr('x',0).attr('y',y0).attr('width',W).attr('height',RH).style('fill',col).style('opacity',0);
+      g.append('line').attr('x1',LW).attr('x2',W-VW).attr('y1',mid).attr('y2',mid).style('stroke','var(--cds-chart-grid)');
+      const cl=v=>Math.max(-lim,Math.min(lim,v));
+      g.append('path').datum(D).attr('d',d3.area().x(d=>x(d.t)).y0(mid).y1(d=>y(Math.max(0,cl(d.v[c]))))).style('fill',col).style('opacity',.75);
+      g.append('path').datum(D).attr('d',d3.area().x(d=>x(d.t)).y0(mid).y1(d=>y(Math.min(0,cl(d.v[c]))))).style('fill','#c62828').style('opacity',.45);
+      g.append('path').datum(D).attr('d',d3.line().x(d=>x(d.t)).y(d=>y(cl(d.v[c])))).style('fill','none').style('stroke',col).attr('stroke-width',1.2);
+      const lab=g.append('text').attr('x',4).attr('y',mid-5).style('font-size','12px').style('fill','var(--color-fg)').text(nm);
+      g.append('text').attr('x',4).attr('y',mid+9).style('font-size','9.5px').style('fill','var(--color-fg-muted)').text(ds.length>34?ds.slice(0,33)+'…':ds).append('title').text(ds);
+      const val=g.append('text').attr('x',W-4).attr('y',mid).attr('text-anchor','end').attr('dominant-baseline','central').style('font-size','13px').style('font-weight',700).style('font-variant-numeric','tabular-nums');
+      rows.push({bg,lab,val});});
+    AXV.S(p).forEach(e=>{const v=Math.min(e.t,tmax);svg.append('line').attr('x1',x(v)).attr('x2',x(v)).attr('y1',m.t).attr('y2',m.t+6*RH).style('stroke','var(--color-fg)').attr('stroke-dasharray','3 2').attr('stroke-width',1.2).style('opacity',.6);});
+    const cur=svg.append('line').attr('class','vx-cursor').attr('y1',m.t).attr('y2',m.t+6*RH).style('stroke','var(--color-fg)').attr('stroke-width',1.5);cur.node().__x=x;
+    AXV.ptUpd=r=>{const k=R.findIndex(z=>+z.i===+r.i);if(k<0)return;const v=D[k].v;let best=-1,bv=0.0015;v.forEach((a,c)=>{if(Math.abs(a)>bv){bv=Math.abs(a);best=c;}});
+      rows.forEach((o,c)=>{o.val.text(Math.abs(v[c])<0.0005?'0.000':(v[c]>0?'+':'−')+Math.abs(v[c]).toFixed(3)).style('fill',v[c]>0.0005?'#2b8a3e':v[c]<-0.0005?'#c62828':'var(--color-fg-muted)');o.bg.style('opacity',c===best?.14:0);o.lab.style('font-weight',c===best?700:400);});};
+    const tip=AX.tip(el);svg.append('rect').attr('x',LW).attr('y',m.t).attr('width',W-VW-LW).attr('height',6*RH).style('fill','transparent').style('cursor','pointer')
+      .on('mousemove',ev=>{const [px,py]=d3.pointer(ev);const tt=x.invert(px),c=Math.max(0,Math.min(5,Math.floor((py-m.t)/RH)));const d=D.reduce((a,b)=>Math.abs(b.t-tt)<Math.abs(a.t-tt)?b:a);
+        AX.show(el,tip,[`${d.t.toFixed(1)} s · #${L[q]?L[q].jersey:''} ${L[q]?L[q].name:''}`,`${AXV.PN[c][0]}: ${(d.v[c]>0?'+':'')+d.v[c].toFixed(3)}`,`All parts: ${AXV.fv(d.v.reduce((a,b)=>a+b,0))}`],ev);})
+      .on('mouseleave',()=>AX.hide&&AX.hide(tip))
+      .on('click',ev=>{const [px]=d3.pointer(ev);const tt=x.invert(px);AXV.stop();AXV.set(Math.max(0,R.findIndex(r=>+r.t>=tt-0.1)));});
+    const ri=R[Math.max(0,Math.min(R.length-1,AXV.i))];if(ri)AXV.ptUpd(ri);};
+  AXV.ptRender=render;render();});
+
+dash.draw('bdpanel',el=>{const R=AXV.rowsOf(AXV.play),M=AXV.parts(AXV.play);if(!R.length||!M)return AX.fail(el,'va');AX.ok(el);if(!el.classList.contains('vx-bdpanel'))el.classList.add('vx-bdpanel');AXV.bdS=null;AXV.selWin=null;AXV.bdOpen(AXV.bdQ==null?(AXV.pq||0):AXV.bdQ);});
+
+AXV.select=q=>{AXV.bdOpen(q);};
+AXV.selMark=()=>{const q=AXV.sel;if(q==null)return;
+  document.querySelectorAll('.ax .vx-lineup li').forEach(li=>{const on=li.dataset.slot!=='d'&&+li.dataset.slot===q;li.classList.toggle('sel',on);li.style.setProperty('--selc',AXV.PC[+li.dataset.slot]||'var(--color-fg)');});
+  if(AXV.vaRows)AXV.vaRows.forEach((o,k)=>{o.bg.style('opacity',k===q?.2:0);o.lab.style('font-weight',k===q?700:400);});
+  document.querySelectorAll('.ax .vx-court svg .pl').forEach((c,k)=>{if(k<5){c.style.stroke=k===q?AXV.PC[q]:'var(--color-panel)';c.setAttribute('stroke-width',k===q?3:1);}});
+  document.querySelectorAll('.ax .vx-pchip').forEach((b,k)=>b.classList.toggle('on',k===q));};
+
+AXV.netCache={};AXV.net=p=>{if(AXV.netCache[p])return AXV.netCache[p];const M=AXV.parts(p);if(!M||!M.size)return null;const o=[0,0,0,0,0];M.forEach(c=>{for(let q=0;q<5;q++)for(let j=0;j<6;j++)o[q]+=c[q*6+j];});AXV.netCache[p]=o;return o;};
+
+/* compact advantage-window strip under the game picker */
+dash.draw('advstrip',el=>{const p=AXV.P();el.replaceChildren();if(!p)return;const W=AXV.W(p).slice().sort((a,c)=>a.t0-c.t0);
+  const lab=document.createElement('span');lab.className='vx-slab';lab.textContent=W.length?'Advantage windows':'No advantage window';el.appendChild(lab);
+  const chips=[];W.forEach(w=>{const b=document.createElement('button');b.className='vx-wchip';const k=w.kind==='Separation'?'Space':'Defender beaten';
+    const how=w.how==='defence recovered'?'defence recovered':w.how==='ball moved'?'ball moved':'possession ended';
+    const t=document.createElement('b');t.textContent=`${w.t0.toFixed(1)}–${w.t1.toFixed(1)} s`;const d=document.createElement('span');d.textContent=` ${k} · ${how}`;b.append(t,d);
+    b.title=`${k} advantage from ${w.t0.toFixed(1)} s to ${w.t1.toFixed(1)} s (${w.dur.toFixed(1)} s); ${how}. Click to jump there and show it in the breakdown panel.`;
+    b.onclick=()=>{AXV.selWin=w;AXV.bdS=null;if(AXV.bdQ!=null)AXV.bdOpen(AXV.bdQ);const R=AXV.rowsOf(AXV.play);AXV.stop();AXV.set(Math.max(0,R.findIndex(r=>+r.t>=w.t0-1e-9)));};
+    el.appendChild(b);chips.push([b,w]);});
+  const end=document.createElement('span');end.className='vx-wend';el.appendChild(end);
+  const S=AXV.S(p),last=S.length?S[S.length-1]:null;const OUT={FOU:'Foul',TO:'Turnover','Out of Bounds':'Out of bounds'};
+  AXV.stripUpd=r=>{const t=+r.t;chips.forEach(([b,w])=>b.classList.toggle('now',t>=w.t0-1e-9&&t<=w.t1+1e-9));
+    if(last){const RR=AXV.rowsOf(AXV.play),tm=RR.length?+RR[RR.length-1].t:0;const shown=AXV.spoil||t>=Math.min(last.t_end,tm)-1e-9;end.replaceChildren();const a=document.createElement('span');a.className='cap';a.textContent='Ended: ';const v=document.createElement('b');
+      if(shown){v.textContent=`${last.made?(last.three?'made 3':'made 2'):(last.blocked?'blocked shot':'missed '+(last.three?'3':'2'))} at ${last.t.toFixed(1)} s`;v.style.color=last.made?'#2b8a3e':'#c62828';}
+      else{v.textContent=`shot at ${last.t.toFixed(1)} s`;const h=document.createElement('span');h.className='cap';h.textContent=' (result hidden until it lands)';end.append(a,v,h);return;}
+      end.append(a,v);}
+    else{end.replaceChildren();const a=document.createElement('span');a.className='cap';a.textContent='Ended: ';const v=document.createElement('b');v.textContent=(OUT[p.outcome]||p.outcome||'no shot').toLowerCase();end.append(a,v);}};
+  const R=AXV.rowsOf(AXV.play);if(R.length)AXV.stripUpd(R[Math.max(0,Math.min(R.length-1,AXV.i))]);});
+
+/* scoreboard: score at the start of the possession, period, live game clock (SkillCorner tracking gameClock) */
+AXV.gcf=v=>{if(v===null||v===undefined||v==='')return '—';v=+v;if(v<60)return v.toFixed(1);const m=Math.floor(v/60),x=Math.floor(v-m*60);return m+':'+String(x).padStart(2,'0');};
+dash.draw('scoreboard',el=>{const p=AXV.P();el.replaceChildren();if(!p)return;const mk=(c,t)=>{const s=document.createElement('span');s.className=c;s.textContent=t;el.appendChild(s);return s;};
+  mk('tm',p.offence).title=p.offence+' (offence)';mk('sc',`${p.off_score??'—'} – ${p.def_score??'—'}`);mk('tm',p.defence).title=p.defence+' (defence)';
+  mk('pd',+p.period<=4?'Q'+p.period:'OT'+(+p.period-4));const gc=mk('gc','—');gc.title='Game clock (SkillCorner tracking)';
+  const sm=document.createElement('small');sm.textContent='Score at the start of the possession · offence first · game clock live';el.appendChild(sm);
+  AXV.sbUpd=r=>{gc.textContent=AXV.gcf(r.gc);};const R=AXV.rowsOf(AXV.play);if(R.length)AXV.sbUpd(R[Math.max(0,Math.min(R.length-1,AXV.i))]);});
+/* keep the layout's proportions on screens wider than the reference width: scale the whole tool uniformly */
+(function(){const REF=1080;const ax=document.querySelector('.ax');if(!ax||!window.ResizeObserver)return;const host=ax.parentElement;
+  const fit=()=>{const cs=getComputedStyle(host),W=host.clientWidth-parseFloat(cs.paddingLeft||0)-parseFloat(cs.paddingRight||0);
+    if(W>REF+8){const k=Math.min(2,W/REF);ax.style.width=REF+'px';ax.style.maxWidth=REF+'px';ax.style.margin='0';ax.style.transformOrigin='0 0';ax.style.transform=`scale(${k})`;ax.style.marginBottom=(ax.offsetHeight*(k-1))+'px';if(k<W/REF)ax.style.marginLeft=((W-REF*k)/2)+'px';}
+    else{ax.style.width='';ax.style.maxWidth='';ax.style.margin='';ax.style.transform='';ax.style.marginBottom='';}};
+  let raf=0;const go=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(fit);};new ResizeObserver(go).observe(host);new ResizeObserver(go).observe(ax);window.addEventListener('resize',go);go();})();
+
+</script>

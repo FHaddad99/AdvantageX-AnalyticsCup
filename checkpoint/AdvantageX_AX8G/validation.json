@@ -1,0 +1,76 @@
+{
+ "checks": [
+  {
+   "check": "prereg hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "unit count",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "dribble windows",
+   "ok": true,
+   "detail": "25329"
+  },
+  {
+   "check": "M4 relative MSE vs M3 (independent dribbles, sklearn)",
+   "ok": true,
+   "detail": "(np.float64(-0.018386678096076636), -0.018386678096076636)"
+  },
+  {
+   "check": "M4 games better",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "check": "keep decision follows rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "P2 unit count",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "dribble numbers within touch range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "P2 bin 1-2 mean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "P2 bin 3-5 mean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "P2 bin 6-9 mean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "P2 bin 10+ mean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "per-dribble values recomputed from positions (60)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "display rule",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 14,
+ "total": 14
+}

@@ -1,0 +1,15 @@
+{
+  "fits": 153,
+  "labelled_pairs": [
+    3902,
+    6100,
+    1453
+  ],
+  "metrics": 24,
+  "pairs": 1773200,
+  "rows": 88660,
+  "scope": "Source event identity and eligibility, point labels, score support, training isolation, exact trigger reapplication, AP/AUC and one-to-one counts. Numerical model bytes audited by isolated replay; no independent video truth.",
+  "status": "PASS",
+  "triggers": 34291,
+  "valid_events": 2888
+}

@@ -1,0 +1,275 @@
+[
+ {
+  "ax6k_config": "baseline",
+  "config": "baseline",
+  "family": "off_ball_screens",
+  "game": 114099,
+  "objective": null
+ },
+ {
+  "ax6k_config": "baseline",
+  "config": "baseline",
+  "family": "picks",
+  "game": 114099,
+  "objective": null
+ },
+ {
+  "ax6k_config": "baseline",
+  "config": "baseline",
+  "family": "handoffs",
+  "game": 114099,
+  "objective": null
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "peak_1.5_0.65",
+  "family": "off_ball_screens",
+  "game": 114086,
+  "objective": {
+   "prior_observable_recall25": 0.8541666666666666,
+   "rank": [
+    0.5682656826568265,
+    0.6051660516605166,
+    0.44
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_3_0.65",
+  "family": "picks",
+  "game": 114086,
+  "objective": {
+   "prior_observable_recall25": 0.8538461538461538,
+   "rank": [
+    0.7132867132867133,
+    0.7762237762237763,
+    0.6580645161290323
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_0.75_0.65",
+  "family": "handoffs",
+  "game": 114086,
+  "objective": {
+   "prior_observable_recall25": 0.8846153846153846,
+   "rank": [
+    0.3188405797101449,
+    0.3333333333333333,
+    0.19642857142857142
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_2_0.65",
+  "family": "off_ball_screens",
+  "game": 178442,
+  "objective": {
+   "prior_observable_recall25": 0.865,
+   "rank": [
+    0.6354378818737271,
+    0.7046843177189409,
+    0.5360824742268041
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_3_0.65",
+  "family": "picks",
+  "game": 178442,
+  "objective": {
+   "prior_observable_recall25": 0.879245283018868,
+   "rank": [
+    0.7133105802047781,
+    0.7952218430034129,
+    0.653125
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_3_0.65",
+  "config": "peak_1_0.4",
+  "family": "handoffs",
+  "game": 178442,
+  "objective": {
+   "prior_observable_recall25": 0.8648648648648649,
+   "rank": [
+    0.2949852507374631,
+    0.3775811209439528,
+    0.18867924528301888
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_2_0.65",
+  "family": "off_ball_screens",
+  "game": 179612,
+  "objective": {
+   "prior_observable_recall25": 0.8514851485148515,
+   "rank": [
+    0.5930680359435173,
+    0.6623876765083441,
+    0.49044585987261147
+   ]
+  }
+ },
+ {
+  "ax6k_config": "peak_4_0.65",
+  "config": "peak_4_0.65",
+  "family": "picks",
+  "game": 179612,
+  "objective": {
+   "prior_observable_recall25": 0.8788598574821853,
+   "rank": [
+    0.7202505219206681,
+    0.7724425887265136,
+    0.6472795497185742
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "peak_1_0.4",
+  "family": "handoffs",
+  "game": 179612,
+  "objective": {
+   "prior_observable_recall25": 0.8547008547008547,
+   "rank": [
+    0.27486437613019893,
+    0.3616636528028933,
+    0.1743119266055046
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_1.5_0.65",
+  "family": "off_ball_screens",
+  "game": 184439,
+  "objective": {
+   "prior_observable_recall25": 0.87,
+   "rank": [
+    0.5624421831637373,
+    0.6438482886216467,
+    0.45037037037037037
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "peak_3_0.65",
+  "family": "picks",
+  "game": 184439,
+  "objective": {
+   "prior_observable_recall25": 0.8835978835978836,
+   "rank": [
+    0.7075978511128166,
+    0.7689946277820414,
+    0.6323731138545954
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "peak_1_0.4",
+  "family": "handoffs",
+  "game": 184439,
+  "objective": {
+   "prior_observable_recall25": 0.8780487804878049,
+   "rank": [
+    0.2924281984334204,
+    0.37597911227154046,
+    0.18604651162790697
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_2_0.65",
+  "family": "off_ball_screens",
+  "game": 188630,
+  "objective": {
+   "prior_observable_recall25": 0.8513513513513513,
+   "rank": [
+    0.6251944012441679,
+    0.6858475894245724,
+    0.5289473684210526
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "peak_3_0.65",
+  "family": "picks",
+  "game": 188630,
+  "objective": {
+   "prior_observable_recall25": 0.8876860622462788,
+   "rank": [
+    0.7170035671819263,
+    0.7800237812128419,
+    0.645610278372591
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_0.75_0.65",
+  "family": "handoffs",
+  "game": 188630,
+  "objective": {
+   "prior_observable_recall25": 0.8708133971291866,
+   "rank": [
+    0.34146341463414637,
+    0.3860021208907741,
+    0.21934604904632152
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_1.5_0.65",
+  "family": "off_ball_screens",
+  "game": 191313,
+  "objective": {
+   "prior_observable_recall25": 0.8713826366559485,
+   "rank": [
+    0.596426370918053,
+    0.6678989525569933,
+    0.4883955600403633
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_3_0.65",
+  "family": "picks",
+  "game": 191313,
+  "objective": {
+   "prior_observable_recall25": 0.8563283922462942,
+   "rank": [
+    0.7135306553911205,
+    0.7938689217758985,
+    0.6709741550695825
+   ]
+  }
+ },
+ {
+  "ax6k_config": "confirm_4_0.65",
+  "config": "confirm_0.75_0.65",
+  "family": "handoffs",
+  "game": 191313,
+  "objective": {
+   "prior_observable_recall25": 0.8729508196721312,
+   "rank": [
+    0.3395225464190981,
+    0.376657824933687,
+    0.21645997745208567
+   ]
+  }
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "stage": "AX7W",
+ "written_utc": "2026-12-18T08:38:45Z",
+ "title": "Clean test of secondary-action suppression after a stifled primary, and a transition check of the advantage line",
+ "why": "AX7V withdrew AX6Q H1: its stifle window and secondary-gain window shared frames. This stage redesigns the test so that no frame can enter both.",
+ "inputs": "AX6Q authenticated prefix (sha256 8b038c6e...aadd): AX6K detections TRIG (forward 'O0', held 'A'), state index pos, HLGS EPS held/forward, X, chance info; AX6F states; AX7C xrest; AX7V tracking_conf.npz (only for the transition check's tracking subset, not used in decisions).",
+ "units": "Primary = first recognised action in a chance with a finite EP at f0 and f0+W. Secondaries = every later recognised action (different pair or family) starting in [f0+W, f0+W+75 frames] with finite EP at fS and fS+50. Every primary-secondary pair is a row; clustering by game in the bootstrap handles dependence.",
+ "stifle_definitions": {
+  "S_EP": "EP(f0+W) - EP(f0) <= 0",
+  "S_GEO": "geometry only, no value model: over the states in [f0, f0+W] the ball handler's separation never reaches 9.0 ft (AX7E SEP threshold) and the goal-side margin never drops to 0.45 ft or below (AX7E BEAT threshold)"
+ },
+ "W": "primary 1 s (25 frames); sensitivity 2 s (50 frames)",
+ "outcomes": {
+  "O1": "secondary EP gain EP(fS+50) - EP(fS)",
+  "O2": "luck-free possession value from the secondary's start, xrest(fS) (AX7C)"
+ },
+ "model": "OLS of outcome on stifled + shot clock at fS + seconds into chance at fS + action family dummies (picks, handoffs, off-ball screens base) + EP(fS) level; coefficient on stifled; whole-game bootstrap 10,000 draws, seed 62031; forward (7 games, O0) and held (10 games, A).",
+ "power": "minimum detectable effect MDE = 2.8 x bootstrap SE of the stifled coefficient (80% power, two-sided 5%), reported for every cell before interpreting it.",
+ "decision": {
+  "suppression_supported": "primary cell (W = 1 s, O1) shows held 95% CI below 0 AND forward estimate below 0 for BOTH S_EP and S_GEO",
+  "suppression_absent": "primary cell held 95% CI includes 0 and MDE <= 0.05 EP for both stifle definitions: report as no detectable suppression larger than the MDE",
+  "otherwise": "inconclusive: report estimates and MDEs; no claim either way",
+  "O2_and_W2": "sensitivity only; reported, never used to overturn the primary decision"
+ },
+ "transition_check": {
+  "what": "leave-one-game-out offset: for each held-out game, shift HLGS held EP in transition states by the mean (y - EP) in transition states of the other nine games",
+  "fixed_if": "pooled corrected transition bias 95% whole-game CI within [-0.02, 0.02] AND corrected squared error lower than uncorrected in at least 7 of the 10 games that have transition states",
+  "consequence": "if fixed, the viewer and later stages use the offset-corrected line in transition; else transition stays flagged"
+ },
+ "limits": "Ten games; recognised actions come from the AX6K detector (F1 0.68), so misses dilute effects toward zero; associational."
+}

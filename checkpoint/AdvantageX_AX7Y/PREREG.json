@@ -1,0 +1,18 @@
+{
+ "stage": "AX7Y",
+ "written_utc": "2026-12-18T08:57:52Z",
+ "title": "Context factors for the expected-advantage baselines (Fadi's list) and the individual-value gate re-run",
+ "base": "AX7X: same measures (DEF, OFF, CAP), units, leave-one-game-out HGB with the same hyperparameters, base features = 19 AX6F state features + EP(t)",
+ "candidate_groups": {
+  "G1_gravity": "teammate shooting gravity: for each of the 4 off-ball offensive players, season 3PA per game x shrunk 3P% x 3 ((3PM + 7) / (3PA + 20)), leave-own-game-out (this game's 3PA/3PM from the provider shots removed); features: sum and max over the 4",
+  "G2_offball_motion": "off-ball offensive movement: mean speed of the 4 off-ball players, and the number moving toward the rim faster than 6 ft/s (provider-tracking velocities from the AX6E state builder)",
+  "G3_defender_reaction": "defender reaction: nearest defender's closing speed toward the ball handler (ft/s), mean speed of the 5 defenders, nearest defender's speed",
+  "G4_clock_situation": "game clock left in the period at t, indicator 2-for-1 window (24 to 44 s left in the period), indicator shot clock off (< 24 s left), shot clock minus period clock when both run",
+  "G5_score": "score margin for the offence at chance start and its absolute value",
+  "G6_defender_capability": "who the defenders are and what they can do, learned online inside the same game (most players appear in one game, and the season aggregates hold no defensive data): for each on-court defender, peak speed (95th percentile) and mean closing speed toward the ball handler when nearest, from strictly earlier chances of the same game, shrunk toward the game's earlier all-defender mean with weight 25 states; features: mean peak speed of the 5 defenders, nearest defender's peak speed and prior closing speed"
+ },
+ "keep_rule": "a group is kept for a measure if adding it to the base lowers held-out MSE in >= 7 of 10 games AND the pooled relative MSE change has a whole-game bootstrap 95% CI below 0 (2,000 draws, seed 62031). The final model adds all kept groups and is reported against the base.",
+ "individual_gate": "re-run the AX7X individual rule unchanged (players >= 150 states; DerSimonian-Laird; Q p < 0.05; half-split permutation p < 0.05; Spearman-Brown >= 0.5) on values from the final model. Publish only if it passes.",
+ "caveats": "Season aggregates include later games (season context, not strictly prospective). Velocities come from the provider tracking (smoothed). Associational.",
+ "amendment": "G6 added at Fadi's request before any AX7Y result existed; the rest of the plan is unchanged."
+}

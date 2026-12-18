@@ -1,0 +1,1 @@
+2026-12-17: owner approved continuity V2 and proceeding to R2B. Spatial recognition executed all 10 games, 1319 chances. See R2B summary and README for counts, thresholds and limitations. No frozen model or optimization. Preserve compact checkpoint and original Master_Data.zip only. Previous archives not required.

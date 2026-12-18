@@ -1,0 +1,491 @@
+{
+ "ax6c_python_tested": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+ "ax6d_python_tested": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+ "ax6e_python_tested": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+ "ax6l_python_tested": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+ "ax6m_python_tested": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+ "ax6n_python_tested": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+ "ax6o_python_tested": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+ "ax6p_python_tested": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+ "ax6q_python_tested": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+ "ax7a_python_tested": "3.13.18",
+ "ax7b_python_tested": "3.13.18",
+ "ax7c_python_tested": "3.13.18",
+ "ax7d_python_tested": "3.13.18",
+ "ax7e_python_tested": "3.13.18",
+ "ax7f_python_tested": "3.13.18",
+ "ax7v_python_tested": "3.13.18",
+ "ax7w_python_tested": "3.13.18",
+ "ax7x_python_tested": "3.13.18",
+ "ax7y_python_tested": "3.13.18",
+ "checkpoint": "AX7Y",
+ "p2a_expected": {
+  "events.json": {
+   "decompressed": false,
+   "sha256": "d2867d13bd877d315e2b98097328f8832e26272a4114e058280ae88c05175da4"
+  },
+  "metadata.json": {
+   "decompressed": false,
+   "sha256": "52c69256ba20100c6d21d26652c7a45b52dd81998e1bfbdcadcdc178950c0698"
+  },
+  "report.json": {
+   "decompressed": false,
+   "sha256": "320850374bdfbd462af9031d4abdd4891a700d4d6966ad740e40dfb8bbd26f50"
+  },
+  "states.jsonl.gz": {
+   "decompressed": true,
+   "sha256": "5b336bbfc52067014b3dfaf20233695218f538d3f8c3130134fb9d8f39f0a755"
+  }
+ },
+ "python_tested": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+ "replay_expected": {
+  "AdvantageX_AX1": {
+   "rows.jsonl": "6c57f9c94f57cd4fe5316d3f6874dc809c9a7128e971df106f0b48f4f02422fb",
+   "summary.json": "ab211f290ff14341a3d2a4c055eed4b040f9beb67b0db6b2459a5e841a61a0f5"
+  },
+  "AdvantageX_AX1B": {
+   "rows.jsonl": "5315baa159052b3d8d88442252b5af93502c19a45459bc6f48b82fe421a6765c",
+   "summary.json": "52434432b564e05322cb09be656080929836206fea6adf56b3c7d0f1690dc108"
+  },
+  "AdvantageX_AX2": {
+   "rows.jsonl": "21ead0f0fd66e19d871d43508694ad0670ba1fd0698b1f9c6112b360080f2175",
+   "summary.json": "371464abee8a85e432857f648f1ea4174621c495ed0278e684f62dc3141a41ea"
+  },
+  "AdvantageX_AX2B": {
+   "rows.jsonl": "7e8a50fe7f705916634197bf9bf3fa1036080a0edba5855d9c9438bd28ce5c0d",
+   "summary.json": "43b2b52a112db34c01aadce2f829dbac8fc89b2a6af9347d2c117ef1c851956c"
+  },
+  "AdvantageX_AX2C": {
+   "drive_events.jsonl": "fdb5e4a14119ab126ceb199954bcc65f39b1af5cd12ce8d73eaefeaf41dc0ad0",
+   "drive_predictions.jsonl": "7764d831e46f6173cd0bb5990bbc49b770daa475fcf509a43c5afe1a74cb04b1",
+   "envelope_evaluation.jsonl": "081cedca1023d81e7901f1f25d37c2086b31c282f651f9c58506e4487b415a19",
+   "pick_events.jsonl": "6fa8cf1d2c5c6a9bb489c70cc581e2c413e38d15583ced01c581e76bc14762ee",
+   "qualification.json": "65185d21864d85818bcb2b2e93f6cd3352fab1648d2e8ed644803db295e6bc6a",
+   "rows.jsonl": "837824d4e5f3bc49afdb69dcd3cf6e6aceed662b0c0cb12ee8ed6086c5aadf5f",
+   "summary.json": "ee2dbede336a464ee98e6d420adc97919522092602b1363bca59884e31704815"
+  },
+  "AdvantageX_AX3A": {
+   "predictions.jsonl": "cfb3e55eb28b846a7627d68bf8a555bc38976bacc566ce9aed029f9466c4fc1c",
+   "rows.jsonl": "5df44defe293d2b099cb8b7ed533f84ab51944752b45860d3a688e937743ee11",
+   "summary.json": "5e0f642f815c6d741f375240b68316d9cd1d07041a49c302c18e5524de861270"
+  },
+  "AdvantageX_AX3B": {
+   "candidates.jsonl": "d1f1e16d4d151ea9665c1f20fa53b878b9ebb1cce2c53cc3945d39bcc832224c",
+   "clock_rows.jsonl": "ff677d542782e67418e2586ec4220210c77bf789fb8a165a5841b88dde3f3be5",
+   "pass_rows.jsonl": "3947f7a1da4a33efe07444279f231825b3d623139f908e7b1b7c33e2c943b1e0",
+   "summary.json": "bfdb968751c1a2d3e6bfe79f6e463882f5529006ee6213bec3097074fe2b0bb8"
+  },
+  "AdvantageX_AX3C": {
+   "possessions.jsonl.gz": "4093064234397502f147589ff71376675c5639565eed8486dcc3267b642fc727",
+   "states.jsonl.gz": "c1401f798c35fb0c32ca7f2e9cd8282fb84482f748e104ede790aed78eb4a7c6",
+   "summary.json": "c9efb722fdb8eae67b3da63e5d7cb34411a554acf64aac987ead235ef339c318"
+  },
+  "AdvantageX_AX3D": {
+   "pass_rows.jsonl": "b4f98c27cc714342c13f1e92790ca6ba59a20ea926ac50c0bd065eb05ef56f54",
+   "summary.json": "40ab928a69431c5e02ec5f12239f990b45c1599bcd4abdc52459337d15f8ff6f"
+  },
+  "AdvantageX_AX3E": {
+   "passes.jsonl": "ce570890102803dcbc96098c44e16411146c521d9f541ebfae260a9a075198d5",
+   "predictions.jsonl": "828c1c3dc61b7ab9ee1832e221b5ad87bad266c22f08682bb45ef4c80f33d6ae",
+   "shots.jsonl": "35d97fb479fa138413410fffac7282787825fa75b8fef198e2ab918d5f2e49bd",
+   "summary.json": "f2c668ac4d8468f7886408cba8bb3d03af91881340284b4c258301ec25463fab"
+  },
+  "AdvantageX_AX3F": {
+   "candidates.jsonl.gz": "635ec7057797090c40d17a42f6c56a440c66e32f842b55edb647dd9b16a45330",
+   "models.json": "793e13087a2a9f788bba3e7ed4ab7ebcacb9dacf081166b82cdad6c983a1a550",
+   "summary.json": "ecb10e842e781edf3b85bb4837b22288ec0f791c5becd33946a3a9fc152e2669"
+  },
+  "AdvantageX_AX4A": {
+   "events.jsonl.gz": "67e521feeb53299f8dfe295e9a4684eda4661afe08b83902a50d6dca16361cb3",
+   "summary.json": "ec9f3637f3c9f5572eebf2dcd5e688656eedab619253424467b81fcbacdc89a1"
+  },
+  "AdvantageX_AX4B": {
+   "events.jsonl.gz": "e289954a6bdc60110d4126d024f37fab1d03a1196fadfe76ad2306eb3cb7a494",
+   "summary.json": "6516b51467651dde7545e5a31838969b14f03eee1a50bd1c8e5328da790687fd"
+  },
+  "AdvantageX_AX4C": {
+   "rows.jsonl": "c6de018979bd436b98ecbc5481399745e81f7cf2a45d6519cd5006ebb367b79b",
+   "summary.json": "02cdb6f107b171e1c800c94a85b7eb7667b0dfab85702274537bce5ca6d2444e"
+  },
+  "AdvantageX_AX4D": {
+   "rows.jsonl": "694614fd23ae9427df4646a9ea7875e08c3bb8f50c279b29f5a24b39085c3f7e",
+   "shot_predictions.jsonl": "a9f0d78429bec8b3277046bae8fa4b048a4809a9c5f3e1e039e8f5150e0d687c",
+   "summary.json": "ba2952e0caa2930d91b9b8e74387eace8b0406b81237780f4c070e57010794ec"
+  },
+  "AdvantageX_AX4E": {
+   "predictions.jsonl": "9d15b4955f5bee034c7c9a1c5ceae532fc1ea109246563f9d4fbd534d769f406",
+   "rows.jsonl": "e8c8f7a9b38708a3bd9b044b86c0238ddf0258583a7abf52a67ce1056ce32b84",
+   "summary.json": "d6d0ad1af0ff4af27dbb7677e0c151dfcd9df4fdd2d89be07c462bb9eac1b253"
+  },
+  "AdvantageX_AX4F": {
+   "predictions.jsonl": "423cfe1d75ea60366a659b3cb852369da68a9107c0b64d027dde56b8acf13b0f",
+   "rows.jsonl": "8d3f2f7d3fe49650296985e05c410ac79b6f6e15bd7000d6efe9c9d6eaa79e6a",
+   "summary.json": "6b42d1d7e941c2a14b3dac36e4b625624a83928cc4718220d1f5080ef08a21f6"
+  },
+  "AdvantageX_AX5A": {
+   "predictions.jsonl.gz": "8f0e34314cf24905ddf930af05b478ea609c76c4123f67123749948555b16438",
+   "rows.jsonl.gz": "8c9cbf28dbec0f2a73e5d548ccf2cde38916769a47b039d3f7b9310be235011f",
+   "summary.json": "dbc7f36b7a261072ba940cda20779ff32d167310a087ef9446a7646c90344d6b"
+  },
+  "AdvantageX_AX5B": {
+   "predictions.jsonl.gz": "e963de608be256681eee24fdfaa49f037e8fd735da3599402cb3cf11adc7cf1b",
+   "rows.jsonl.gz": "fee7550f6f2ecc657e0b9d68f4279d5a2ef2c4537b7efe2f27523eb9e05f5abe",
+   "summary.json": "b653fc089d07fac51dda2a669a96d6bc722568b037f6ef8ce1a24ad255ecc29e",
+   "trajectories.jsonl.gz": "d68f31f440581823ddadb66493232a58eea65ab731f2fde94a0e64d295ec0425",
+   "trajectory_summary.json": "7981ce21ea7245b5ba8ec88e3ddd0ffe5843b36020a5d322cf6305936b07e178"
+  },
+  "AdvantageX_AX5C": {
+   "rows.jsonl": "6d2a0d9e2242a22cf98272f6335c3faa46a0739ad84451d71e85d4af3db52713",
+   "summary.json": "9341b3000da306eeeaa8bd11f118b38999886f276c58ea7a224ea650e77625f2"
+  },
+  "AdvantageX_AX5D": {
+   "predictions.jsonl": "c6e86787edf1d40c28185bd71e3efdce454bb3325e7ce1c1e90fa29be6b7567f",
+   "recovery.jsonl": "44c826a8159318bc2ea2b7c9466ebed3a9bbdb1ccedf054ac4ac72290c6da4f4",
+   "summary.json": "64370d582d883b3bd1dd010152e2a2993560ab82deb8c0a8c04decfcbea9cf79"
+  },
+  "AdvantageX_AX6A": {
+   "player_context.jsonl": "7b03d824f562f6a965eb6ed39060ab109942357c7501e06f80a29819f101da4c",
+   "roles.jsonl": "c2f64362c4636c02e9c5f56eef0e5cec8865abc8044d54913a4f553c76747a9f",
+   "summary.json": "4d1787263af03e2835e2602ed5aeda2509c81e5e7cfcc13d9b063357fc4ddc2d"
+  },
+  "AdvantageX_AX6B": {
+   "contributions.jsonl.gz": "bc01f9164599e27ffc7319003ce1da5e3b4d3ead7b3025e15d6f9e65f29ee9e1",
+   "players.json": "f219ab7410778e222d44472fa4667291c8b77ceb4cc941f6be6565cb85bd1507",
+   "summary.json": "f14336cb58ddbb963e4fbfc5edc63cee599f36c4ebce5185d738e39f41086717"
+  },
+  "AdvantageX_AX6C": {
+   "acceptance.json": "7ab2a404bbd75255ded3ba89cc9b365e788859fb6989c64d3a396e2901e0ccc3",
+   "benchmark.json": "a776bb7aa3ad5b4003f4fa2c9a35a5c07e3f250e7e40c4f4372bf335268981da",
+   "exact.jsonl.gz": "d94210cbca41cc5c49b84dd6f0d3664ae92ec5b0779a803ca499459305c6876a",
+   "player_exposure.json": "1ca49820dc0d5be856308a5d05be4026320ed93e4cbe366f446f0e92b2ae8fdd",
+   "summary.json": "271671ac5f201f32e5f9104cbadf27e275fb6432b6aedd63a91486ed8109795e"
+  },
+  "AdvantageX_AX6D": {
+   "acceptance.json": "ffd59a1c173e40fa13650c29206f650a2d1dd1d6dc3875de5adcce0ddccd1058",
+   "player_role_exposure.json": "569f68bf27c125f13a53f7721fcc462651a19946ec2b648b0921f437184f8672",
+   "predictions.npy.gz": "348ec7eb9ed957092a0dd7bb0756d41af8e8c73876653a0a38e2fa3c4dc31ff8",
+   "profiles.jsonl.gz": "a3e92bf4c11dc28596ea40763813dc08aa4123aee3c7b24d5696b73b7b99d07e",
+   "summary.json": "e6d85c8d37efe1f08541acbbdd2625371dba5382eb44a8e2f888e8686d4ce480"
+  },
+  "AdvantageX_AX6E": {
+   "acceptance.json": "fea095ececb2d97ad4aee18e42c60125cd35b43b55e9c1ee2c294fc4e1287e54",
+   "fit_receipts.json": "4b1d6bc42c992dbd2c1bdaa934ebe7ef4f1824291cb0381fda7e0760066d1bab",
+   "masks.npy.gz": "9d011d52c7aa2423c7fd6aa13f28f25daf4a66a497b045e71a3752437850bfdc",
+   "predictions.npy.gz": "90080df0db63291d2c1a8fab4e90ab367e981eacd70dcd55996febcb553022e4",
+   "profiles.jsonl.gz": "9ce7b31091c3f56d1ba7e82ed8c263ca1b004080e9a33895d583d260a3b5fc3a",
+   "summary.json": "821ded15e1c736d48c606adc4564869908adf1c691ffce01131fd9cb0526d718"
+  },
+  "AdvantageX_AX6F": {
+   "acceptance.json": "652a390f34c80e895f16758bd51a0f4d4b1e23a1d9470ae1fee4d1d06b7948e0",
+   "active.npy.gz": "dcfe1ffa3abe35dea5e44ec98879157e2fdc02e4116baaf73f71e5aacb083143",
+   "fit_receipts.json": "8f92991239750904c8ff872635494c7cb5332388dc213559637e7f9602f496a2",
+   "labels.npy.gz": "2575557780fcfaa9b0415d6ead300483666d4a4f82ff69e3e994c882882e7b8d",
+   "predictions.npy.gz": "ce45a55999d93f0eaac842911b55f33a506d171f14c91203f09824722065e552",
+   "summary.json": "fdaec81773b2d1effd2ef3918aa8f3ad42930c34f865e0fd85e1bc7e781e117b"
+  },
+  "AdvantageX_AX6G": {
+   "acceptance.json": "002419432a782438e61862f5d58a2b16ffb193dd96386b06862742f77ff239db",
+   "fit_receipts.json": "d254df691c777065d43b3cee4472aec293b46afabce06301ea6e0195bb733659",
+   "inner_predictions.npy.gz": "ab757324786280faa44a679a70bae81ae1ae118ac895153d2961dc7e50c3aacb",
+   "masks.npy.gz": "947d3530f989d325572695e2191897641f82cb732f8004d51225e366fbcace74",
+   "predictions.npy.gz": "10f63e25af5ec512c27a698496fea6b30d7f2b90ab2760d7c8a4d35e0042b65b",
+   "summary.json": "182e499af450fd6cc2c475f025b941c371b0d4f9202e7c89e92f76ab6f8234ca"
+  },
+  "AdvantageX_AX6H": {
+   "acceptance.json": "bde7bfad2308669cdc64b69f53e03b64775b12ff20457d09cd80545e9866c97d",
+   "assignment.npy.gz": "8ed553de9b8c109b15eb4f6978e0991aee8ba6b3415db47f69b249a8ad7db7db",
+   "fit_receipts.json": "9f21975281dee464b1a0b5e4676adfb3bdc191c18103c20bdf0965dfaff052ae",
+   "masks.npy.gz": "3abc53b121c9fe2b340fa80cf31fddcadb935270b9980709a0fffb4b5b7ae6c9",
+   "predictions.npy.gz": "a60b561495167d8bed18b49a33b950c6d8e17e0bead1e098281e0584e1096349",
+   "profile_receipts.json": "65449438ab649c2092a9b88c9bcf41b42e22289cd52c81d8094ce0a721e61cbb",
+   "summary.json": "d07a8cdf3fbaca365b5df57b0a5af927b5eb35cacb8b0ee7edd054e9af7ae3d3"
+  },
+  "AdvantageX_AX6I": {
+   "acceptance.json": "57885b5d39cee1c9c17dd49ab08ca14c77fc8b058b499731b0cbfbb473af21e4",
+   "features.npy.gz": "6deb4f1e2db5a9dea89e7c44de62cd1aa4d6c259f9391f2427c0d9d1e32483f5",
+   "fit_receipts.json": "5fc7dcb861f08d348f24bd87283c8e4a27f8124b2217af7ea99ed2e8d185e532",
+   "masks.npy.gz": "52fb103196defa94856e10bed23fa222b3d84848132c3ed9c10b0bb3c4c3c6f0",
+   "predictions.npy.gz": "93bcacf557989e4413ad67dc4d16a87e3a3d661a655a7384326518cfd204c3a1",
+   "summary.json": "a643093005ef09e4ed68c8b005af6314a7ffc5134e32bcd5ca52f110bee5dfdb",
+   "temporal.npy.gz": "1fc164d1998d52f13b90abd91906a05cebeaae7fde6ace010a6a67bfd4381ad8"
+  },
+  "AdvantageX_AX6J": {
+   "acceptance.json": "664e368c663e2f21b082010964bf437087e2132f2260be667cdfd6a554c8a7df",
+   "events.json": "cabc9c9425a9cee0d31642377165d8d463d8b78d7703f6c76f9e3a7a44e68406",
+   "fit_receipts.json": "57a0bf96d047465dcf140d4b58d8a4e8f96dbf2b3abcc9c99602284703d1837b",
+   "game_diagnostics.json": "087c4cdff350d6a270634b645b13604063420fde7681c18b931384cdfa76141c",
+   "labels.npy.gz": "1f1969b5d50c50154342291691ba003da522b7672e005df29929a7592a930b1e",
+   "score.npy.gz": "0d916b36e94334bae0d81d438adc86ed81ce6245f200d2aeff50007652f90304",
+   "summary.json": "42cee20a35bce2de39d86de4ff8a0c70a9e84e04652d1ee2cc275757a0b57519",
+   "triggers.json": "a3c20bfa0156011ec176f1916dbd66466d7d9843a85113260e606c0b1a36413b"
+  },
+  "AdvantageX_AX6K": {
+   "acceptance.json": "8663d5de6fa1549e6d71f9cfada04ed152c738c927d38afc7210bd4fda086faa",
+   "diagnostics.json": "5ff96911c1b73948ac590621c85ce3735b68a617126a7477533b8869a875630e",
+   "grid.json": "b0f8da1c7aa4992e202eacef95881195edbc30eeacc6c105666a8482cfc79579",
+   "grid_metrics.json": "0e5852e1e7801b29222aea359097ecbe0a3640b5b3c79b8109fc6947f0ee1a03",
+   "linkage_rows.json": "74a583146bfdf49f10f550e34854e49e7818829c36d39b02f3135e8b77c47074",
+   "linkage_summary.json": "ee0de342e24863e79391e024abfbc6d21892021cb0183f5550d4e245c640abd9",
+   "selection.json": "8063a98f91fa4322632ca0a9a99eb46b81b031793cbd6449e760f01efee73e32",
+   "summary.json": "75b942ca00126a7f63e56a68a7f7d31732813834c63cce1facec42a273db4dba",
+   "triggers.json": "64613dd8d44c17a99b2e223a3f1c3a06ca1f2346819f88b4191946e49f1cc6f3"
+  },
+  "AdvantageX_AX6L": {
+   "acceptance.json": "76e8dd8cadc8b67d7cc92c08cd30c40625fb94e6a3c02e84549bfdadd2801a1a",
+   "fit_receipts.json": "7f88a92585e8df802870c40c546c398da0ca990b01f206b4b6c2aa17ac223abf",
+   "predictions.npy.gz": "0ebcc3a5c6fd330bc1f8cc815bbf2d9e1db60cc79351ca937364aae27cc4535f",
+   "regime.npy.gz": "a011265c75c9a56e6637f0727e9538910c7523358502572d2ddadba9747381e8",
+   "summary.json": "d1d57697ae85e9ca551ec5b352981ed6013ba3e5b1b35c770af7da95bf592338"
+  },
+  "AdvantageX_AX6M": {
+   "acceptance.json": "aae00ed387196a905628b3ed0c87cfc3a052196be67ff5ab054760ecd17f4716",
+   "predictions.npy.gz": "945412c1a482128939dba285e3b6027ed305b31646db3b978c6f330980aa5a36",
+   "season_profile.npy.gz": "6687a26e0295f2aa0f4cbb4c719f2f445925864c1e43b791fceaaa2f5c3926a2",
+   "summary.json": "cbcbe8521df2f5b0d45f665f48d44d2ecb97d742c74a06f937de7fbe6fd55781"
+  },
+  "AdvantageX_AX6N": {
+   "acceptance.json": "9779fd4667d897a64e5891e1747540422ba91b046d31572ad48118a25e4c8a6e",
+   "predictions.npy.gz": "57584bd9537509d244868808bed9e85566014c778a5cdba63df28c12ebf41aa8",
+   "summary.json": "d73bc83f8559a272c96be4a02a76bdfc704a3ccc81d0b385731c25ab2b43b379"
+  },
+  "AdvantageX_AX6O": {
+   "acceptance.json": "d151cb71df3899454ecf9d9deb0049fb2a7f2ef04013156d002b7fab182dcf41",
+   "linkage_rows.json": "a44ae6c5ae123138f96c8ec61f7fe6c3240fa11ca85429d335328bb25629aa12",
+   "selection.json": "eb680bf63e67a816a25a8364e963fdc482e50ad559e8ae5c8ac117fa04520961",
+   "summary.json": "91c3fd179d4c419d9b1e84f8b0acd5d433085993065e5bcbebe569cb3464089f",
+   "triggers.json": "fb58cb795f5f3934438a63bb2d19e9ec8f9f03fbc12c2541c88d07bbd5d76c94"
+  },
+  "AdvantageX_AX6P": {
+   "acceptance.json": "e98fc3606d3d09b41c7d6e8a1ce692c23471b724d492e88502c1253270036bd7",
+   "primaries.json": "e879df95efae389a9d234b18a8dfdd98a3dd690194f71a64c186deff046fc4c6",
+   "summary.json": "b4e246c6061e1dab4cfa7accf0f68ba522c926eb5a0a5b95fe88605129b2a48f"
+  },
+  "AdvantageX_AX6Q": {
+   "acceptance.json": "7ff7a1f994331f572d77d091b9f69a35fc7ad55b6f65b1cc59c332cd5f0652c0",
+   "summary.json": "c40a030374835e10e0e456f9dd094658a15b639f6d88686ceb8133fd189a93a0"
+  },
+  "AdvantageX_AX7A": {
+   "summary.json": "848faf90c2f38b094afea5792c82fad3f43a67476620078e03907c424c11ccd0",
+   "validation.json": "5c5ba068f6ceb144b3d14a7b51f51dac0310bee2f409eeb560a0ae6850314172"
+  },
+  "AdvantageX_AX7B": {
+   "advantage_held.npz": "a17124dd17248f571396f382277110083fc2660964618df3fbc8d1ce2a35b8ea",
+   "summary.json": "a04b64d094bedb0e41a693e3ba872cf8ea3ba5c0c444c486a5a77fbc91f8e156",
+   "validation.json": "ac42d3de487a139ac1a71060fcb2bc7b1f04a3dd27ee59729b75ddc4c3d98c10"
+  },
+  "AdvantageX_AX7C": {
+   "curve_predictions.npz": "a6e105fe3c4292a326ff3f15b48acabdcd5c36c99d1289a02353f677f12f3d97",
+   "summary.json": "0b99f62e6a1784caabb6907dde5a7b35e615971c2f6512e0d6b256a324365d18",
+   "validation.json": "b3ed203ef56abe7728e9678dead9274faa01ad0aadc7d5b9b6993990a530b242"
+  },
+  "AdvantageX_AX7D": {
+   "summary.json": "8122b36b8fe8624dbbe53457b4d60ce10c7c26ddff80c32b8aa783d66a1483ea",
+   "validation.json": "b3ed203ef56abe7728e9678dead9274faa01ad0aadc7d5b9b6993990a530b242"
+  },
+  "AdvantageX_AX7E": {
+   "summary.json": "c3d342a0886fbb12cdc411a941549a76a6239266ad4f990dc3cddbe0c33b428c",
+   "validation.json": "e10e5de02af41cbc7db9cf2e9399ad8170b2ec4e558804c15ad6d147fb335f8b"
+  },
+  "AdvantageX_AX7F": {
+   "validation.json": "e3707c1452308b6073aba88d29e077107723d559372782b7d590b77b4cbada6d",
+   "viewer_data.json": "083e0202d6d8942c7aac6520129768da8969cb280fd461b67193b5b01bdca9da"
+  },
+  "AdvantageX_AX7V": {
+   "summary.json": "c3785234c76947f9adf3d78ad36f9ee5b08d824819d1de0f26771aef802633a2",
+   "tracking_conf.npz": "5e6703680f538f780bb171382ad79520ba182e685f21640ec790cd35f829c5bb",
+   "validation.json": "953e3acb888b810037669dc6e0be028a7b7841f03563232ec9b2f7075132613f"
+  },
+  "AdvantageX_AX7W": {
+   "summary.json": "cbea4bd23fd0116358a80d85aee19f6c0abbacd89a632b0d6fc1a54084f0be2f",
+   "validation.json": "492f7987923e317f01f96e743f94dc973991048cb8bcf5a4238d316b4ade63e7"
+  },
+  "AdvantageX_AX7X": {
+   "expected_CAP.npy": "f6707ef6e96bf13c7bbda2bd1b975db7d11214f737360d123301ae96fca39ea3",
+   "expected_DEF.npy": "59c03a30a578410ffdc3f28a7ae9f3079bdba06e249c0af86a66e7e17550da48",
+   "expected_OFF.npy": "8b272cffce270b9445152f2bd97423b741a9611ca5443033a26828275090ced6",
+   "play_scores.json": "da051847f9c963bacb85c29138570fa9ab9a52ad2cae8e62c1094ad5dcfeb677",
+   "summary.json": "25bc69b08ba8738e690db0c34f694b72d4dcf19ff2dfb4e0eea0486d7bc22ac2",
+   "validation.json": "ac42d3de487a139ac1a71060fcb2bc7b1f04a3dd27ee59729b75ddc4c3d98c10"
+  },
+  "AdvantageX_AX7Y": {
+   "expected_CAP.npy": "a1d94d9e5121f802fb36e30b3dadedb88b83dc39c0bc3b1f4e55e5256a2f9666",
+   "expected_DEF.npy": "98af62072995b4d51fe1902f62d8c0347149c2e748e0c5d055e0fc4935bf1c10",
+   "expected_OFF.npy": "afa007bd7fdd199f3a063255173f1cbf0c9989c1ab4f60e70fb2713469f36a66",
+   "play_scores.json": "ecbd09c6191ac8b4b3b09a210160d5eccb4a5377e8fa6a2d00be64753ea23d9f",
+   "summary.json": "6dd511c81ea1e4ba37f039f5b86734accfb3c00f2df5670b27cffc0537da22b2",
+   "validation.json": "ac42d3de487a139ac1a71060fcb2bc7b1f04a3dd27ee59729b75ddc4c3d98c10",
+   "viewer_layer.json": "1e8cf952dec595e2c4662789c36b826110cb9524392f545acf2764237ac416a6"
+  },
+  "AdvantageX_AX7Z": {
+   "HC/AX7W/summary.json": "4207f96b608e88ca29796d0d4b5734e7bba57077ef66bc73b89917bfd2563e17",
+   "HC/AX7W/validation.json": "492f7987923e317f01f96e743f94dc973991048cb8bcf5a4238d316b4ade63e7",
+   "HC/AX7Y/expected_CAP.npy": "faf788a12f3b22950fee367d2f3e7c350f3245d360a154232c9fc78b4f3915f6",
+   "HC/AX7Y/expected_DEF.npy": "46ea6068944df6d7d9a27410b57aeecc4cfeefcdb9db6bacf099f6ae9ca88453",
+   "HC/AX7Y/expected_OFF.npy": "f6453f8ac0d79f4f4d862f52be8f95c94e3bd5aed04df64b4808aad4e4c6f932",
+   "HC/AX7Y/play_scores.json": "7752f4b64304535ed02364384281f1d77eb3465e15f656a21854937d7856f8cf",
+   "HC/AX7Y/summary.json": "b4208068b15269d3bdf947dbb25caaad0e913c24159217be0e15052a70d730d4",
+   "HC/AX7Y/validation.json": "ac42d3de487a139ac1a71060fcb2bc7b1f04a3dd27ee59729b75ddc4c3d98c10",
+   "HC/AX7Y/viewer_layer.json": "9e005af3abb6fa0e1381e55d63b0976e79d60d9fc10dfdcda496842a5093548a",
+   "HC2/AX7W/summary.json": "9fb5c521f338cb39e43d7c03f0d21be5355eef25b815e1908e84c3a15d51ee39",
+   "HC2/AX7W/validation.json": "492f7987923e317f01f96e743f94dc973991048cb8bcf5a4238d316b4ade63e7",
+   "HC2/AX7Y/expected_CAP.npy": "133d38f80ccc61928b7f3ac1613f194723b5b983830b4bd1abc9d389fdb2bb50",
+   "HC2/AX7Y/expected_DEF.npy": "cc83e4c54df938cc0c50d041f43b699ec824d6d46086d5af18008a7914092403",
+   "HC2/AX7Y/expected_OFF.npy": "9eada8d388cf862ac69abd1c6747c1e695cdf30a92b294419c079bcd3eb232e8",
+   "HC2/AX7Y/play_scores.json": "d785da984ef090df5ce9d42cf1b398d9f9509dd691c4f7b1e23b59874776057d",
+   "HC2/AX7Y/summary.json": "95b48274d6f34995658d8ead855baf2cb344dadad2ae44d1b06782439929aa1a",
+   "HC2/AX7Y/validation.json": "ac42d3de487a139ac1a71060fcb2bc7b1f04a3dd27ee59729b75ddc4c3d98c10",
+   "patched/AX7W_HC.py": "8a7bc76ecd1d5df85c9d9f74965b8b47538b05e7e2469e849c6dcaae328bd4f7",
+   "patched/AX7W_HC2.py": "b502a6f918a5f0d18ecd4b7e0fbda9398957eb299d866ac3449683fb227d41d3",
+   "patched/AX7Y_HC.py": "d41e260e6deeb1b827045a6cab3d4f8410142fe3ded385713a6855826fb0bae8",
+   "patched/AX7Y_HC2.py": "c0c6157c13ee7869a1edfd14ff9061e3f316f6d75d71db4d30e519c3d6f90a24",
+   "patched_sources.json": "84035d16aca72dfdd93337d1a67ebb055bb7da51df183db61b2f465378915e12",
+   "summary.json": "d699c1d21847b0680f869a43d2fa90c5f97107e8adb6d984e68919d55919846c",
+   "validation.json": "c0656a042c915e14953ba25e12ebb5c57add62779d8fd730779cea340822064b",
+   "validators/AX7W_HC.py": "e40fb2361d612e492fe7dd78858915646b0bb7dadd700cfb1421927043ac6381",
+   "validators/AX7W_HC2.py": "1c523760a16fdeb322bbb555165366f76a27ff76052c21aa3595bcb0440dacbf",
+   "validators/AX7Y_HC.py": "fb786aadd2ad7245273fa223e20ac1352023f579ef09f9cf04a29bd597afd351",
+   "validators/AX7Y_HC2.py": "6f071c3f93e3e215cdcdad8c81e26de841c8565be2b0436c7855f81954611cee",
+   "validators/validate_common_HC.py": "ebd4835f0beca61802986cd44fd3128451701ac8baf000051cbf17aaeafdbd3d",
+   "validators/validate_common_HC2.py": "ce980dbac77c2987f21c12ef2487ae2ff73836e2a1e07b22d242eb38d81b5b85"
+  },
+  "AdvantageX_AX8A": {
+   "expectations.npz": "69280ef448cf69266d30f93538d306de4ee8caa05e460209d7c5d01336580c4b",
+   "summary.json": "30e6e2f3e307caa29cbd0843963d41082a8d086ed34880ed5339234b8fa55d71",
+   "tables.npz": "996a31beef6190b9d8c4501bda03145579e6e6c17e2cadbe8c214c445590412a",
+   "validation.json": "c27d9213935ac8150f1bc517a53c671a573a757483376a2e961fee59315d5192"
+  },
+  "AdvantageX_AX8B": {
+   "validation.json": "e1f2dc024608433012800ffa5a0b595e83dfb7618fcb6fbf63bdedfc383fbbfa",
+   "viewer_data.json": "9746ff0f071c7d716f56f0e9c5335e1edb8f67f409c1518db6ccfae4aac81fec"
+  },
+  "AdvantageX_AX8C": {
+   "summary.json": "4833de6d66e28ed19b9471fc7989c24812c1128596e6dfa724e359389bc7536d",
+   "va_viewer.json": "67c1822479a6c637e5718ed93b197963df7625a095cda6ad2f7975545e940a4d",
+   "validation.json": "76776b1d9878a4e0f8f6d881d1b8512d9a59f7fddecf456811b26b70c2cf797c"
+  },
+  "AdvantageX_AX8D": {
+   "screens.json": "53a0d286331f6ac98eabffb9e9f4fedd7d73ecf8c202064bf019da3dc081654f",
+   "summary.json": "801a7edcde891b5f99dd934fca4b4b5abf62dedb403780a503d298f43ad07560",
+   "va_viewer.json": "bdcd70a000799926ff94d9d4d63f0c7bac10ad55619e504dbce8704c3d0b921c",
+   "validation.json": "ea5bdca50ae1e87c9b619e2e14ba6f02d2713fcd164ea72fe38b543d6b78ecad"
+  },
+  "AdvantageX_AX8E": {
+   "possessions.json": "c7c02a94768edd7994770d3a44386ea174b608d6df0de1894cf59d1d6e949896",
+   "summary.json": "44cb9033079dd49afc29eb1b7e51ccc7d876f32d20256da2f4fb51c7e243abac",
+   "validation.json": "e1c2989a2fbb42f115cba1edee5ab4b117c16c667a6255f7d3a6d95605644d9f"
+  },
+  "AdvantageX_AX8F": {
+   "summary.json": "e53f8988b46ef27634490cc9c389d3a3a0b954c1d45ba81d7c7df9c58cc90e76",
+   "va_viewer.json": "c74a53ce2b7b1c0ce68c10a7ef9fe65e067fbb65cbd8ada4f9c317d5a05c0b64",
+   "validation.json": "b73b3b7247502b447eadc142f3d56809e76270bf813e7ac8018f0701b439ea3e"
+  },
+  "AdvantageX_AX8G": {
+   "dribble_values.json": "56b482598529079d3636af15f6fb7fac2bc1f502456fd95d7a03398cbf3be5f4",
+   "summary.json": "916e09ca4296dc3ff845d1cd5df379265d77527e02720668028ae8695d0ebf17",
+   "va_viewer.json": "333c403c72e4ebbd08112f63121b28b479ba1cab10967deb08cc37ca5cb3452b",
+   "validation.json": "bf62fd47b672fa57d9a21b84736d7fc417291df7a89adaecac8ae55511fc14e7"
+  },
+  "AdvantageX_AX8H": {
+   "summary.json": "00cb469a8003bbf18329d1f8127c08defc926c46ea2370ffd6c7370f59c0e08f",
+   "threes.json": "c3346036d3910555606a2ab80de9bf7a9a1f08873c49fabec516eb6fb354ac64",
+   "va_viewer.json": "64ba93b18558c183dedffdafe54d44d3f8d9f7b7f0f1d74d5f825955dfb12365",
+   "validation.json": "2b10c45029d14ae013a8d8e0201ae5ebecdc331bdce1fe472690f33338b8049c"
+  },
+  "AdvantageX_AX8I": {
+   "parts_check.json": "d85a6eacd6ea1f5d58f3bf8990945747535046a095673abfa5093d1006897ad6",
+   "va_parts.json": "0794404120dfd7ffd9bc0bfced35574a50310b044ec80a596d635997f544b266"
+  },
+  "AdvantageX_AX8J": {
+   "checks.json": "b3ea91af168087a104d5c40a02148483f63bec60b9927dcf0f40d607cb10c444",
+   "clock_score.json": "a74ec7fd83e038377a6ded4012525c62ed525b224d3fd28cbe9d303541885d50"
+  },
+  "PlayOptix_R1": {
+   "actions.jsonl": "e07ffdb42c886753246691da31b91628cd6f3c8ec0a371d0d509be688c8282d6",
+   "chances.jsonl": "6e40ec1acd495fee6a2e703ab7ba597650f25fe13a5b5f82ca47df2af7fc965b",
+   "lineup_pairs.json": "ff2c629712d4fa013c74f560638c3d013648774cea297a3fdff659162b2f1ca9",
+   "summary.json": "e141468675019db6dc4eca11e48dcc351f79f4a9f0beff9620d51ac5550f0afe"
+  },
+  "PlayOptix_R2": {
+   "configurations.jsonl": "7a9b3e21f81015a6e614b7b8c8783933fcaad018585f5994bf0db3fd6a1e3f4e",
+   "summary.json": "ae3c4f57159c3a48236808addbb996d79bb51643dddaa009eb42fe9b7f4ddca6"
+  },
+  "PlayOptix_R2B": {
+   "spatial.jsonl": "eaf893298ef0f409fc446d0db481d35689e0e00fcbb7abcdb7b861314c22cc6c",
+   "summary.json": "47756944699e1a05f759655ba661594d8c12e782fffcebb0dfbc2cb256ec568a"
+  },
+  "PlayOptix_R3": {
+   "decisions.jsonl": "b9ba4accce7e492ab718e240ad76b6e6537fdcb4440951a8dc8d790b3428c494",
+   "profiles_by_game.json": "c4c7f90b17f6a3eb6461d88c8dda6b7a1961d6c471c18353f7f9575e744a326b",
+   "profiles_held_game.json": "c6783186d934389a28d9ee37a37c3a76bae86ddea14cf029810a486b68b3f78f",
+   "summary.json": "17a57a8993132eead28d2f8b420af878274065c605189857230ef2c7dac0e42b"
+  },
+  "PlayOptix_R3B": {
+   "candidate_residuals.json": "a05937662bc08a22fadd173208d39bb7253c01de1511e8c95c20b6fe107258ee",
+   "chronological_profiles.jsonl": "e94b629d7891b4f55cbf3bff044aa4ecba47512035e05a21d40870a45076ecb9",
+   "model_candidates.jsonl": "b5c707437453679a623cc9457a0d1829c4a83accd412ac13d129f61544bb05b1",
+   "summary.json": "ec7ce0fecf989dd7509097c251a984439a3e74db006c17aefa569f3c2f84e521"
+  },
+  "PlayOptix_R4": {
+   "predictions.jsonl": "a2d9637d3791431d20becc42af68035ffbd7040880050e5ba5b3a434abd2e764",
+   "summary.json": "bb63bb96d2235d2ca173be43d24f8696399f220427de9807c86a706b5ccf49dc"
+  },
+  "PlayOptix_R4B": {
+   "predictions.jsonl": "c7440fafb6210a27eb7571333873cb06d2514e4751c43f28c258b064ca669171",
+   "summary.json": "342e2e9d413fadc5e15625d5974c215ed090b1a3237c66aa57a035e6a223a138"
+  },
+  "PlayOptix_R4C": {
+   "predictions.jsonl": "d40def6be1b5859035ecba3817c3f7c85ceb69569a7f0b559a923316789209d1",
+   "summary.json": "78aa48d437c2a88472afbb925fc5b88d8feea86edc63af1264080a89b5841bc8"
+  },
+  "PlayOptix_R4D": {
+   "diagnostics.json": "62e1fc95d59f2622c6345502018366e6dde2a6fc17ead5eb6643c0b38bdb9057",
+   "predictions.jsonl": "09fa7d1a8bd21b2d5caf07b453e7ab60ef67496d0d949a5971d937fff58bd67d",
+   "summary.json": "bfdd20699f99dd2a61d0c83eeb2e2c9d48d8034ad33cb5d9419b0d0520317416"
+  },
+  "PlayOptix_R4E": {
+   "anchor_candidates.jsonl": "3b53b5355056c4b56e47a948c11c8427ea8a839243448c5928fc56cb4a5467be",
+   "extensions.json": "6ab5545c39498ca9389356ef87d393a26e80b0716e3c2201bd843317174e06c3",
+   "predictions.jsonl": "7b65d1c9eba0d32d22d9d27918c707127f373bdf97b03fa0d68d525a0b8b6b8f",
+   "short_predictions.jsonl": "f47d73329d3d08924c7419fc7277606b28a90378534276052f6c017ce6a6fdcd",
+   "summary.json": "3b0d38e2bf456395614204fe2d6684ce2fb4a488e2e66b0aea18ae07ddae8744"
+  },
+  "PlayOptix_R4F": {
+   "candidates.jsonl": "1d81a811acd1a71745c7eac60febbea3ad0000afb0a5b896839fd4d5167e1967",
+   "predictions.jsonl": "1b69e5ca8f207ab0cb7ae2f6e73ea652604ce1185d2c9a937b5d6257ec5312b6",
+   "scoring_predictions.jsonl": "f0280bf30d92e39be89aa669e8e8256244758e503175d7e300f95adea6880b4c",
+   "summary.json": "2305fc1dd2641307869190050203c25c4081021b00f955d6e696c99b5ff3415d"
+  },
+  "PlayOptix_R4G": {
+   "predictions.jsonl": "54fa2c726028ae521a69c142bf432907e7a29220e3b889f1a398f41a2be398f4",
+   "summary.json": "a14f1917e8a967efa344b500101d5c732d26351e406864e744f5e3c3c31224ad"
+  },
+  "PlayOptix_R4H": {
+   "predictions.jsonl": "8d0c21af2ef7c4295f73433c35ff828067d903c176b9d0b51678d8e3a247b5f7",
+   "summary.json": "5e94cf3c29883c9f1dcb6ffab2d9793cecdb6fd9ad76bf9fbab25768859a2290",
+   "timing.json": "5a3b86747043e9ccc7c8cf6762fe32268b4d2ba2f3b84f864ece2f6ba5788826"
+  },
+  "PlayOptix_R4I": {
+   "predictions.jsonl": "cfe65b2b2ca720fb461d8e1a51cdd374a7f0eaa84dd08555da92e857f5ad2bf1",
+   "summary.json": "dbc8cfcef4e28e34c3757544a6be9a1b43c0c430b3205c5b56a303428b0a74b8"
+  },
+  "PlayOptix_R4J": {
+   "predictions.jsonl": "0478f1453b3d9198a67df82df2a0a6457af0b9fe413c971bd1c56eb77ec07b2d",
+   "summary.json": "bc302f7d3ac3e81c8c562cdb4afa95983e794df706ac2e053137bed352c139ec"
+  },
+  "PlayOptix_R5": {
+   "coverage_rows.jsonl": "b605abf42f2ed90aa05619a86d356e350cc14c1203ab58a462da0a9be05b3ccf",
+   "sequence_rows.jsonl": "33d30637de1b6c7990b61b582cc6adbe5857bce4fd1faea0c02a6229ac40b8a8",
+   "summary.json": "bc6987ea6848a60bb87f4be9ac8d2d86ae621bcf9cde82e5bebdaa38d268fc08"
+  },
+  "PlayOptix_R6": {
+   "PlayOptix.html": "fe2c3db93a0eca83fbfb1cb9341360f58ed2c6d408a5b35cf6a27f29d3b9e27f",
+   "dashboard_data.json": "f2d14543b850e3e927d24157c92f1fc68ac85b8e8fb5e1299bd3fedd7b4cfb8d",
+   "summary.json": "bd90f8221647374355ee8808d0ba5f8fb37444bfe4e8c05b0842abbb9afa2590"
+  }
+ },
+ "source": {
+  "bytes": 363220166,
+  "name": "Master_Data.zip",
+  "sha256": "58147c8849cde2ec2fca6f518f22d8cb09b7286c07bcdf4ebd569725a52e4534"
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "adjacent": 50985,
+  "median_absolute_delta": 0.010791828228326389,
+  "p95_absolute_delta": 0.05978121256928151,
+  "residual_mean": 0.0019448741263053328,
+  "states": 55013
+}

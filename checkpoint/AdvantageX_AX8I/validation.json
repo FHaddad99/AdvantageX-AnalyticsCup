@@ -1,0 +1,8 @@
+{
+ "all_pass": true,
+ "n_compared": 17435,
+ "parts_per_row": true,
+ "rolling_max_abs_err": 8.99999999999998e-05,
+ "rolling_ok": true,
+ "rows_match": true
+}

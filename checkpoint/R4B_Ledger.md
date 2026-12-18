@@ -1,0 +1,2 @@
+# R4B — 2026-12-17
+Executed nested 10 outer × 9 inner game evaluation of 32 configurations on R3B cohort. 972 attempt chances. Population mean RMSE 0.53959496; best new context/action hurdle 0.53981192; nested selector 0.54051607. No improvement established. Penalty 10000 selected in 74/80 family-specific selections. R4A unchanged. Role-specific, adaptive feature tuning and aggregate-assisted experiments outstanding. No optimization recommendations qualified. Continue R4C, not R5. Approved continuity V2 unchanged.

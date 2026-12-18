@@ -1,0 +1,20 @@
+{
+ "stage": "AX6O",
+ "title": "Multi-label action linkage: family-specific episode confidence, duplicate-credit control, and value linkage",
+ "written_before_results": "2026-12-18T06:27Z",
+ "data": "AX6J forward causal scores and thresholds (immutable), AX6K grid metrics and selected triggers, AX6M forward HLGS predictions; no refit of any score or value model",
+ "population": "7 forward games (chronological games 4-10); evaluation on the 6 tuned games (first forward game has no prior game and uses the AX6K baseline for every candidate)",
+ "reference": "O0 = AX6K prior-game-selected policy, exactly as saved",
+ "candidates": {
+  "O1_recall_floor": "Per family and game, choose among the 36 AX6K configs only those whose pooled prior-game observable recall at +-25 frames is >= 0.85, then rank exactly as AX6K (prior F1 +-10, then F1 +-25, then weak precision); if none qualify use the AX6K baseline config",
+  "O2_exclusive_family": "O1, then where triggers of different families fall on the same unordered player pair in the same chance within +-10 frames, keep only the one with the highest relative score (score odds / threshold odds)",
+  "O3_screener_dedup": "O1, then where triggers of one family share a screener in the same chance within +-10 frames with different targets, keep only the highest relative score (double screens on one target are kept)"
+ },
+ "primary_metric": "All-family pooled F1 at +-10 frames against provider point events on the 6 tuned games, paired against O0",
+ "tier1_screen": "Pass if pooled delta F1 > 0 and F1 improves in >= 4 of 6 games. Exploratory; cannot promote.",
+ "tier2_qualify": "Survivors only: 10,000-draw whole-game bootstrap (seed 62031) of delta F1 computed from summed counts",
+ "promotion_rule": "Promote as the recognition policy if the tier-2 95% interval lies entirely above 0 AND handoff observable recall at +-25 frames >= 0.80 AND no family's pooled F1 +-10 falls by more than 0.02 versus O0. If several pass, the largest pooled delta F1 wins.",
+ "stop_rule": "One round only. If nothing passes tier 1 or tier 2, keep O0 as the recognition policy for AX6P and record the null. No new variants in this stage.",
+ "linkage": "For the recognition policy that stands after the rule, link every forward trigger to the AX5B state at the same game, chance and frame and attach HLGS forward expected points at the trigger and 1, 2 and 3 s later. Order triggers within each chance; an action within 3 s after an earlier action by a different pair or family is a secondary action. Descriptive only, no inference, input to AX6P.",
+ "caveats": "Provider point events are weak labels, not video truth; carrier is provider touch-derived; ten previously exposed games"
+}

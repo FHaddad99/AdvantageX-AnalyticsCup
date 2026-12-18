@@ -1,0 +1,548 @@
+{
+  "catch_shot_subgroup": {
+    "0.2": {
+      "auc": 0.814809246382259,
+      "brier": 0.1480443913655244,
+      "n": 483
+    },
+    "0.4": {
+      "auc": 0.7937683823529411,
+      "brier": 0.16018578527004262,
+      "n": 490
+    },
+    "0.8": {
+      "auc": 0.6840035139559957,
+      "brier": 0.19714875982509128,
+      "n": 475
+    },
+    "1.0": {
+      "auc": 0.6304783445429836,
+      "brier": 0.2088538323907277,
+      "n": 476
+    }
+  },
+  "counts": {
+    "onball|3to5|0": {
+      "0": 1797,
+      "4": 33
+    },
+    "onball|3to5|1": {
+      "0": 1802,
+      "4": 28
+    },
+    "onball|3to5|2": {
+      "0": 1801,
+      "4": 29
+    },
+    "onball|all|0": {
+      "0": 57736,
+      "2": 37,
+      "4": 1139
+    },
+    "onball|all|1": {
+      "0": 58101,
+      "2": 77,
+      "4": 734
+    },
+    "onball|all|2": {
+      "0": 58137,
+      "2": 153,
+      "4": 622
+    },
+    "onball|direct|0": {
+      "0": 41397,
+      "2": 27,
+      "4": 319
+    },
+    "onball|direct|1": {
+      "0": 41529,
+      "2": 54,
+      "4": 160
+    },
+    "onball|direct|2": {
+      "0": 41445,
+      "2": 110,
+      "4": 188
+    },
+    "onball|gt5|0": {
+      "0": 54826,
+      "4": 1079
+    },
+    "onball|gt5|1": {
+      "0": 55224,
+      "4": 681
+    },
+    "onball|gt5|2": {
+      "0": 55326,
+      "4": 579
+    },
+    "onball|le3|0": {
+      "0": 1113,
+      "2": 37,
+      "4": 27
+    },
+    "onball|le3|1": {
+      "0": 1075,
+      "2": 77,
+      "4": 25
+    },
+    "onball|le3|2": {
+      "0": 1010,
+      "2": 153,
+      "4": 14
+    },
+    "onball|mixed|0": {
+      "0": 16339,
+      "2": 10,
+      "4": 820
+    },
+    "onball|mixed|1": {
+      "0": 16572,
+      "2": 23,
+      "4": 574
+    },
+    "onball|mixed|2": {
+      "0": 16692,
+      "2": 43,
+      "4": 434
+    },
+    "pass|3to5|0": {
+      "0": 3208,
+      "1": 56,
+      "3": 4016,
+      "4": 40
+    },
+    "pass|3to5|1": {
+      "0": 725,
+      "1": 56,
+      "3": 6523,
+      "4": 16
+    },
+    "pass|3to5|2": {
+      "1": 56,
+      "3": 7264
+    },
+    "pass|all|0": {
+      "0": 91899,
+      "1": 2457,
+      "2": 1094,
+      "3": 138705,
+      "4": 1493
+    },
+    "pass|all|1": {
+      "0": 22484,
+      "1": 2457,
+      "2": 1343,
+      "3": 208907,
+      "4": 457
+    },
+    "pass|all|2": {
+      "1": 2457,
+      "2": 1792,
+      "3": 231399
+    },
+    "pass|direct|0": {
+      "0": 66436,
+      "1": 786,
+      "2": 830,
+      "3": 98133,
+      "4": 787
+    },
+    "pass|direct|1": {
+      "0": 16134,
+      "1": 786,
+      "2": 1030,
+      "3": 148729,
+      "4": 293
+    },
+    "pass|direct|2": {
+      "1": 786,
+      "2": 1391,
+      "3": 164795
+    },
+    "pass|gt5|0": {
+      "0": 86986,
+      "1": 2383,
+      "3": 132822,
+      "4": 1429
+    },
+    "pass|gt5|1": {
+      "0": 21403,
+      "1": 2383,
+      "3": 199397,
+      "4": 437
+    },
+    "pass|gt5|2": {
+      "1": 2383,
+      "3": 221237
+    },
+    "pass|le3|0": {
+      "0": 1705,
+      "1": 18,
+      "2": 1094,
+      "3": 1867,
+      "4": 24
+    },
+    "pass|le3|1": {
+      "0": 356,
+      "1": 18,
+      "2": 1343,
+      "3": 2987,
+      "4": 4
+    },
+    "pass|le3|2": {
+      "1": 18,
+      "2": 1792,
+      "3": 2898
+    },
+    "pass|mixed|0": {
+      "0": 25463,
+      "1": 1671,
+      "2": 264,
+      "3": 40572,
+      "4": 706
+    },
+    "pass|mixed|1": {
+      "0": 6350,
+      "1": 1671,
+      "2": 313,
+      "3": 60178,
+      "4": 164
+    },
+    "pass|mixed|2": {
+      "1": 1671,
+      "2": 401,
+      "3": 66604
+    }
+  },
+  "mean_contest": {
+    "onball|3to5|0": 0.7733899799666112,
+    "onball|3to5|1": 0.8039977347391775,
+    "onball|3to5|2": 0.8295354619655724,
+    "onball|all|0": 0.762586793023411,
+    "onball|all|1": 0.8015997230168068,
+    "onball|all|2": 0.8388310231178094,
+    "onball|direct|0": 0.7754682769765888,
+    "onball|direct|1": 0.8131786267427592,
+    "onball|direct|2": 0.8442273526842787,
+    "onball|gt5|0": 0.7619986047860434,
+    "onball|gt5|1": 0.8015219402614723,
+    "onball|gt5|2": 0.8393725337273609,
+    "onball|le3|0": 0.7741184025157234,
+    "onball|le3|1": 0.8015757767441859,
+    "onball|le3|2": 0.825743587128713,
+    "onball|mixed|0": 0.7299498635167402,
+    "onball|mixed|1": 0.7725832921192393,
+    "onball|mixed|2": 0.8254323363886934,
+    "pass|3to5|0": 0.7366644747506228,
+    "pass|3to5|1": 0.7531698165517234,
+    "pass|all|0": 0.7577269141122271,
+    "pass|all|1": 0.7676194409802481,
+    "pass|direct|0": 0.7628288183966533,
+    "pass|direct|1": 0.76963335025412,
+    "pass|gt5|0": 0.7589297348883725,
+    "pass|gt5|1": 0.7683920746157069,
+    "pass|le3|0": 0.7359906897360698,
+    "pass|le3|1": 0.7505950028089888,
+    "pass|mixed|0": 0.7444154381259037,
+    "pass|mixed|1": 0.7625025256692911
+  },
+  "mean_max_conditional_uncontested": {
+    "3to5|0": 0.3786220645695354,
+    "3to5|1": 0.23997850249584052,
+    "3to5|2": 0.17046453803442543,
+    "all|0": 0.3548908980789328,
+    "all|1": 0.2369156231443286,
+    "all|2": 0.16116897688219006,
+    "direct|0": 0.3426090761824734,
+    "direct|1": 0.2264512321480131,
+    "direct|2": 0.1557726473157195,
+    "gt5|0": 0.35412019266931094,
+    "gt5|1": 0.23689953069414124,
+    "gt5|2": 0.1606274662726364,
+    "le3|0": 0.35470306755555486,
+    "le3|1": 0.23261466016713095,
+    "le3|2": 0.17425641287128693,
+    "mixed|0": 0.38532689986315294,
+    "mixed|1": 0.2630602460928103,
+    "mixed|2": 0.17456766361131187
+  },
+  "state_counts": {
+    "3to5|-1": {
+      "nearest_trailing": 243,
+      "nearest_trailing_no_geometric_help": 55,
+      "states": 1830
+    },
+    "3to5|0": {
+      "all_five_scored": 42,
+      "any_receiver_scored": 1707,
+      "any_scored": 1812,
+      "physical_conflict": 25,
+      "physical_evaluable_receivers": 7020,
+      "physical_no_recovery_receivers": 37,
+      "score_count_0": 18,
+      "score_count_1": 112,
+      "score_count_2": 608,
+      "score_count_3": 733,
+      "score_count_4": 317,
+      "score_count_5": 42,
+      "states": 1830
+    },
+    "3to5|1": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 687,
+      "any_scored": 1803,
+      "physical_conflict": 0,
+      "physical_evaluable_receivers": 6756,
+      "physical_no_recovery_receivers": 1,
+      "score_count_0": 27,
+      "score_count_1": 1117,
+      "score_count_2": 650,
+      "score_count_3": 34,
+      "score_count_4": 2,
+      "states": 1830
+    },
+    "3to5|2": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 0,
+      "any_scored": 1801,
+      "physical_conflict": 0,
+      "physical_evaluable_receivers": 6139,
+      "physical_no_recovery_receivers": 0,
+      "score_count_0": 29,
+      "score_count_1": 1801,
+      "states": 1830
+    },
+    "all|-1": {
+      "nearest_trailing": 5226,
+      "nearest_trailing_no_geometric_help": 1231,
+      "states": 58912
+    },
+    "all|0": {
+      "all_five_scored": 740,
+      "any_receiver_scored": 52992,
+      "any_scored": 58457,
+      "physical_conflict": 1013,
+      "physical_evaluable_receivers": 220192,
+      "physical_no_recovery_receivers": 3003,
+      "score_count_0": 455,
+      "score_count_1": 5896,
+      "score_count_2": 22072,
+      "score_count_3": 23101,
+      "score_count_4": 6648,
+      "score_count_5": 740,
+      "states": 58912
+    },
+    "all|1": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 21495,
+      "any_scored": 58200,
+      "physical_conflict": 409,
+      "physical_evaluable_receivers": 210191,
+      "physical_no_recovery_receivers": 817,
+      "score_count_0": 712,
+      "score_count_1": 36795,
+      "score_count_2": 20450,
+      "score_count_3": 930,
+      "score_count_4": 25,
+      "states": 58912
+    },
+    "all|2": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 0,
+      "any_scored": 58137,
+      "physical_conflict": 34,
+      "physical_evaluable_receivers": 183630,
+      "physical_no_recovery_receivers": 44,
+      "score_count_0": 775,
+      "score_count_1": 58137,
+      "states": 58912
+    },
+    "direct|-1": {
+      "nearest_trailing": 3231,
+      "nearest_trailing_no_geometric_help": 563,
+      "states": 41743
+    },
+    "direct|0": {
+      "all_five_scored": 486,
+      "any_receiver_scored": 38451,
+      "any_scored": 41650,
+      "physical_conflict": 428,
+      "physical_evaluable_receivers": 157545,
+      "physical_no_recovery_receivers": 1223,
+      "score_count_0": 93,
+      "score_count_1": 3312,
+      "score_count_2": 16169,
+      "score_count_3": 16979,
+      "score_count_4": 4704,
+      "score_count_5": 486,
+      "states": 41743
+    },
+    "direct|1": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 15624,
+      "any_scored": 41564,
+      "physical_conflict": 109,
+      "physical_evaluable_receivers": 150690,
+      "physical_no_recovery_receivers": 288,
+      "score_count_0": 179,
+      "score_count_1": 25972,
+      "score_count_2": 15097,
+      "score_count_3": 483,
+      "score_count_4": 12,
+      "states": 41743
+    },
+    "direct|2": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 0,
+      "any_scored": 41445,
+      "physical_conflict": 4,
+      "physical_evaluable_receivers": 132106,
+      "physical_no_recovery_receivers": 10,
+      "score_count_0": 298,
+      "score_count_1": 41445,
+      "states": 41743
+    },
+    "gt5|-1": {
+      "nearest_trailing": 4829,
+      "nearest_trailing_no_geometric_help": 1135,
+      "states": 55905
+    },
+    "gt5|0": {
+      "all_five_scored": 668,
+      "any_receiver_scored": 50352,
+      "any_scored": 55520,
+      "physical_conflict": 978,
+      "physical_evaluable_receivers": 209634,
+      "physical_no_recovery_receivers": 2944,
+      "score_count_0": 385,
+      "score_count_1": 5585,
+      "score_count_2": 21116,
+      "score_count_3": 21949,
+      "score_count_4": 6202,
+      "score_count_5": 668,
+      "states": 55905
+    },
+    "gt5|1": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 20479,
+      "any_scored": 55320,
+      "physical_conflict": 409,
+      "physical_evaluable_receivers": 200215,
+      "physical_no_recovery_receivers": 812,
+      "score_count_0": 585,
+      "score_count_1": 34928,
+      "score_count_2": 19500,
+      "score_count_3": 869,
+      "score_count_4": 23,
+      "states": 55905
+    },
+    "gt5|2": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 0,
+      "any_scored": 55326,
+      "physical_conflict": 34,
+      "physical_evaluable_receivers": 174857,
+      "physical_no_recovery_receivers": 44,
+      "score_count_0": 579,
+      "score_count_1": 55326,
+      "states": 55905
+    },
+    "le3|-1": {
+      "nearest_trailing": 154,
+      "nearest_trailing_no_geometric_help": 41,
+      "states": 1177
+    },
+    "le3|0": {
+      "all_five_scored": 30,
+      "any_receiver_scored": 933,
+      "any_scored": 1125,
+      "physical_conflict": 10,
+      "physical_evaluable_receivers": 3538,
+      "physical_no_recovery_receivers": 22,
+      "score_count_0": 52,
+      "score_count_1": 199,
+      "score_count_2": 348,
+      "score_count_3": 419,
+      "score_count_4": 129,
+      "score_count_5": 30,
+      "states": 1177
+    },
+    "le3|1": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 329,
+      "any_scored": 1077,
+      "physical_conflict": 0,
+      "physical_evaluable_receivers": 3220,
+      "physical_no_recovery_receivers": 4,
+      "score_count_0": 100,
+      "score_count_1": 750,
+      "score_count_2": 300,
+      "score_count_3": 27,
+      "states": 1177
+    },
+    "le3|2": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 0,
+      "any_scored": 1010,
+      "physical_conflict": 0,
+      "physical_evaluable_receivers": 2634,
+      "physical_no_recovery_receivers": 0,
+      "score_count_0": 167,
+      "score_count_1": 1010,
+      "states": 1177
+    },
+    "mixed|-1": {
+      "nearest_trailing": 1995,
+      "nearest_trailing_no_geometric_help": 668,
+      "states": 17169
+    },
+    "mixed|0": {
+      "all_five_scored": 254,
+      "any_receiver_scored": 14541,
+      "any_scored": 16807,
+      "physical_conflict": 585,
+      "physical_evaluable_receivers": 62647,
+      "physical_no_recovery_receivers": 1780,
+      "score_count_0": 362,
+      "score_count_1": 2584,
+      "score_count_2": 5903,
+      "score_count_3": 6122,
+      "score_count_4": 1944,
+      "score_count_5": 254,
+      "states": 17169
+    },
+    "mixed|1": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 5871,
+      "any_scored": 16636,
+      "physical_conflict": 300,
+      "physical_evaluable_receivers": 59501,
+      "physical_no_recovery_receivers": 529,
+      "score_count_0": 533,
+      "score_count_1": 10823,
+      "score_count_2": 5353,
+      "score_count_3": 447,
+      "score_count_4": 13,
+      "states": 17169
+    },
+    "mixed|2": {
+      "all_five_scored": 0,
+      "any_receiver_scored": 0,
+      "any_scored": 16692,
+      "physical_conflict": 30,
+      "physical_evaluable_receivers": 51524,
+      "physical_no_recovery_receivers": 34,
+      "score_count_0": 477,
+      "score_count_1": 16692,
+      "states": 17169
+    }
+  },
+  "status_codes": {
+    "0": "conditional interpolation",
+    "1": "pass distance out of training support",
+    "2": "deadline exceeds clock",
+    "3": "deadline outside fitted horizon",
+    "4": "outside marginal training feature ranges"
+  }
+}

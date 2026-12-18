@@ -1,0 +1,26 @@
+{
+ "exact_vs_AX6M": {
+  "forward/HLG": true,
+  "forward/HLGS": true,
+  "held/HLG": true,
+  "held/HLGS": true
+ },
+ "fits": 34,
+ "parallel_equals_serial": true,
+ "seconds": {
+  "features": 7.1,
+  "fits_parallel": 24.6,
+  "fits_serial": 90.2
+ },
+ "speedup": 3.66,
+ "status": "PASS",
+ "tier1_screen_HLGS_vs_HLG": {
+  "delta": -0.002191293998695423,
+  "games": 10,
+  "games_improved": 9,
+  "note": "exploratory screen; cannot promote",
+  "passed": true,
+  "tier": 1
+ },
+ "workers": 4
+}

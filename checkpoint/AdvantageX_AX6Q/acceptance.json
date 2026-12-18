@@ -1,0 +1,22 @@
+{
+ "checks": 48,
+ "distinct_checks": [
+  "H1 decision follows the rule",
+  "H5 decisions follow the rule",
+  "forward: H1 coefficient by normal equations",
+  "forward: H1 interval reproduced by an independent stream",
+  "forward: H3 net rating from chance points",
+  "forward: H4 counts and difference",
+  "forward: H5 tightness by scipy assignment",
+  "forward: H5 tightness slope",
+  "forward: population re-derived",
+  "held: H1 coefficient by normal equations",
+  "held: H1 interval reproduced by an independent stream",
+  "held: H3 net rating from chance points",
+  "held: H4 counts and difference",
+  "held: H5 tightness by scipy assignment",
+  "held: H5 tightness slope",
+  "held: population re-derived"
+ ],
+ "status": "PASS"
+}

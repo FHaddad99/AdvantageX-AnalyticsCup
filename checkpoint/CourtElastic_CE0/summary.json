@@ -1,0 +1,24 @@
+{
+  "closeouts": 66,
+  "excluded": {},
+  "game": 114086,
+  "mae": {
+    "linear": 1.4906245053536222,
+    "static": 2.3628966469677026
+  },
+  "matchups": {
+    "bijective_matchup": 137,
+    "no_matchup": 3,
+    "partial_or_conflicting_matchup": 5,
+    "qualified_geometry": 145
+  },
+  "mean_future_distance": 11.024021947953168,
+  "mean_initial_distance": 13.279318356754919,
+  "qualified_closeouts": 66,
+  "screen_records": 145,
+  "shot_clock": {
+    "0_to_3": 3,
+    "missing": 1,
+    "over_5": 141
+  }
+}

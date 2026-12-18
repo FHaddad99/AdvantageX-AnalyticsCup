@@ -1,0 +1,120 @@
+{
+  "bijective": 419,
+  "cells": {
+    "3:0": {
+      "alternative_gain": 45,
+      "assignment_n": 419,
+      "conflicts": 12,
+      "full": 1,
+      "mean_matched": 0.6641162968630452
+    },
+    "3:0.4": {
+      "alternative_gain": 13,
+      "assignment_n": 419,
+      "conflicts": 126,
+      "full": 680,
+      "mean_matched": 4.285386381025249
+    },
+    "3:0.8": {
+      "alternative_gain": 9,
+      "assignment_n": 419,
+      "conflicts": 51,
+      "full": 1180,
+      "mean_matched": 4.895944912012242
+    },
+    "3:1.0": {
+      "alternative_gain": 3,
+      "assignment_n": 419,
+      "conflicts": 14,
+      "full": 1264,
+      "mean_matched": 4.9671002295332825
+    },
+    "4:0": {
+      "alternative_gain": 51,
+      "assignment_n": 419,
+      "conflicts": 38,
+      "full": 5,
+      "mean_matched": 1.17061973986228
+    },
+    "4:0.4": {
+      "alternative_gain": 18,
+      "assignment_n": 419,
+      "conflicts": 129,
+      "full": 763,
+      "mean_matched": 4.411629686304514
+    },
+    "4:0.8": {
+      "alternative_gain": 8,
+      "assignment_n": 419,
+      "conflicts": 42,
+      "full": 1205,
+      "mean_matched": 4.917368018362662
+    },
+    "4:1.0": {
+      "alternative_gain": 4,
+      "assignment_n": 419,
+      "conflicts": 10,
+      "full": 1274,
+      "mean_matched": 4.974751338944147
+    },
+    "6:0": {
+      "alternative_gain": 58,
+      "assignment_n": 419,
+      "conflicts": 81,
+      "full": 38,
+      "mean_matched": 2.0780413159908186
+    },
+    "6:0.4": {
+      "alternative_gain": 25,
+      "assignment_n": 419,
+      "conflicts": 110,
+      "full": 913,
+      "mean_matched": 4.607498087222647
+    },
+    "6:0.8": {
+      "alternative_gain": 8,
+      "assignment_n": 419,
+      "conflicts": 33,
+      "full": 1233,
+      "mean_matched": 4.9410864575363425
+    },
+    "6:1.0": {
+      "alternative_gain": 5,
+      "assignment_n": 419,
+      "conflicts": 9,
+      "full": 1283,
+      "mean_matched": 4.981637337413925
+    },
+    "8:0": {
+      "alternative_gain": 50,
+      "assignment_n": 419,
+      "conflicts": 121,
+      "full": 177,
+      "mean_matched": 2.9709257842387147
+    },
+    "8:0.4": {
+      "alternative_gain": 26,
+      "assignment_n": 419,
+      "conflicts": 86,
+      "full": 1022,
+      "mean_matched": 4.735271614384086
+    },
+    "8:0.8": {
+      "alternative_gain": 3,
+      "assignment_n": 419,
+      "conflicts": 14,
+      "full": 1264,
+      "mean_matched": 4.9671002295332825
+    },
+    "8:1.0": {
+      "alternative_gain": 7,
+      "assignment_n": 419,
+      "conflicts": 5,
+      "full": 1295,
+      "mean_matched": 4.990818668706963
+    }
+  },
+  "clock_known": 1304,
+  "direct": 643,
+  "n": 1307
+}

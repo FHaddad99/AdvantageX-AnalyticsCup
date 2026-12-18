@@ -1,0 +1,233 @@
+{
+  "counts": {
+    "primary_actions": 634,
+    "role_slots": 4786,
+    "secondary_actions": 634
+  },
+  "groups_ge10": 156,
+  "player_stage_groups": 735,
+  "role_counts": {
+    "primary/def/ballhandlerDefId": 293,
+    "primary/def/cutterDefId": 260,
+    "primary/def/receiverDefId": 81,
+    "primary/def/screenerDefId": 552,
+    "primary/def/setterDefId": 81,
+    "primary/off/ballhandlerId": 293,
+    "primary/off/cutterId": 260,
+    "primary/off/receiverId": 81,
+    "primary/off/screenerId": 552,
+    "primary/off/setterId": 81,
+    "secondary/def/ballhandlerDefId": 351,
+    "secondary/def/cutterDefId": 240,
+    "secondary/def/receiverDefId": 43,
+    "secondary/def/screenerDefId": 449,
+    "secondary/def/setterDefId": 43,
+    "secondary/off/ballhandlerId": 351,
+    "secondary/off/cutterId": 240,
+    "secondary/off/receiverId": 43,
+    "secondary/off/screenerId": 449,
+    "secondary/off/setterId": 43
+  },
+  "sensitivity": [
+    {
+      "censored": 266,
+      "excursions": 352,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 86,
+      "sustain": 2,
+      "threshold": 0.02,
+      "tolerance": 0
+    },
+    {
+      "censored": 282,
+      "excursions": 352,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 70,
+      "sustain": 3,
+      "threshold": 0.02,
+      "tolerance": 0
+    },
+    {
+      "censored": 251,
+      "excursions": 352,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 101,
+      "sustain": 2,
+      "threshold": 0.02,
+      "tolerance": 0.01
+    },
+    {
+      "censored": 272,
+      "excursions": 352,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 80,
+      "sustain": 3,
+      "threshold": 0.02,
+      "tolerance": 0.01
+    },
+    {
+      "censored": 231,
+      "excursions": 292,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 61,
+      "sustain": 2,
+      "threshold": 0.03,
+      "tolerance": 0
+    },
+    {
+      "censored": 240,
+      "excursions": 292,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 52,
+      "sustain": 3,
+      "threshold": 0.03,
+      "tolerance": 0
+    },
+    {
+      "censored": 222,
+      "excursions": 292,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 70,
+      "sustain": 2,
+      "threshold": 0.03,
+      "tolerance": 0.01
+    },
+    {
+      "censored": 235,
+      "excursions": 292,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 57,
+      "sustain": 3,
+      "threshold": 0.03,
+      "tolerance": 0.01
+    },
+    {
+      "censored": 204,
+      "excursions": 292,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 88,
+      "sustain": 2,
+      "threshold": 0.03,
+      "tolerance": 0.02
+    },
+    {
+      "censored": 224,
+      "excursions": 292,
+      "median_seconds": 0.5,
+      "recovered": 68,
+      "sustain": 3,
+      "threshold": 0.03,
+      "tolerance": 0.02
+    },
+    {
+      "censored": 178,
+      "excursions": 216,
+      "median_seconds": 0.7000000000000001,
+      "recovered": 38,
+      "sustain": 2,
+      "threshold": 0.05,
+      "tolerance": 0
+    },
+    {
+      "censored": 184,
+      "excursions": 216,
+      "median_seconds": 0.8,
+      "recovered": 32,
+      "sustain": 3,
+      "threshold": 0.05,
+      "tolerance": 0
+    },
+    {
+      "censored": 172,
+      "excursions": 216,
+      "median_seconds": 0.7000000000000001,
+      "recovered": 44,
+      "sustain": 2,
+      "threshold": 0.05,
+      "tolerance": 0.01
+    },
+    {
+      "censored": 180,
+      "excursions": 216,
+      "median_seconds": 0.8,
+      "recovered": 36,
+      "sustain": 3,
+      "threshold": 0.05,
+      "tolerance": 0.01
+    },
+    {
+      "censored": 165,
+      "excursions": 216,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 51,
+      "sustain": 2,
+      "threshold": 0.05,
+      "tolerance": 0.02
+    },
+    {
+      "censored": 174,
+      "excursions": 216,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 42,
+      "sustain": 3,
+      "threshold": 0.05,
+      "tolerance": 0.02
+    },
+    {
+      "censored": 113,
+      "excursions": 132,
+      "median_seconds": 0.8,
+      "recovered": 19,
+      "sustain": 2,
+      "threshold": 0.075,
+      "tolerance": 0
+    },
+    {
+      "censored": 116,
+      "excursions": 132,
+      "median_seconds": 0.7000000000000001,
+      "recovered": 16,
+      "sustain": 3,
+      "threshold": 0.075,
+      "tolerance": 0
+    },
+    {
+      "censored": 110,
+      "excursions": 132,
+      "median_seconds": 0.7000000000000001,
+      "recovered": 22,
+      "sustain": 2,
+      "threshold": 0.075,
+      "tolerance": 0.01
+    },
+    {
+      "censored": 114,
+      "excursions": 132,
+      "median_seconds": 0.5,
+      "recovered": 18,
+      "sustain": 3,
+      "threshold": 0.075,
+      "tolerance": 0.01
+    },
+    {
+      "censored": 107,
+      "excursions": 132,
+      "median_seconds": 0.6000000000000001,
+      "recovered": 25,
+      "sustain": 2,
+      "threshold": 0.075,
+      "tolerance": 0.02
+    },
+    {
+      "censored": 112,
+      "excursions": 132,
+      "median_seconds": 0.5,
+      "recovered": 20,
+      "sustain": 3,
+      "threshold": 0.075,
+      "tolerance": 0.02
+    }
+  ],
+  "sequences": 634,
+  "unique_players": 198
+}

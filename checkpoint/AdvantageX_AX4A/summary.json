@@ -1,0 +1,449 @@
+{
+  "all": {
+    "common_receiver": 438,
+    "conditional_metric": {
+      "median_peak_delta": 0.1007615,
+      "median_recovered_seconds": 0.6,
+      "n": 2171,
+      "status": {
+        "censored": 630,
+        "no_excursion": 1287,
+        "recovered": 254
+      }
+    },
+    "coverage_changed": 1382,
+    "direct": 1458,
+    "games": 10,
+    "geo_metric": {
+      "median_peak_delta": 0.7438749130248095,
+      "median_recovered_seconds": 0.8,
+      "n": 2380,
+      "status": {
+        "censored": 957,
+        "no_excursion": 1390,
+        "recovered": 33
+      }
+    },
+    "n": 2380,
+    "naive_vs_fixed_delta_diff_gt_0.1": 501,
+    "naive_vs_fixed_n": 2171,
+    "stop": {
+      "gap_or_end": 1053,
+      "horizon": 759,
+      "next_action": 568
+    },
+    "unique_chances": 1173
+  },
+  "clock": {
+    "3to5": {
+      "common_receiver": 7,
+      "conditional_metric": {
+        "median_peak_delta": 0.1384435,
+        "median_recovered_seconds": 0.6,
+        "n": 59,
+        "status": {
+          "censored": 23,
+          "no_excursion": 30,
+          "recovered": 6
+        }
+      },
+      "coverage_changed": 36,
+      "direct": 44,
+      "games": 10,
+      "geo_metric": {
+        "median_peak_delta": 0.8833001661547542,
+        "median_recovered_seconds": 0.8,
+        "n": 61,
+        "status": {
+          "censored": 25,
+          "no_excursion": 35,
+          "recovered": 1
+        }
+      },
+      "n": 61,
+      "naive_vs_fixed_delta_diff_gt_0.1": 15,
+      "naive_vs_fixed_n": 59,
+      "stop": {
+        "gap_or_end": 29,
+        "horizon": 23,
+        "next_action": 9
+      },
+      "unique_chances": 58
+    },
+    "gt5": {
+      "common_receiver": 425,
+      "conditional_metric": {
+        "median_peak_delta": 0.1007615,
+        "median_recovered_seconds": 0.6,
+        "n": 2087,
+        "status": {
+          "censored": 603,
+          "no_excursion": 1237,
+          "recovered": 247
+        }
+      },
+      "coverage_changed": 1325,
+      "direct": 1387,
+      "games": 10,
+      "geo_metric": {
+        "median_peak_delta": 0.7416223018396391,
+        "median_recovered_seconds": 0.8,
+        "n": 2282,
+        "status": {
+          "censored": 915,
+          "no_excursion": 1336,
+          "recovered": 31
+        }
+      },
+      "n": 2282,
+      "naive_vs_fixed_delta_diff_gt_0.1": 482,
+      "naive_vs_fixed_n": 2087,
+      "stop": {
+        "gap_or_end": 997,
+        "horizon": 733,
+        "next_action": 552
+      },
+      "unique_chances": 1157
+    },
+    "le3": {
+      "common_receiver": 6,
+      "conditional_metric": {
+        "median_peak_delta": 0.06949149999999993,
+        "median_recovered_seconds": 0.6,
+        "n": 25,
+        "status": {
+          "censored": 4,
+          "no_excursion": 20,
+          "recovered": 1
+        }
+      },
+      "coverage_changed": 21,
+      "direct": 27,
+      "games": 10,
+      "geo_metric": {
+        "median_peak_delta": 0.9146303149106556,
+        "median_recovered_seconds": 1.2,
+        "n": 37,
+        "status": {
+          "censored": 17,
+          "no_excursion": 19,
+          "recovered": 1
+        }
+      },
+      "n": 37,
+      "naive_vs_fixed_delta_diff_gt_0.1": 4,
+      "naive_vs_fixed_n": 25,
+      "stop": {
+        "gap_or_end": 27,
+        "horizon": 3,
+        "next_action": 7
+      },
+      "unique_chances": 32
+    }
+  },
+  "conditional_censor_reasons": {
+    "gap_or_end": 322,
+    "horizon": 206,
+    "next_action": 102
+  },
+  "direct_only": {
+    "common_receiver": 275,
+    "conditional_metric": {
+      "median_peak_delta": 0.09623150000000008,
+      "median_recovered_seconds": 0.6,
+      "n": 1329,
+      "status": {
+        "censored": 364,
+        "no_excursion": 808,
+        "recovered": 157
+      }
+    },
+    "coverage_changed": 837,
+    "direct": 1458,
+    "games": 10,
+    "geo_metric": {
+      "median_peak_delta": 0.7500429681098724,
+      "median_recovered_seconds": 0.8,
+      "n": 1458,
+      "status": {
+        "censored": 590,
+        "no_excursion": 851,
+        "recovered": 17
+      }
+    },
+    "n": 1458,
+    "naive_vs_fixed_delta_diff_gt_0.1": 310,
+    "naive_vs_fixed_n": 1329,
+    "stop": {
+      "gap_or_end": 648,
+      "horizon": 440,
+      "next_action": 370
+    },
+    "unique_chances": 834
+  },
+  "eligibility": {
+    "candidate": 3949,
+    "no_anchor": 458,
+    "no_baseline": 338,
+    "prior_overlap": 232,
+    "qualified": 2380,
+    "short_followup": 472,
+    "simultaneous": 69
+  },
+  "family": {
+    "drives": {
+      "common_receiver": 47,
+      "conditional_metric": {
+        "median_peak_delta": 0.13830375,
+        "median_recovered_seconds": 0.6,
+        "n": 286,
+        "status": {
+          "censored": 94,
+          "no_excursion": 150,
+          "recovered": 42
+        }
+      },
+      "coverage_changed": 198,
+      "direct": 182,
+      "games": 10,
+      "geo_metric": {
+        "median_peak_delta": 0.668648923159584,
+        "median_recovered_seconds": 1.0,
+        "n": 310,
+        "status": {
+          "censored": 115,
+          "no_excursion": 188,
+          "recovered": 7
+        }
+      },
+      "n": 310,
+      "naive_vs_fixed_delta_diff_gt_0.1": 54,
+      "naive_vs_fixed_n": 286,
+      "stop": {
+        "gap_or_end": 141,
+        "horizon": 124,
+        "next_action": 45
+      },
+      "unique_chances": 296
+    },
+    "handoffs": {
+      "common_receiver": 13,
+      "conditional_metric": {
+        "median_peak_delta": 0.12205949999999996,
+        "median_recovered_seconds": 0.4,
+        "n": 36,
+        "status": {
+          "censored": 10,
+          "no_excursion": 21,
+          "recovered": 5
+        }
+      },
+      "coverage_changed": 119,
+      "direct": 105,
+      "games": 10,
+      "geo_metric": {
+        "median_peak_delta": 0.6350114526791772,
+        "median_recovered_seconds": null,
+        "n": 153,
+        "status": {
+          "censored": 58,
+          "no_excursion": 95
+        }
+      },
+      "n": 153,
+      "naive_vs_fixed_delta_diff_gt_0.1": 5,
+      "naive_vs_fixed_n": 36,
+      "stop": {
+        "gap_or_end": 36,
+        "horizon": 57,
+        "next_action": 60
+      },
+      "unique_chances": 151
+    },
+    "isolations": {
+      "common_receiver": 1,
+      "conditional_metric": {
+        "median_peak_delta": 0.04409049999999998,
+        "median_recovered_seconds": 0.6,
+        "n": 125,
+        "status": {
+          "censored": 25,
+          "no_excursion": 93,
+          "recovered": 7
+        }
+      },
+      "coverage_changed": 38,
+      "direct": 97,
+      "games": 10,
+      "geo_metric": {
+        "median_peak_delta": 0.4168563102749041,
+        "median_recovered_seconds": 1.2,
+        "n": 130,
+        "status": {
+          "censored": 34,
+          "no_excursion": 93,
+          "recovered": 3
+        }
+      },
+      "n": 130,
+      "naive_vs_fixed_delta_diff_gt_0.1": 10,
+      "naive_vs_fixed_n": 125,
+      "stop": {
+        "gap_or_end": 39,
+        "horizon": 50,
+        "next_action": 41
+      },
+      "unique_chances": 127
+    },
+    "off_ball_screens": {
+      "common_receiver": 18,
+      "conditional_metric": {
+        "median_peak_delta": 0.02037349999999999,
+        "median_recovered_seconds": 0.4,
+        "n": 555,
+        "status": {
+          "censored": 66,
+          "no_excursion": 474,
+          "recovered": 15
+        }
+      },
+      "coverage_changed": 212,
+      "direct": 315,
+      "games": 10,
+      "geo_metric": {
+        "median_peak_delta": 0.5157630875726347,
+        "median_recovered_seconds": 0.5,
+        "n": 578,
+        "status": {
+          "censored": 171,
+          "no_excursion": 403,
+          "recovered": 4
+        }
+      },
+      "n": 578,
+      "naive_vs_fixed_delta_diff_gt_0.1": 74,
+      "naive_vs_fixed_n": 555,
+      "stop": {
+        "gap_or_end": 262,
+        "horizon": 106,
+        "next_action": 210
+      },
+      "unique_chances": 425
+    },
+    "picks": {
+      "common_receiver": 356,
+      "conditional_metric": {
+        "median_peak_delta": 0.17820400000000003,
+        "median_recovered_seconds": 0.6,
+        "n": 1098,
+        "status": {
+          "censored": 427,
+          "no_excursion": 488,
+          "recovered": 183
+        }
+      },
+      "coverage_changed": 793,
+      "direct": 715,
+      "games": 10,
+      "geo_metric": {
+        "median_peak_delta": 0.9963269929300962,
+        "median_recovered_seconds": 0.8,
+        "n": 1133,
+        "status": {
+          "censored": 547,
+          "no_excursion": 567,
+          "recovered": 19
+        }
+      },
+      "n": 1133,
+      "naive_vs_fixed_delta_diff_gt_0.1": 351,
+      "naive_vs_fixed_n": 1098,
+      "stop": {
+        "gap_or_end": 547,
+        "horizon": 384,
+        "next_action": 202
+      },
+      "unique_chances": 844
+    },
+    "posts": {
+      "common_receiver": 3,
+      "conditional_metric": {
+        "median_peak_delta": 0.0408405,
+        "median_recovered_seconds": 0.5,
+        "n": 71,
+        "status": {
+          "censored": 8,
+          "no_excursion": 61,
+          "recovered": 2
+        }
+      },
+      "coverage_changed": 22,
+      "direct": 44,
+      "games": 10,
+      "geo_metric": {
+        "median_peak_delta": 0.9086575452319634,
+        "median_recovered_seconds": null,
+        "n": 76,
+        "status": {
+          "censored": 32,
+          "no_excursion": 44
+        }
+      },
+      "n": 76,
+      "naive_vs_fixed_delta_diff_gt_0.1": 7,
+      "naive_vs_fixed_n": 71,
+      "stop": {
+        "gap_or_end": 28,
+        "horizon": 38,
+        "next_action": 10
+      },
+      "unique_chances": 75
+    }
+  },
+  "first_action_single_shot": {
+    "censored": {
+      "mean_provider_xfg": 0.9819621710734323,
+      "n": 222
+    },
+    "no_excursion": {
+      "mean_provider_xfg": 0.9681698150275855,
+      "n": 372
+    },
+    "recovered": {
+      "mean_provider_xfg": 1.074201853615897,
+      "n": 7
+    }
+  },
+  "geometry_censor_reasons": {
+    "gap_or_end": 458,
+    "horizon": 354,
+    "next_action": 145
+  },
+  "geometry_sensitivity": {
+    "0.5|0.25": {
+      "censored": 1283,
+      "no_excursion": 973,
+      "recovered": 124
+    },
+    "1.0|0.25": {
+      "censored": 957,
+      "no_excursion": 1390,
+      "recovered": 33
+    },
+    "1.0|0.5": {
+      "censored": 947,
+      "no_excursion": 1390,
+      "recovered": 43
+    },
+    "1.5|0.25": {
+      "censored": 629,
+      "no_excursion": 1740,
+      "recovered": 11
+    }
+  },
+  "next_action_residual": {
+    "at_least_one_ft_above_baseline": 129,
+    "median_residual_ft": 0.1785798453124472,
+    "n": 568
+  }
+}

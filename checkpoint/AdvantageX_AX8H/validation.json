@@ -1,0 +1,61 @@
+{
+ "checks": [
+  {
+   "check": "prereg hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "unit count",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "zone classifier agrees with provider regions",
+   "ok": true,
+   "detail": "0.9690176322418136"
+  },
+  {
+   "check": "zone values from season aggregates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "M5 relative MSE vs M4 (independent zones, sklearn)",
+   "ok": true,
+   "detail": "(np.float64(-0.005439892251323464), -0.005439892251324019)"
+  },
+  {
+   "check": "M5 games better",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "check": "H1 decision follows rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "H2 coefficient (sklearn)",
+   "ok": true,
+   "detail": "3.2216264207835406"
+  },
+  {
+   "check": "paint-touch flag recomputed (80 threes)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "H2 significance follows rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "viewer value added unchanged from AX8G when H1 fails",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 11,
+ "total": 11
+}

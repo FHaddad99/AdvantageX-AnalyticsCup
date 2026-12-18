@@ -1,0 +1,24 @@
+{
+ "stage": "AX8G",
+ "written_utc": "2026-12-18T19:56:35Z",
+ "title": "Value of dribbling (Fadi request 19:56 UTC), half-court",
+ "base": "AX8F units (1 s windows of AX6F half-court states), target y = EP(t+1 s) - EP(t), kept model M3 (movement + ball-handler spacing + passes).",
+ "dribbles": "SkillCorner dribbles table (one row per bounce, frame and ballhandlerId). Dribble number within its touch = order by frame among dribbles with the same touchId.",
+ "P1_block": {
+  "features": "for each window: number of dribbles by the handler at t in [t, t+25) (n); n x handler's 1 s change in own space; n x handler's 1 s change in closeness to the rim",
+  "question": "does dribbling change the value of the same movement (space created on the dribble versus without it), or carry value of its own?",
+  "M4": "M3 + the 3 dribble features",
+  "keep_rule": "kept if M4 lowers held-out MSE versus M3 (leave-one-game-out) with the 95% whole-game bootstrap interval (2,000 draws, seed 62081) entirely below 0 and in at least 7 of 10 games",
+  "if_kept": "the viewer's handler value uses M4; dribbles are marked on the value chart"
+ },
+ "P2_per_dribble": {
+  "unit": "each dribble with an AX6F state within 5 frames of it and of the previous dribble in the same touch (first dribble of a touch: the touch start frame), same chance, half-court, handler among the five attackers at both states",
+  "value": "the ball handler's value added between the previous dribble and this one, using the kept model's handler movement coefficients (M3 unless M4 is kept) on the change in the handler's 5 state functions",
+  "bins": "dribble number within the touch: 1-2, 3-5, 6-9, 10+",
+  "test": "mean value per dribble in each bin, whole-game bootstrap 95% intervals (2,000 draws, seed 62082). Diminishing returns are claimed only if the 10+ bin minus the 1-2 bin has an interval entirely below 0; a cost is claimed only if a bin's interval is entirely below 0.",
+  "also": "share of all handler value added in the data that happens between dribbles (descriptive)"
+ },
+ "display_rule": "if P1 kept: dribble terms enter the viewer value added. If P2 finds diminishing returns or a cost: the viewer marks each dribble on the value chart with its number in the touch and the finding is stated. Otherwise the result is reported only.",
+ "not_claimed": "not causal (players keep dribbling when nothing is open); not a rating; ten games",
+ "limits": "a dribble's segment value is the handler's movement between bounces, so it measures what the dribbling move achieved geometrically, not ball-handling skill"
+}

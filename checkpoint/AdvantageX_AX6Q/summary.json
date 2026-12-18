@@ -1,0 +1,764 @@
+{
+ "decision": {
+  "H1_confirmed": true,
+  "H2_safety_net": false,
+  "H3_net_rating": false,
+  "H4_value": false,
+  "H5_traits": {
+   "activity": false,
+   "ball_pressure": false,
+   "paint": true,
+   "tightness": true
+  },
+  "holm_H2_H4": {
+   "H2": 1.0,
+   "H3": 1.0,
+   "H4": 1.0
+  }
+ },
+ "forward": {
+  "H1": {
+   "ci95": [
+    -0.07542532762421489,
+    -0.0007026078801335577
+   ],
+   "coefficients": {
+    "handoffs": 0.06815352942143146,
+    "intercept": 0.1908435371134853,
+    "picks": 0.061497187987435524,
+    "seconds_in_chance": 0.0034683340647510157,
+    "shot_clock_s": -0.00701166795752724,
+    "stifled": -0.042671880736859534
+   },
+   "estimate": -0.042671880736859534,
+   "games": 7,
+   "n": 344,
+   "p_two_sided": 0.045995400459954004,
+   "raw_gap": -0.046790095527757355
+  },
+  "H2": {
+   "creator_main": {
+    "ci95": [
+     -0.08358053149141473,
+     0.018987672211804
+    ],
+    "estimate": -0.012705597636425068,
+    "games": 7,
+    "n": 644,
+    "p_two_sided": 0.49895010498950104
+   },
+   "creator_mean": 6.788909341844204,
+   "creator_sd": 1.846936066228951,
+   "interaction": {
+    "ci95": [
+     -0.027748634260608657,
+     0.10863873649521061
+    ],
+    "estimate": 0.0033746533302538846,
+    "games": 7,
+    "n": 644,
+    "p_two_sided": 0.7833216678332167
+   }
+  },
+  "H2_sens_iso": {
+   "creator_main": {
+    "ci95": [
+     -0.012216831233428063,
+     0.04555577580489887
+    ],
+    "estimate": 0.010914709305849871,
+    "games": 7,
+    "n": 644,
+    "p_two_sided": 0.41415858414158585
+   },
+   "creator_mean": 0.7217288600522043,
+   "creator_sd": 0.2415420066736417,
+   "interaction": {
+    "ci95": [
+     -0.07726848349036082,
+     0.02515086156091778
+    ],
+    "estimate": -0.019656649764303775,
+    "games": 7,
+    "n": 644,
+    "p_two_sided": 0.38336166383361664
+   }
+  },
+  "H3": {
+   "n": 14,
+   "p_two_sided": 0.49895010498950104,
+   "rho": -0.1956043956043956,
+   "team_games": [
+    {
+     "efficiency": -0.0630512096587436,
+     "game": 114086,
+     "n": 8,
+     "net_rating": 27.63157894736843,
+     "team": 1326
+    },
+    {
+     "efficiency": 0.1811992449774022,
+     "game": 114086,
+     "n": 5,
+     "net_rating": -27.63157894736843,
+     "team": 1328
+    },
+    {
+     "efficiency": 0.026693373697400494,
+     "game": 114099,
+     "n": 11,
+     "net_rating": 6.44271340473872,
+     "team": 1315
+    },
+    {
+     "efficiency": 0.16573059111574132,
+     "game": 114099,
+     "n": 8,
+     "net_rating": -6.44271340473872,
+     "team": 1316
+    },
+    {
+     "efficiency": -0.05203626282483011,
+     "game": 178442,
+     "n": 5,
+     "net_rating": -3.287890938251792,
+     "team": 1332
+    },
+    {
+     "efficiency": 0.012298435734981893,
+     "game": 178442,
+     "n": 9,
+     "net_rating": 3.287890938251792,
+     "team": 1335
+    },
+    {
+     "efficiency": 0.13488077419933633,
+     "game": 179612,
+     "n": 15,
+     "net_rating": 10.731373889268614,
+     "team": 1325
+    },
+    {
+     "efficiency": 0.06217213920603643,
+     "game": 179612,
+     "n": 7,
+     "net_rating": -10.731373889268614,
+     "team": 1339
+    },
+    {
+     "efficiency": -0.06198539245546172,
+     "game": 184439,
+     "n": 12,
+     "net_rating": 7.753164556962022,
+     "team": 1333
+    },
+    {
+     "efficiency": -0.07867598689350622,
+     "game": 184439,
+     "n": 7,
+     "net_rating": -7.753164556962022,
+     "team": 1338
+    },
+    {
+     "efficiency": -0.12617116471086512,
+     "game": 188630,
+     "n": 14,
+     "net_rating": -26.086105675146776,
+     "team": 1328
+    },
+    {
+     "efficiency": -0.07603333664704912,
+     "game": 188630,
+     "n": 14,
+     "net_rating": 26.086105675146776,
+     "team": 1340
+    },
+    {
+     "efficiency": 0.11220210685150826,
+     "game": 191313,
+     "n": 7,
+     "net_rating": 0.3075871496924121,
+     "team": 1322
+    },
+    {
+     "efficiency": 0.030571524421658305,
+     "game": 191313,
+     "n": 14,
+     "net_rating": -0.3075871496924121,
+     "team": 1331
+    }
+   ]
+  },
+  "H4": {
+   "ci95": [
+    -0.419672131147541,
+    0.27072510822510804
+   ],
+   "difference": -0.1238615664845173,
+   "multi_suppressed": 18,
+   "n": 79,
+   "p_two_sided": 0.47595240475952405,
+   "per100_ci95": [
+    -0.31549679991606333,
+    0.1832494625583503
+   ],
+   "per100_for_plus10pp": -0.0898536616370695,
+   "points_multi": 0.7777777777777778,
+   "points_secondary_gained": 0.9016393442622951,
+   "stifled_with_secondary_per100": 7.254361799816346,
+   "team": {
+    "n": 14,
+    "p_two_sided": 0.676032396760324,
+    "rho": 0.12250537048486289
+   }
+  },
+  "H5": {
+   "activity": {
+    "ci95": [
+     -0.019703862415613876,
+     0.03904867367907237
+    ],
+    "estimate": 0.010860413122146917,
+    "games": 7,
+    "mean": 4.403796325824441,
+    "n": 79,
+    "p_holm": 0.9007099290070993,
+    "p_two_sided": 0.45035496450354967,
+    "sd": 1.0601311346393458
+   },
+   "ball_pressure": {
+    "ci95": [
+     -0.021236019236245195,
+     0.03370056744980067
+    ],
+    "estimate": 0.004841296350931037,
+    "games": 7,
+    "mean": 5.792533031111562,
+    "n": 79,
+    "p_holm": 0.9007099290070993,
+    "p_two_sided": 0.7231276872312768,
+    "sd": 1.879675421939186
+   },
+   "paint": {
+    "ci95": [
+     0.012533475507968185,
+     0.0865974682118392
+    ],
+    "estimate": 0.0425225064555601,
+    "games": 7,
+    "mean": 18.756582684492393,
+    "n": 79,
+    "p_holm": 0.0017998200179982003,
+    "p_two_sided": 0.0005999400059994001,
+    "sd": 2.595015735992458
+   },
+   "tightness": {
+    "ci95": [
+     0.019232965539219087,
+     0.10271947506002967
+    ],
+    "estimate": 0.04409595963602542,
+    "games": 7,
+    "mean": 6.587434708964883,
+    "n": 79,
+    "p_holm": 0.0007999200079992001,
+    "p_two_sided": 0.00019998000199980003,
+    "sd": 1.421894765439889
+   }
+  },
+  "analysis": "forward",
+  "ep": "forward",
+  "exploratory_post_stifle_shooters": [
+   {
+    "field_goal_points_per_shot": 1.3333333333333333,
+    "mean_expected_points": 0.9406887181599934,
+    "name": "Timothe Luwawu-Cabarrot",
+    "player": 34992,
+    "season_od_points_per_game": 5.533333333333333,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 0.6666666666666666,
+    "mean_expected_points": 1.043732198079427,
+    "name": "Justin Jaworski",
+    "player": 23056,
+    "season_od_points_per_game": 4.484848484848484,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 1.6666666666666667,
+    "mean_expected_points": 1.284998613993327,
+    "name": "Sir'Jabari Rice",
+    "player": 15369,
+    "season_od_points_per_game": 8.454545454545455,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 1.3333333333333333,
+    "mean_expected_points": 0.9894307200113932,
+    "name": "Nathan Reuvers",
+    "player": 22740,
+    "season_od_points_per_game": 0.8387096774193549,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 1.6666666666666667,
+    "mean_expected_points": 0.8684571965535482,
+    "name": "Jean Claudio Montero",
+    "player": 59144,
+    "season_od_points_per_game": 7.583333333333333,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 1.0,
+    "mean_expected_points": 0.6949347877502441,
+    "name": "Chris Duarte",
+    "player": 22729,
+    "season_od_points_per_game": 6.333333333333333,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 1.6666666666666667,
+    "mean_expected_points": 0.8891442108154296,
+    "name": "Marcelinho Huertas",
+    "player": 59122,
+    "season_od_points_per_game": 10.962962962962964,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 1.0,
+    "mean_expected_points": 0.9850482177734374,
+    "name": "Brandon Jefferson",
+    "player": 61550,
+    "season_od_points_per_game": 1.6666666666666667,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 1.6666666666666667,
+    "mean_expected_points": 0.8982088152567546,
+    "name": "Santiago Yusta",
+    "player": 59205,
+    "season_od_points_per_game": 5.774193548387097,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 0.6666666666666666,
+    "mean_expected_points": 0.6727704874674479,
+    "name": "Justin Wright-Foreman",
+    "player": 28857,
+    "season_od_points_per_game": 7.636363636363637,
+    "shots": 3
+   }
+  ],
+  "post_stifle_shooters": 65,
+  "post_stifle_shots": 98,
+  "primaries_live": 644,
+  "stifled": 136
+ },
+ "held": {
+  "H1": {
+   "ci95": [
+    -0.1215679363873113,
+    -0.0700238532555585
+   ],
+   "coefficients": {
+    "handoffs": 0.022051719281416936,
+    "intercept": 0.2685738401650127,
+    "picks": 0.06094688745191274,
+    "seconds_in_chance": -0.0004193662137179355,
+    "shot_clock_s": -0.00957428950596737,
+    "stifled": -0.09696591329206118
+   },
+   "estimate": -0.09696591329206118,
+   "games": 10,
+   "n": 637,
+   "p_two_sided": 0.00019998000199980003,
+   "raw_gap": -0.09710087767717182
+  },
+  "H2": {
+   "creator_main": {
+    "ci95": [
+     -0.03462292013409406,
+     0.015425318938706042
+    ],
+    "estimate": -0.006257520956251849,
+    "games": 10,
+    "n": 1013,
+    "p_two_sided": 0.6005399460053995
+   },
+   "creator_mean": 6.846105463108314,
+   "creator_sd": 1.9968879586331822,
+   "interaction": {
+    "ci95": [
+     -0.04490830892202518,
+     0.029758131891754726
+    ],
+    "estimate": -0.014409753803384898,
+    "games": 10,
+    "n": 1013,
+    "p_two_sided": 0.37996200379962003
+   }
+  },
+  "H2_sens_iso": {
+   "creator_main": {
+    "ci95": [
+     -0.019046318987193212,
+     0.03552683883774139
+    ],
+    "estimate": 0.002024521948823599,
+    "games": 10,
+    "n": 1013,
+    "p_two_sided": 0.7577242275772422
+   },
+   "creator_mean": 0.7634657992177262,
+   "creator_sd": 0.3779686191241525,
+   "interaction": {
+    "ci95": [
+     -0.054469671656148855,
+     0.04422325644344229
+    ],
+    "estimate": -0.013865655469796016,
+    "games": 10,
+    "n": 1013,
+    "p_two_sided": 0.41235876412358763
+   }
+  },
+  "H3": {
+   "n": 20,
+   "p_two_sided": 0.08819118088191182,
+   "rho": -0.3924812030075188,
+   "team_games": [
+    {
+     "efficiency": -0.06044066323751926,
+     "game": 114086,
+     "n": 9,
+     "net_rating": 27.63157894736843,
+     "team": 1326
+    },
+    {
+     "efficiency": 0.08026929678636285,
+     "game": 114086,
+     "n": 7,
+     "net_rating": -27.63157894736843,
+     "team": 1328
+    },
+    {
+     "efficiency": 0.009296017486168004,
+     "game": 114099,
+     "n": 9,
+     "net_rating": 6.44271340473872,
+     "team": 1315
+    },
+    {
+     "efficiency": -0.05567163267883809,
+     "game": 114099,
+     "n": 6,
+     "net_rating": -6.44271340473872,
+     "team": 1316
+    },
+    {
+     "efficiency": 0.03592961774478348,
+     "game": 114169,
+     "n": 10,
+     "net_rating": 1.2294372294372247,
+     "team": 1334
+    },
+    {
+     "efficiency": 0.02594235234218843,
+     "game": 114169,
+     "n": 17,
+     "net_rating": -1.2294372294372247,
+     "team": 1336
+    },
+    {
+     "efficiency": -0.06628024256468533,
+     "game": 114234,
+     "n": 9,
+     "net_rating": 4.8192771084337505,
+     "team": 1322
+    },
+    {
+     "efficiency": -0.06945145744688641,
+     "game": 114234,
+     "n": 14,
+     "net_rating": -4.8192771084337505,
+     "team": 1331
+    },
+    {
+     "efficiency": -0.04941098838285714,
+     "game": 114243,
+     "n": 14,
+     "net_rating": -20.334307043167797,
+     "team": 1319
+    },
+    {
+     "efficiency": -0.012102242284040046,
+     "game": 114243,
+     "n": 14,
+     "net_rating": 20.334307043167797,
+     "team": 1330
+    },
+    {
+     "efficiency": 0.044273317132179385,
+     "game": 178442,
+     "n": 15,
+     "net_rating": -3.287890938251792,
+     "team": 1332
+    },
+    {
+     "efficiency": 0.015672791230489307,
+     "game": 178442,
+     "n": 15,
+     "net_rating": 3.287890938251792,
+     "team": 1335
+    },
+    {
+     "efficiency": -0.10517922565095356,
+     "game": 179612,
+     "n": 8,
+     "net_rating": 10.731373889268614,
+     "team": 1325
+    },
+    {
+     "efficiency": 0.13010513804543558,
+     "game": 179612,
+     "n": 13,
+     "net_rating": -10.731373889268614,
+     "team": 1339
+    },
+    {
+     "efficiency": -0.047995268097924614,
+     "game": 184439,
+     "n": 13,
+     "net_rating": 7.753164556962022,
+     "team": 1333
+    },
+    {
+     "efficiency": 0.14761933554782133,
+     "game": 184439,
+     "n": 10,
+     "net_rating": -7.753164556962022,
+     "team": 1338
+    },
+    {
+     "efficiency": -0.0789078850516003,
+     "game": 188630,
+     "n": 13,
+     "net_rating": -26.086105675146776,
+     "team": 1328
+    },
+    {
+     "efficiency": -0.09398058987091656,
+     "game": 188630,
+     "n": 12,
+     "net_rating": 26.086105675146776,
+     "team": 1340
+    },
+    {
+     "efficiency": -0.06989621902837355,
+     "game": 191313,
+     "n": 9,
+     "net_rating": 0.3075871496924121,
+     "team": 1322
+    },
+    {
+     "efficiency": 0.06803754675739268,
+     "game": 191313,
+     "n": 9,
+     "net_rating": -0.3075871496924121,
+     "team": 1331
+    }
+   ]
+  },
+  "H4": {
+   "ci95": [
+    -0.1697208793577391,
+    0.06997557887850286
+   ],
+   "difference": -0.05254350736278446,
+   "multi_suppressed": 72,
+   "n": 155,
+   "p_two_sided": 0.3895610438956104,
+   "per100_ci95": [
+    -0.16783904479887385,
+    0.0704232329956771
+   ],
+   "per100_for_plus10pp": -0.05207316906158306,
+   "points_multi": 0.6944444444444444,
+   "points_secondary_gained": 0.7469879518072289,
+   "stifled_with_secondary_per100": 9.910485933503836,
+   "team": {
+    "n": 20,
+    "p_two_sided": 0.08389161083891611,
+    "rho": 0.3929127982805527
+   }
+  },
+  "H5": {
+   "activity": {
+    "ci95": [
+     -0.013434701985618537,
+     0.03893788038470225
+    ],
+    "estimate": 0.009280568295105521,
+    "games": 10,
+    "mean": 4.322188358604133,
+    "n": 155,
+    "p_holm": 1.0,
+    "p_two_sided": 0.45695430456954306,
+    "sd": 1.1295551870784573
+   },
+   "ball_pressure": {
+    "ci95": [
+     -0.03716540696706259,
+     -0.0018847968325617322
+    ],
+    "estimate": -0.016972773498457445,
+    "games": 10,
+    "mean": 5.126939846799787,
+    "n": 155,
+    "p_holm": 0.0983901609839016,
+    "p_two_sided": 0.0245975402459754,
+    "sd": 2.1071563719608686
+   },
+   "paint": {
+    "ci95": [
+     -0.010783172226722417,
+     0.030422475835568268
+    ],
+    "estimate": 0.009718340394074675,
+    "games": 10,
+    "mean": 18.682880488578068,
+    "n": 155,
+    "p_holm": 1.0,
+    "p_two_sided": 0.3731626837316268,
+    "sd": 2.4635145307714987
+   },
+   "tightness": {
+    "ci95": [
+     -0.018241834408390445,
+     0.022309785056335546
+    ],
+    "estimate": 0.0028639352117109506,
+    "games": 10,
+    "mean": 6.540727764594495,
+    "n": 155,
+    "p_holm": 1.0,
+    "p_two_sided": 0.7535246475352465,
+    "sd": 1.6258552989582007
+   }
+  },
+  "analysis": "held",
+  "ep": "held",
+  "exploratory_post_stifle_shooters": [
+   {
+    "field_goal_points_per_shot": 1.2,
+    "mean_expected_points": 0.9827274932861328,
+    "name": "Cameron Hunt",
+    "player": 30735,
+    "season_od_points_per_game": 9.161290322580646,
+    "shots": 5
+   },
+   {
+    "field_goal_points_per_shot": 0.8,
+    "mean_expected_points": 0.7879048347473145,
+    "name": "Santiago Yusta",
+    "player": 59205,
+    "season_od_points_per_game": 5.774193548387097,
+    "shots": 5
+   },
+   {
+    "field_goal_points_per_shot": 1.6,
+    "mean_expected_points": 1.1900556869506835,
+    "name": "Aaron Best",
+    "player": 35581,
+    "season_od_points_per_game": 3.2,
+    "shots": 5
+   },
+   {
+    "field_goal_points_per_shot": 0.4,
+    "mean_expected_points": 0.9887538452148437,
+    "name": "Justin Jaworski",
+    "player": 23056,
+    "season_od_points_per_game": 4.484848484848484,
+    "shots": 5
+   },
+   {
+    "field_goal_points_per_shot": 0.5,
+    "mean_expected_points": 1.002975206375122,
+    "name": "Alejandro REYES",
+    "player": 59180,
+    "season_od_points_per_game": 2.90625,
+    "shots": 4
+   },
+   {
+    "field_goal_points_per_shot": 1.75,
+    "mean_expected_points": 1.0338374519348144,
+    "name": "Marcelinho Huertas",
+    "player": 59122,
+    "season_od_points_per_game": 10.962962962962964,
+    "shots": 4
+   },
+   {
+    "field_goal_points_per_shot": 0.6666666666666666,
+    "mean_expected_points": 0.7790175501505533,
+    "name": "Ricky Rubio",
+    "player": 34943,
+    "season_od_points_per_game": 5.758620689655173,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 1.3333333333333333,
+    "mean_expected_points": 0.7225253677368163,
+    "name": "Erik Stevenson",
+    "player": 15780,
+    "season_od_points_per_game": 1.625,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 0.6666666666666666,
+    "mean_expected_points": 1.1560719553629557,
+    "name": "Agustin Ubal",
+    "player": 59184,
+    "season_od_points_per_game": 3.3333333333333335,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 0.0,
+    "mean_expected_points": 0.744322452545166,
+    "name": "Chris Duarte",
+    "player": 22729,
+    "season_od_points_per_game": 6.333333333333333,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 0.6666666666666666,
+    "mean_expected_points": 1.0808627446492514,
+    "name": "Trey Lyles",
+    "player": 34838,
+    "season_od_points_per_game": 3.56,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 0.0,
+    "mean_expected_points": 0.7109573745727539,
+    "name": "Patty Mills",
+    "player": 34854,
+    "season_od_points_per_game": 6.555555555555555,
+    "shots": 3
+   },
+   {
+    "field_goal_points_per_shot": 1.0,
+    "mean_expected_points": 0.9850482177734374,
+    "name": "Brandon Jefferson",
+    "player": 61550,
+    "season_od_points_per_game": 1.6666666666666667,
+    "shots": 3
+   }
+  ],
+  "post_stifle_shooters": 100,
+  "post_stifle_shots": 163,
+  "primaries_live": 1013,
+  "stifled": 226
+ },
+ "prereg_sha256": "c4a1d22e118c3ccb9b43f34c33ea504204d0ef3383c45324f82ca913855d92f3"
+}

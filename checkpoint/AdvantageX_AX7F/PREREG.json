@@ -1,0 +1,15 @@
+{
+ "stage": "AX7F",
+ "written_utc": "2026-12-18T08:43:37Z",
+ "title": "Play viewer data: selection rule and displayed measures (kept measures only)",
+ "displayed": ["HLGS held near-term EP line (AX6M), transition moments flagged (AX7V/AX7W)", "ball handler separation with the AX7E SEP threshold 9.0 ft", "primary defender goal-side margin with the AX7E BEAT threshold 0.45 ft", "AX7E recovery times as reference (SEP 1.2 s, BEAT 1.6 s)"],
+ "not_displayed": ["AX6Q suppression gap (withdrawn)", "AX7D 1-2 s carry (withdrawn)", "any team, player or defender rating"],
+ "selection": {
+  "pool": "usable chances (AX6F states) with at least 25 states (5 s) and finite held EP at every state",
+  "SEP": "3 chances with the largest separation at a SEP onset (two consecutive states >= 9.0 ft, previous state < 9.0 ft, same carrier), at most one per game",
+  "BEAT": "2 chances with the lowest goal-side margin at a BEAT onset (two consecutive states <= 0.45 ft, previous state > 0.45 ft, same carrier), at most one per game, not already chosen",
+  "RANDOM": "3 chances drawn with numpy default_rng(62031) from the rest of the pool",
+  "no_cherry_picking": "the rule is fixed before the chances are looked at; the viewer shows all 8"
+ },
+ "coordinates": "provider court feet, origin at centre; mirrored so the offence attacks the right rim (x > 0)"
+}

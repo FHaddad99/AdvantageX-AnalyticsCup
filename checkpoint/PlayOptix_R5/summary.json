@@ -1,0 +1,188 @@
+{
+  "coverage": {
+    "by_pair": {
+      "False": {
+        "n": 253,
+        "same": 80
+      },
+      "True": {
+        "n": 95,
+        "same": 33
+      }
+    },
+    "classes": [
+      "blitz+blitz",
+      "ice+ice",
+      "over+none",
+      "over+show",
+      "over+soft",
+      "switch+switch",
+      "under+show",
+      "under+soft"
+    ],
+    "logloss": [
+      1.5598935322348633,
+      1.5495683888984388
+    ],
+    "n": 348,
+    "same_coverage": 113,
+    "same_pair_n": 95
+  },
+  "games": 10,
+  "n": 641,
+  "repeat": {
+    "drives": {
+      "4": {
+        "False": {
+          "mean": 0.15396236419677733,
+          "n": 42
+        },
+        "True": {
+          "mean": 0.36076907157897947,
+          "n": 4
+        }
+      },
+      "6": {
+        "False": {
+          "mean": 0.40800126711527507,
+          "n": 42
+        },
+        "True": {
+          "mean": 0.43767796516418456,
+          "n": 4
+        }
+      }
+    },
+    "handoffs": {
+      "4": {
+        "False": {
+          "mean": 0.0,
+          "n": 31
+        },
+        "True": {
+          "mean": 0.18607186889648436,
+          "n": 5
+        }
+      },
+      "6": {
+        "False": {
+          "mean": 0.07429374448714716,
+          "n": 31
+        },
+        "True": {
+          "mean": 0.18607186889648436,
+          "n": 5
+        }
+      }
+    },
+    "off_ball_screens": {
+      "4": {
+        "False": {
+          "mean": 0.014249453804709693,
+          "n": 110
+        },
+        "True": {
+          "mean": 0.02866227219744426,
+          "n": 41
+        }
+      },
+      "6": {
+        "False": {
+          "mean": 0.09811689134077592,
+          "n": 110
+        },
+        "True": {
+          "mean": 0.12810423176463057,
+          "n": 41
+        }
+      }
+    },
+    "picks": {
+      "4": {
+        "False": {
+          "mean": 0.06840239738163194,
+          "n": 152
+        },
+        "True": {
+          "mean": 0.08593686749858241,
+          "n": 93
+        }
+      },
+      "6": {
+        "False": {
+          "mean": 0.2356500034583242,
+          "n": 152
+        },
+        "True": {
+          "mean": 0.24907711808399488,
+          "n": 93
+        }
+      }
+    }
+  },
+  "scoring": {
+    "4": {
+      "games_sequence_beats_base": 3,
+      "n": 641,
+      "rmse": [
+        0.28173910007486075,
+        0.27875358022795593,
+        0.27948775556860794
+      ]
+    },
+    "6": {
+      "games_sequence_beats_base": 0,
+      "n": 641,
+      "rmse": [
+        0.42939023130850823,
+        0.42673702931794744,
+        0.429073926056898
+      ]
+    }
+  },
+  "transitions": {
+    "drives -> drives": 4,
+    "drives -> handoffs": 2,
+    "drives -> none": 10,
+    "drives -> off_ball_screens": 7,
+    "drives -> picks": 12,
+    "drives -> posts": 1,
+    "drives -> simultaneous": 1,
+    "handoffs -> drives": 3,
+    "handoffs -> handoffs": 5,
+    "handoffs -> none": 7,
+    "handoffs -> off_ball_screens": 11,
+    "handoffs -> picks": 18,
+    "isolations -> handoffs": 2,
+    "isolations -> none": 2,
+    "isolations -> picks": 2,
+    "none -> drives": 8,
+    "none -> handoffs": 10,
+    "none -> isolations": 1,
+    "none -> none": 41,
+    "none -> off_ball_screens": 42,
+    "none -> picks": 43,
+    "none -> posts": 2,
+    "off_ball_screens -> drives": 17,
+    "off_ball_screens -> handoffs": 3,
+    "off_ball_screens -> isolations": 1,
+    "off_ball_screens -> none": 30,
+    "off_ball_screens -> off_ball_screens": 41,
+    "off_ball_screens -> picks": 75,
+    "off_ball_screens -> posts": 2,
+    "off_ball_screens -> simultaneous": 2,
+    "picks -> drives": 13,
+    "picks -> handoffs": 12,
+    "picks -> isolations": 3,
+    "picks -> none": 56,
+    "picks -> off_ball_screens": 47,
+    "picks -> picks": 93,
+    "picks -> posts": 1,
+    "posts -> drives": 1,
+    "posts -> handoffs": 2,
+    "posts -> none": 2,
+    "posts -> off_ball_screens": 3,
+    "simultaneous -> none": 1,
+    "simultaneous -> picks": 2
+  }
+}

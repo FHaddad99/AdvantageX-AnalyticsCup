@@ -1,0 +1,138 @@
+{
+  "endpoint": {
+    "0.4": {
+      "accel": 207022,
+      "both": 207022,
+      "n": 208750,
+      "speed": 208750,
+      "states": 41750
+    },
+    "1.0": {
+      "accel": 180904,
+      "both": 180904,
+      "n": 180905,
+      "speed": 180905,
+      "states": 36181
+    },
+    "1.2": {
+      "accel": 174430,
+      "both": 174430,
+      "n": 174430,
+      "speed": 174430,
+      "states": 34886
+    },
+    "1.6": {
+      "accel": 162165,
+      "both": 162165,
+      "n": 162165,
+      "speed": 162165,
+      "states": 32433
+    },
+    "2.0": {
+      "accel": 151360,
+      "both": 151360,
+      "n": 151360,
+      "speed": 151360,
+      "states": 30272
+    }
+  },
+  "pass": {
+    "False": {},
+    "True": {
+      "False": 1363,
+      "True": 851
+    }
+  },
+  "scenarios": {
+    "3to5_0": {
+      "all_direct_candidates": 6044,
+      "assignment_conflict_states": 25,
+      "candidates": 7320,
+      "clock_exceeded": 10,
+      "no_recovery": 37,
+      "outside_2s": 289,
+      "potential_recovery": 6984,
+      "states": 1830
+    },
+    "3to5_1": {
+      "all_direct_candidates": 6044,
+      "assignment_conflict_states": 0,
+      "candidates": 7320,
+      "clock_exceeded": 10,
+      "no_recovery": 1,
+      "outside_2s": 553,
+      "potential_recovery": 6756,
+      "states": 1830
+    },
+    "3to5_2": {
+      "all_direct_candidates": 6044,
+      "assignment_conflict_states": 0,
+      "candidates": 7320,
+      "clock_exceeded": 16,
+      "no_recovery": 0,
+      "outside_2s": 1164,
+      "potential_recovery": 6140,
+      "states": 1830
+    },
+    "gt5_0": {
+      "all_direct_candidates": 157072,
+      "assignment_conflict_states": 978,
+      "candidates": 223620,
+      "clock_exceeded": 3,
+      "no_recovery": 2944,
+      "outside_2s": 13933,
+      "potential_recovery": 206740,
+      "states": 55905
+    },
+    "gt5_1": {
+      "all_direct_candidates": 157072,
+      "assignment_conflict_states": 409,
+      "candidates": 223620,
+      "clock_exceeded": 3,
+      "no_recovery": 812,
+      "outside_2s": 23352,
+      "potential_recovery": 199453,
+      "states": 55905
+    },
+    "gt5_2": {
+      "all_direct_candidates": 157072,
+      "assignment_conflict_states": 34,
+      "candidates": 223620,
+      "clock_exceeded": 4,
+      "no_recovery": 44,
+      "outside_2s": 48709,
+      "potential_recovery": 174863,
+      "states": 55905
+    },
+    "le3_0": {
+      "all_direct_candidates": 3856,
+      "assignment_conflict_states": 10,
+      "candidates": 4708,
+      "clock_exceeded": 1107,
+      "no_recovery": 22,
+      "outside_2s": 63,
+      "potential_recovery": 3516,
+      "states": 1177
+    },
+    "le3_1": {
+      "all_direct_candidates": 3856,
+      "assignment_conflict_states": 0,
+      "candidates": 4708,
+      "clock_exceeded": 1357,
+      "no_recovery": 4,
+      "outside_2s": 131,
+      "potential_recovery": 3216,
+      "states": 1177
+    },
+    "le3_2": {
+      "all_direct_candidates": 3856,
+      "assignment_conflict_states": 0,
+      "candidates": 4708,
+      "clock_exceeded": 1810,
+      "no_recovery": 0,
+      "outside_2s": 264,
+      "potential_recovery": 2634,
+      "states": 1177
+    }
+  }
+}

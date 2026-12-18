@@ -1,0 +1,32 @@
+{
+ "stage": "AX6P",
+ "title": "Secondary-action suppression after a stifled primary action",
+ "written_before_results": "2026-12-18T06:41Z",
+ "question": "After the offence's first recognised action in a chance is stifled, how much does the defence concede over the next 3 s relative to what the value model expects, and do defences differ in this beyond chance?",
+ "inputs": "AX6K selected triggers (O0) and AX6J held causal triggers; AX6M HLGS forward and held predictions; AX5B states and near-term targets; chance team ids from the immutable master data. No model refit.",
+ "analyses": {
+  "primary_forward": "7 forward games, O0 triggers, HLGS forward EP (fully prospective)",
+  "sens_A_held": "10 games, AX6J held causal triggers, HLGS held EP (leave-one-game-out)",
+  "sens_B_window": "primary_forward with a 1 s stifle window instead of 2 s",
+  "sens_C_tercile": "primary_forward with stifled = lowest tercile of primary EP change instead of <= 0"
+ },
+ "definitions": {
+  "primary": "earliest recognised action in a chance (ties: family order, target, screener) whose frame has an AX5B state in the same chance",
+  "window": "W = 50 frames (2 s)",
+  "resolved": "no AX5B state at f0+W in the chance (chance ended); not stifled, counted separately",
+  "stifled": "state exists at f0+W and EP(f0+W) - EP(f0) <= 0",
+  "stifle_state": "the AX5B state at f0+W",
+  "suppression_residual": "u = EP(stifle state) - y(stifle state); y = provider shot quality x points of the first shot within 3 s, 0 if none; positive u = defence concedes less than expected",
+  "secondary": "a recognised action of a different pair or family with frame in (f0, f0+W+75]",
+  "secondary_gain": "EP(fS+W) - EP(fS) for the first secondary action, where both states exist"
+ },
+ "tests": {
+  "T1_population": "Mean u over stifled primaries, 95% whole-game bootstrap (10,000 draws, seed 62031). Also for non-stifled (gaining) primaries at the same f0+W state.",
+  "T2_team_difference": "Statistic: n-weighted variance of defensive team-game means of u over stifled primaries. Null by within-game permutation of chance-level u between the two defending teams of the same game, 10,000 permutations, seed 62031. One-sided p.",
+  "T3_specificity": "Statistic: n-weighted variance across team-games of (mean u after stifles - mean u at all other states of that team-game). Same within-game permutation of the stifled chances' team labels. Tests whether a team's post-stifle suppression differs from its general defence.",
+  "heterogeneity_size": "Method-of-moments between-team-game SD of u with whole-game bootstrap interval"
+ },
+ "qualification_rule": "Defensive secondary-suppression qualifies as a measurable team-level signal if T2 p < 0.05 in primary_forward AND T2 p < 0.10 in sens_A_held AND the Spearman correlation between forward and held team-game means (shared team-games) is > 0. It is called specific to post-stifle play only if T3 p < 0.05 in primary_forward as well.",
+ "stop_rule": "One round, no new definitions after results. If not qualified, report the measure descriptively with intervals and the estimated heterogeneity bound, keep only population-level findings, and move on to robustness (AX6Q).",
+ "caveats": "Team-games, not teams: most teams appear in only one or two of the ten games. Recognition uses weak provider labels. Descriptive of these games, not causal."
+}

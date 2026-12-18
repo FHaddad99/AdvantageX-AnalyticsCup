@@ -1,0 +1,36 @@
+{
+  "class_cohorts_reconciled": 1240,
+  "cohorts_reconciled": 310,
+  "exact_fallback_states": {
+    "forward_hurdle_local_role_combined": 318,
+    "forward_hurdle_local_role_shoot": 409,
+    "forward_hurdle_role_combined": 318,
+    "forward_hurdle_role_quality": 318,
+    "forward_hurdle_role_shoot": 409,
+    "forward_joint_role_combined": 318,
+    "held_hurdle_local_role_combined": 604,
+    "held_hurdle_local_role_shoot": 751,
+    "held_hurdle_role_combined": 604,
+    "held_hurdle_role_quality": 604,
+    "held_hurdle_role_shoot": 751,
+    "held_joint_role_combined": 604
+  },
+  "max_conditional_ep_shift": 0.032024305055147084,
+  "max_ep_sum_error": 0.0,
+  "max_multinomial_gradient_inf": 8.332247108944202e-08,
+  "max_pairwise_logodds_shift": 0.27941453322252535,
+  "max_probability_conservation_error": 4.440892098500626e-16,
+  "max_quality_normal_residual": 1.3877787807814457e-16,
+  "max_shot_probability_parity_error": 5.551115123125783e-17,
+  "multinomial_residual_fits": 85,
+  "source_label_counts": {
+    "no_shot": 41716,
+    "other_two": 5191,
+    "rim": 2857,
+    "three": 5249
+  },
+  "source_rows": 55013,
+  "status": "PASS",
+  "unknown_region_states": 0,
+  "unknown_region_two_states": 0
+}

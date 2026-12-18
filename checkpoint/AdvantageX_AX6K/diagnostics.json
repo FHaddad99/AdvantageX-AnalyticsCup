@@ -1,0 +1,227 @@
+{
+  "all_games": [
+    {
+      "events": 2020,
+      "f1_10": 0.3516418789574437,
+      "observable25": 1996,
+      "observable_recall25": 0.938877755511022,
+      "precision25": 0.3927897715363655,
+      "pred": 4771,
+      "tp10": 1194,
+      "tp25": 1874,
+      "tp5": 519
+    },
+    {
+      "events": 2020,
+      "f1_10": 0.6121908127208481,
+      "observable25": 1996,
+      "observable_recall25": 0.7990981963927856,
+      "precision25": 0.6359649122807017,
+      "pred": 2508,
+      "tp10": 1386,
+      "tp25": 1595,
+      "tp5": 967
+    }
+  ],
+  "f1_gain_bootstrap_95": [
+    0.14505240298366534,
+    0.34223228603774114
+  ],
+  "game_metrics": {
+    "114086": [
+      {
+        "events": 287,
+        "f1_10": 0.37894736842105264,
+        "observable25": 287,
+        "observable_recall25": 0.9407665505226481,
+        "precision25": 0.4072398190045249,
+        "pred": 663,
+        "tp10": 180,
+        "tp25": 270,
+        "tp5": 84
+      },
+      {
+        "events": 287,
+        "f1_10": 0.6962233169129721,
+        "observable25": 287,
+        "observable_recall25": 0.8153310104529616,
+        "precision25": 0.7267080745341615,
+        "pred": 322,
+        "tp10": 212,
+        "tp25": 234,
+        "tp5": 149
+      }
+    ],
+    "114099": [
+      {
+        "events": 253,
+        "f1_10": 0.31220657276995306,
+        "observable25": 252,
+        "observable_recall25": 0.9285714285714286,
+        "precision25": 0.39065108514190316,
+        "pred": 599,
+        "tp10": 133,
+        "tp25": 234,
+        "tp5": 51
+      },
+      {
+        "events": 253,
+        "f1_10": 0.31220657276995306,
+        "observable25": 252,
+        "observable_recall25": 0.9285714285714286,
+        "precision25": 0.39065108514190316,
+        "pred": 599,
+        "tp10": 133,
+        "tp25": 234,
+        "tp5": 51
+      }
+    ],
+    "178442": [
+      {
+        "events": 310,
+        "f1_10": 0.28027681660899656,
+        "observable25": 302,
+        "observable_recall25": 0.9337748344370861,
+        "precision25": 0.3333333333333333,
+        "pred": 846,
+        "tp10": 162,
+        "tp25": 282,
+        "tp5": 69
+      },
+      {
+        "events": 310,
+        "f1_10": 0.6099706744868035,
+        "observable25": 302,
+        "observable_recall25": 0.7715231788079471,
+        "precision25": 0.6263440860215054,
+        "pred": 372,
+        "tp10": 208,
+        "tp25": 233,
+        "tp5": 149
+      }
+    ],
+    "179612": [
+      {
+        "events": 294,
+        "f1_10": 0.40493319630010277,
+        "observable25": 290,
+        "observable_recall25": 0.9448275862068966,
+        "precision25": 0.40353460972017674,
+        "pred": 679,
+        "tp10": 197,
+        "tp25": 274,
+        "tp5": 97
+      },
+      {
+        "events": 294,
+        "f1_10": 0.6522462562396006,
+        "observable25": 290,
+        "observable_recall25": 0.7517241379310344,
+        "precision25": 0.7100977198697068,
+        "pred": 307,
+        "tp10": 196,
+        "tp25": 218,
+        "tp5": 129
+      }
+    ],
+    "184439": [
+      {
+        "events": 339,
+        "f1_10": 0.35365853658536583,
+        "observable25": 335,
+        "observable_recall25": 0.9492537313432836,
+        "precision25": 0.3930778739184178,
+        "pred": 809,
+        "tp10": 203,
+        "tp25": 318,
+        "tp5": 81
+      },
+      {
+        "events": 339,
+        "f1_10": 0.7057142857142857,
+        "observable25": 335,
+        "observable_recall25": 0.7791044776119403,
+        "precision25": 0.7229916897506925,
+        "pred": 361,
+        "tp10": 247,
+        "tp25": 261,
+        "tp5": 197
+      }
+    ],
+    "188630": [
+      {
+        "events": 279,
+        "f1_10": 0.3592552026286966,
+        "observable25": 277,
+        "observable_recall25": 0.9314079422382672,
+        "precision25": 0.4069400630914827,
+        "pred": 634,
+        "tp10": 164,
+        "tp25": 258,
+        "tp5": 74
+      },
+      {
+        "events": 279,
+        "f1_10": 0.7173144876325088,
+        "observable25": 277,
+        "observable_recall25": 0.7689530685920578,
+        "precision25": 0.7421602787456446,
+        "pred": 287,
+        "tp10": 203,
+        "tp25": 213,
+        "tp5": 149
+      }
+    ],
+    "191313": [
+      {
+        "events": 258,
+        "f1_10": 0.3879849812265332,
+        "observable25": 253,
+        "observable_recall25": 0.9407114624505929,
+        "precision25": 0.4399260628465804,
+        "pred": 541,
+        "tp10": 155,
+        "tp25": 238,
+        "tp5": 63
+      },
+      {
+        "events": 258,
+        "f1_10": 0.722007722007722,
+        "observable25": 253,
+        "observable_recall25": 0.7984189723320159,
+        "precision25": 0.7769230769230769,
+        "pred": 260,
+        "tp10": 187,
+        "tp25": 202,
+        "tp5": 143
+      }
+    ]
+  },
+  "linkage_reconciliation": "PASS: 12 aggregate rows, unique matched source identities, target agreement, qualified pair agreement, endpoint scheme and exchange subtotals",
+  "replicates": 10000,
+  "scope": "Descriptive paired game resampling, not independent external validation; 7 previously inspected forward games, thresholds selected using only preceding supported games.",
+  "tuned_only": [
+    {
+      "events": 1767,
+      "f1_10": 0.35729920862097997,
+      "observable25": 1744,
+      "observable_recall25": 0.9403669724770642,
+      "precision25": 0.3930968360498562,
+      "pred": 4172,
+      "tp10": 1061,
+      "tp25": 1640,
+      "tp5": 468
+    },
+    {
+      "events": 1767,
+      "f1_10": 0.6817192600652884,
+      "observable25": 1744,
+      "observable_recall25": 0.7803899082568807,
+      "precision25": 0.712938711367208,
+      "pred": 1909,
+      "tp10": 1253,
+      "tp25": 1361,
+      "tp5": 916
+    }
+  ]
+}

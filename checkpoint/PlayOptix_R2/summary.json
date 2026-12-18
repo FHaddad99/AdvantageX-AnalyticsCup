@@ -1,0 +1,542 @@
+{
+  "n": 1319,
+  "configurations": 41,
+  "configuration_counts": [
+    [
+      "picks|middle",
+      373
+    ],
+    [
+      "picks|wing",
+      139
+    ],
+    [
+      "off_ball_screens|left wing two",
+      110
+    ],
+    [
+      "off_ball_screens|right wing two",
+      87
+    ],
+    [
+      "off_ball_screens|key",
+      81
+    ],
+    [
+      "off_ball_screens|middle two",
+      80
+    ],
+    [
+      "picks|stepUp",
+      77
+    ],
+    [
+      "handoffs|wing",
+      74
+    ],
+    [
+      "off_ball_screens|middle three",
+      49
+    ],
+    [
+      "handoffs|middle",
+      46
+    ],
+    [
+      "drives|far",
+      44
+    ],
+    [
+      "drives|middle three",
+      18
+    ],
+    [
+      "drives|left wing three",
+      15
+    ],
+    [
+      "drives|right wing three",
+      15
+    ],
+    [
+      "handoffs|stepUp",
+      15
+    ],
+    [
+      "off_ball_screens|left wing three",
+      11
+    ],
+    [
+      "isolations|far",
+      11
+    ],
+    [
+      "off_ball_screens|right wing three",
+      9
+    ],
+    [
+      "posts|key",
+      8
+    ],
+    [
+      "isolations|middle three",
+      6
+    ],
+    [
+      "isolations|left wing three",
+      5
+    ],
+    [
+      "posts|right wing two",
+      5
+    ],
+    [
+      "posts|left corner two",
+      5
+    ],
+    [
+      "isolations|right wing three",
+      5
+    ],
+    [
+      "drives|left wing two",
+      4
+    ],
+    [
+      "posts|left wing two",
+      4
+    ],
+    [
+      "posts|right corner two",
+      3
+    ],
+    [
+      "drives|right wing two",
+      3
+    ],
+    [
+      "isolations|right corner three",
+      2
+    ],
+    [
+      "off_ball_screens|left corner two",
+      2
+    ],
+    [
+      "drives|middle two",
+      2
+    ],
+    [
+      "isolations|right corner two",
+      2
+    ],
+    [
+      "posts|ra",
+      1
+    ],
+    [
+      "posts|right wing three",
+      1
+    ],
+    [
+      "isolations|left corner two",
+      1
+    ],
+    [
+      "drives|backcourt",
+      1
+    ],
+    [
+      "drives|right corner two",
+      1
+    ],
+    [
+      "isolations|key",
+      1
+    ],
+    [
+      "drives|left corner three",
+      1
+    ],
+    [
+      "drives|left corner two",
+      1
+    ],
+    [
+      "posts|left wing three",
+      1
+    ]
+  ],
+  "prefixes": 39,
+  "prefix_counts": [
+    [
+      "off_ball_screens>off_ball_screens",
+      175
+    ],
+    [
+      "picks",
+      168
+    ],
+    [
+      "picks>picks",
+      138
+    ],
+    [
+      "picks>drives",
+      119
+    ],
+    [
+      "off_ball_screens>picks",
+      108
+    ],
+    [
+      "picks>off_ball_screens",
+      73
+    ],
+    [
+      "off_ball_screens>handoffs",
+      71
+    ],
+    [
+      "drives>picks",
+      63
+    ],
+    [
+      "handoffs>picks",
+      58
+    ],
+    [
+      "picks>handoffs",
+      50
+    ],
+    [
+      "off_ball_screens",
+      36
+    ],
+    [
+      "picks>isolations",
+      29
+    ],
+    [
+      "handoffs>off_ball_screens",
+      26
+    ],
+    [
+      "drives",
+      25
+    ],
+    [
+      "off_ball_screens>drives",
+      23
+    ],
+    [
+      "handoffs",
+      20
+    ],
+    [
+      "posts",
+      19
+    ],
+    [
+      "handoffs>drives",
+      17
+    ],
+    [
+      "isolations>drives",
+      15
+    ],
+    [
+      "isolations",
+      11
+    ],
+    [
+      "picks>posts",
+      10
+    ],
+    [
+      "off_ball_screens>isolations",
+      8
+    ],
+    [
+      "handoffs>handoffs",
+      7
+    ],
+    [
+      "drives>off_ball_screens",
+      7
+    ],
+    [
+      "posts>off_ball_screens",
+      6
+    ],
+    [
+      "drives>isolations",
+      6
+    ],
+    [
+      "handoffs>isolations",
+      5
+    ],
+    [
+      "off_ball_screens>posts",
+      5
+    ],
+    [
+      "isolations>off_ball_screens",
+      4
+    ],
+    [
+      "isolations>picks",
+      3
+    ],
+    [
+      "posts>drives",
+      2
+    ],
+    [
+      "picks>drives+isolations",
+      2
+    ],
+    [
+      "off_ball_screens>drives+picks",
+      2
+    ],
+    [
+      "handoffs>posts",
+      2
+    ],
+    [
+      "drives>handoffs",
+      2
+    ],
+    [
+      "posts>picks",
+      1
+    ],
+    [
+      "drives>posts",
+      1
+    ],
+    [
+      "drives>isolations+picks",
+      1
+    ],
+    [
+      "off_ball_screens>drives+off_ball_screens+picks",
+      1
+    ]
+  ],
+  "pick_pair_relations": {
+    "same_handler|same_screener": 45,
+    "different_handler|different_screener": 30,
+    "different_handler|same_screener": 12,
+    "same_handler|different_screener": 51
+  },
+  "configuration_support": [
+    {
+      "label": "picks|middle",
+      "n": 373,
+      "games": 10
+    },
+    {
+      "label": "picks|wing",
+      "n": 139,
+      "games": 10
+    },
+    {
+      "label": "off_ball_screens|left wing two",
+      "n": 110,
+      "games": 10
+    },
+    {
+      "label": "off_ball_screens|right wing two",
+      "n": 87,
+      "games": 10
+    },
+    {
+      "label": "off_ball_screens|key",
+      "n": 81,
+      "games": 10
+    },
+    {
+      "label": "off_ball_screens|middle two",
+      "n": 80,
+      "games": 10
+    },
+    {
+      "label": "picks|stepUp",
+      "n": 77,
+      "games": 10
+    },
+    {
+      "label": "handoffs|wing",
+      "n": 74,
+      "games": 10
+    },
+    {
+      "label": "off_ball_screens|middle three",
+      "n": 49,
+      "games": 9
+    },
+    {
+      "label": "handoffs|middle",
+      "n": 46,
+      "games": 10
+    },
+    {
+      "label": "drives|far",
+      "n": 44,
+      "games": 10
+    },
+    {
+      "label": "drives|middle three",
+      "n": 18,
+      "games": 9
+    },
+    {
+      "label": "drives|left wing three",
+      "n": 15,
+      "games": 7
+    },
+    {
+      "label": "drives|right wing three",
+      "n": 15,
+      "games": 8
+    },
+    {
+      "label": "handoffs|stepUp",
+      "n": 15,
+      "games": 8
+    },
+    {
+      "label": "off_ball_screens|left wing three",
+      "n": 11,
+      "games": 6
+    },
+    {
+      "label": "isolations|far",
+      "n": 11,
+      "games": 6
+    },
+    {
+      "label": "off_ball_screens|right wing three",
+      "n": 9,
+      "games": 4
+    },
+    {
+      "label": "posts|key",
+      "n": 8,
+      "games": 6
+    },
+    {
+      "label": "isolations|middle three",
+      "n": 6,
+      "games": 5
+    },
+    {
+      "label": "isolations|left wing three",
+      "n": 5,
+      "games": 5
+    },
+    {
+      "label": "posts|right wing two",
+      "n": 5,
+      "games": 3
+    },
+    {
+      "label": "posts|left corner two",
+      "n": 5,
+      "games": 4
+    },
+    {
+      "label": "isolations|right wing three",
+      "n": 5,
+      "games": 4
+    },
+    {
+      "label": "drives|left wing two",
+      "n": 4,
+      "games": 4
+    },
+    {
+      "label": "posts|left wing two",
+      "n": 4,
+      "games": 4
+    },
+    {
+      "label": "posts|right corner two",
+      "n": 3,
+      "games": 3
+    },
+    {
+      "label": "drives|right wing two",
+      "n": 3,
+      "games": 3
+    },
+    {
+      "label": "isolations|right corner three",
+      "n": 2,
+      "games": 2
+    },
+    {
+      "label": "off_ball_screens|left corner two",
+      "n": 2,
+      "games": 2
+    },
+    {
+      "label": "drives|middle two",
+      "n": 2,
+      "games": 2
+    },
+    {
+      "label": "isolations|right corner two",
+      "n": 2,
+      "games": 1
+    },
+    {
+      "label": "posts|ra",
+      "n": 1,
+      "games": 1
+    },
+    {
+      "label": "posts|right wing three",
+      "n": 1,
+      "games": 1
+    },
+    {
+      "label": "isolations|left corner two",
+      "n": 1,
+      "games": 1
+    },
+    {
+      "label": "drives|backcourt",
+      "n": 1,
+      "games": 1
+    },
+    {
+      "label": "drives|right corner two",
+      "n": 1,
+      "games": 1
+    },
+    {
+      "label": "isolations|key",
+      "n": 1,
+      "games": 1
+    },
+    {
+      "label": "drives|left corner three",
+      "n": 1,
+      "games": 1
+    },
+    {
+      "label": "drives|left corner two",
+      "n": 1,
+      "games": 1
+    },
+    {
+      "label": "posts|left wing three",
+      "n": 1,
+      "games": 1
+    }
+  ]
+}

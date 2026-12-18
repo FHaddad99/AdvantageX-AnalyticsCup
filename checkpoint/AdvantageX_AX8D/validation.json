@@ -1,0 +1,66 @@
+{
+ "checks": [
+  {
+   "check": "prereg hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "part A unit count",
+   "ok": true,
+   "detail": "(41920, 41920)"
+  },
+  {
+   "check": "M2_move relative MSE (sklearn, unstandardised)",
+   "ok": true,
+   "detail": "(np.float64(-0.005585186604932235), -0.005585186604931791)"
+  },
+  {
+   "check": "M2_move games better",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "check": "keep decisions follow rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "screen events total",
+   "ok": true,
+   "detail": "3040"
+  },
+  {
+   "check": "used + dropped = total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "space gain recomputed (60 events)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "effectiveness = gain - expected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "contact distances plausible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "viewer value added recomputed (one play)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "viewer model matches keep decision",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 12,
+ "total": 12
+}

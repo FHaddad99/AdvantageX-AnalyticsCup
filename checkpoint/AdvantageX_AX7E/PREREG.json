@@ -1,0 +1,13 @@
+{
+ "stage": "AX7E",
+ "written_utc": "2026-12-18T08:15:41Z",
+ "title": "Recovery in the court geometry: how fast defences close an advantage, and who closes it",
+ "states": "AX6F authenticated 5 Hz state set (55,013 states, xy of 10 players, carrier index). A sequence step is valid only within the same chance, the same ball carrier and a 5-frame (0.2 s) gap.",
+ "dimensions": {"SEP": "ball-carrier distance to nearest defender, ft (X column 11); advantage = high", "BEAT": "primary defender goal-side margin along the carrier-rim axis, ft (X column 13); advantage = low (defender beaten)"},
+ "onset": "SEP: state k-1 below the pooled 90th percentile and states k and k+1 at or above it (two consecutive states, to avoid single-frame tracking spikes); BEAT: k-1 above the pooled 10th percentile, k and k+1 at or below it. Lag 0 = state k+1. Episodes are followed for up to 25 steps (5 s) and censored at the first invalid step (pass, shot, chance end, gap).",
+ "estimands": {"curve": "mean excess over the pooled median at each lag 0..5 s among uncensored episodes, normalised by the lag-0 excess (R(l))", "T50": "first lag at which R(l) <= 0.5", "censoring": "share of episodes still running at each lag (the offence keeps the ball and the advantage)", "help_share": "SEP episodes still running at 1 s: share where the nearest defender at 1 s is a different defender from lag 0 (help arrived) vs the same defender (recovered)"},
+ "intervals": "whole-game bootstrap, 2,000 draws, seed 62031",
+ "defender_test": {"statistic": "for SEP episodes running at 1 s, closing speed of the lag-0 nearest defender = (distance at lag 0 - distance at 1 s) ft/s; between-defender spread = episode-weighted variance of defender means (defenders with >= 5 episodes)", "null": "5,000 permutations of defender labels among episodes within each game", "rule": "if permutation p < 0.05, publish per-defender ranges (95% bootstrap over each defender's episodes) for defenders with >= 10 episodes; otherwise publish no defender ranges"},
+ "caveats": ["Selecting extreme moments guarantees some reversion (regression to the mean, including tracking error ~1-2 ft); the two-state onset rule limits but does not remove it.", "Episodes end when the offence passes or shoots, so later lags describe advantages the offence held on to."],
+ "limits": "Ten games; associational."
+}

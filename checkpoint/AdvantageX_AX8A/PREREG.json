@@ -1,0 +1,39 @@
+{
+ "stage": "AX8A",
+ "written_utc": "2026-12-18T10:59:21Z",
+ "title": "Blow-by recovery and rotation quality (half-court)",
+ "question": "After a defender is beaten, does the quality of the defence's response (help, ground covered, rotations, rim protection, primary recovery, who is left open) predict the luck-free value of the rest of the possession beyond the size of the advantage that triggered it? Do controlled closeouts (Fadi) lower the value of the catch?",
+ "written_before": "any association between a response or closeout measure and an outcome was computed; only counts and distributions were inspected (episodes.py)",
+ "samples": {
+  "B": "half-court (AX7Z scope HC) beaten-defender onsets, AX7E BEAT rule (nearest defender goal-side margin <= 0.455 ft for two states), excluding episodes with a called switch (any picks/handoffs/off_ball_screens *DefType == switch from 2 s before onset to 1 s after); 771 episodes, 10 games",
+  "B_after": "B episodes with no shot released within 1.2 s of onset (about 599)",
+  "C": "half-court provider closeouts with both players tracked at the end of the closeout (535)"
+ },
+ "response_window": "onset to 1 s later from raw 25 fps tracking (every 0.2 s), truncated 0.2 s before any shot release so the response cannot share frames with the shot that provider shotQuality grades",
+ "outcomes": {
+  "y_full (primary, B)": "luck-free value of the possession from the onset frame: provider shotQuality x points for every later shot in the possession, free throws at league FT% (AX7C convention)",
+  "y_after (secondary, B_after)": "same, from 1.2 s after onset (no overlap with the response window at all)",
+  "y_co (C)": "luck-free value of the possession from the catch",
+  "attacked (C)": "provider bhrAction == drive (closeout attacked off the dribble)"
+ },
+ "onset_controls_B": ["sep", "margin_near", "rim_dist", "lateral", "speed_to_rim", "clock", "ep0", "win_len", "drive_pick", "provider_blowby", "spacing_out", "spacing_mean", "help_avail", "paint_defs", "open0"],
+ "response_B": ["help", "ground_rate", "ground_max_rate", "reassign_any", "rim_protect", "primary_recover_rate", "open_end", "open_change"],
+ "controls_C": ["touch_dist", "three_loc", "clock (median-imputed)", "shooter_3pa_pg", "shooter_3p"],
+ "response_C": ["end_dist", "arrive_speed", "arrive_speed^2", "close_rate"],
+ "model": "OLS on standardised features (standardised within each training fold), leave-one-game-out",
+ "tests": {
+  "T1 (keep rule)": "a response block is KEPT if adding it to the controls lowers held-out squared error: whole-game bootstrap 95% CI of the relative MSE change wholly below 0 AND better in >= 7 of 10 games. Run for B/y_full (primary), B_after/y_after, C/y_co, C/attacked.",
+  "T2 (profile)": "coefficient of each standardised response feature in the controls+response OLS on all data, whole-game bootstrap 95% CI (10,000 draws, seed 62031), MDE = 2.8 x bootstrap SE. Association, not causal.",
+  "T3 (scramble)": "a priori scramble = any non-switch provider reassignment of a helper in the window OR max helper ground >= 10 ft/s; adjusted effect on y_full with bootstrap CI and MDE",
+  "T4 (success profile)": "successful response = y_full below its held-out expectation from the controls; mean of each response feature for successful vs failed responses with bootstrap CIs (descriptive)",
+  "T5 (who)": "team and player grades only if a gate passes: team-game scramble rate and response residual (y_full minus controls-only expectation), and per-player primary-recovery and closeout residuals; publish only if heterogeneity Q p < .05 AND half-game split reliability (periods 1-2 vs 3-4, >= 15 episodes per half) has permutation p < .05 and Spearman-Brown >= 0.5"
+ },
+ "smallest_detectable_effects_stated_before_running": {
+  "B y_full (sd 0.763, n 771)": "about 0.08 EP per 1 SD of a continuous response feature, about 0.15 EP for help yes/no, before clustering by game",
+  "B_after y_after (sd 0.803, n ~599)": "about 0.09 EP per SD",
+  "C y_co (sd 0.771, n 535)": "about 0.09 EP per SD"
+ },
+ "robustness": ["HC2 scope (AX7Z)", "provider-labelled blow-bys only (provider_blowby == 1)", "primary defender from provider matchups only", "HistGradientBoosting instead of OLS for T1"],
+ "stop_rule": "if T1 keeps no response block for y_full and y_after, no rotation-quality score is built or shown in the viewer; the T2/T4 profile is reported as descriptive association only. Closeout measures enter the viewer only if C/y_co or C/attacked is kept.",
+ "limits": "Ten games; whole-game bootstrap. Response geometry from tracking (predError ~1.5-1.9 ft). Season shooter aggregates include later games. Associational."
+}

@@ -1,0 +1,11 @@
+{
+  "ax6f_parity": "HLG equal to AX6F hurdle_local_geometry within 1e-10 (held and forward)",
+  "leave_own_game_out": "verified: own-game shot events subtracted",
+  "metric_recompute_max_abs": 2.710505431213761e-19,
+  "prob_sum_err": 4.440892098500626e-16,
+  "promoted": [
+    "HLGS"
+  ],
+  "result": "PASS",
+  "season_profile_rows_checked": 2840
+}

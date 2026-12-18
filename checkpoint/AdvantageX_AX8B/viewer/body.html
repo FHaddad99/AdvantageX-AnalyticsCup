@@ -1,0 +1,64 @@
+<div class="ax">
+<header id="top">
+<p class="cap">AdvantageX · SkillCorner × PySport Analytics Cup 2.0 (basketball) · Stage AX8B · 18 Dec 2026</p>
+<h1>Watch the offence create an advantage and the defence take it back</h1>
+<p class="lede">Half-court sets from SkillCorner tracking. The space bar plays or pauses.</p>
+<details class="vx-more"><summary>Learn more</summary><p>A pure analytics tool for half-court sets. Our advantage measures come straight from SkillCorner player and ball positions. The one model of ours, value added, credits each attacker for how their movement, spacing, dribbling and passing shifted the team's advantage, and it was tested on unseen games. There are no player or team ratings. SkillCorner's own markings sit beside them: shot quality, contest level, nearest defender at the shot, and the actions it detects (picks and their coverage, handoffs, off-ball screens, drives and blow-bys, isolations, post-ups, closeouts). Pick a game and a possession and press play. Press the space bar at any time to play or pause. Play slows down around each shot. The result appears when the ball reaches the rim, or from the start if you tick “Show shot results from the start”. The court is shown head-on, with the basket at the top and the offence attacking up the screen, the way players see it. It shows the ten players and the ball every 0.2 seconds. The chart beside it shows the whole possession, with a cursor that follows the play: how much space the ball handler has, whether the nearest defender is still goal-side, and how open the best teammate is. Shaded bands mark the moments the offence held an advantage, and they end when the defence recovers or the ball moves.</p></details>
+</header>
+<section id="viewer-sec">
+<div class="card" id="viewer-card" data-embeddable>
+<div class="vx-ctrl"><label class="cap" for="vx-game">Game</label><span data-draw="gamesel" data-source="plays"></span></div>
+<div class="vx-plays" data-draw="playbtns" data-source="plays"></div>
+<p class="cap" data-draw="playinfo" data-source="plays"></p>
+<div class="vx-advstrip" data-draw="advstrip" data-source="plays states"></div>
+<div class="vx-ctrl" data-draw="controls" data-source="states"></div>
+<div class="vx-split">
+<div class="vx-left">
+<div class="vx-sb" data-draw="scoreboard" data-source="plays states"></div>
+<div class="vx-result" aria-live="polite"><b></b><span></span><i></i></div>
+<div class="vx-court" data-draw="court" data-source="states plays"></div>
+<div class="legend"><span><span class="sw" data-sw="0"></span>Offence</span><span><span class="sw" data-sw="1"></span>Defence</span><span>Numbers: jerseys</span><span>Dashed halo, “MOST OPEN”: most open teammate</span><span>Shot clock above the basket (red at 5 s and under)</span><span>Small dark dot: ball</span><span>Ring: ball handler, joined to the nearest defender</span></div>
+<div class="vx-lineup" data-draw="lineup" data-source="plays va"></div>
+<div class="vx-bdpanel" data-draw="bdpanel" data-source="states plays va"></div>
+</div>
+<div class="vx-right">
+<div class="vx-tiles vx-tiles-sm" data-draw="readout" data-source="states plays"></div>
+<h3>Value added by each attacker, last second <span class="vx-tag">model, tested on unseen games</span> <span class="vx-tag">click a name for its breakdown</span></h3>
+<div class="chart" data-draw="vachart" data-source="states plays va" style="min-height:230px"></div>
+<details class="vx-more"><summary>How to read this chart</summary><p class="cap">The lineup shows each attacker’s net value for the whole possession (it does not change during playback). Click a player’s name or value here, their name in the lineup, or their dot on the court to select them: their row is highlighted in their colour everywhere, and the panel under the lineup shows their breakdown: how much came from getting open, moving toward the rim, space beyond the arc, spacing, dribbling and passing, for the last second, any advantage window or the whole possession. Click an advantage window under the game picker to open the panel on it. One row per attacker in their colour. The number on the right is how much that player moved the team's scoring chance over the last second (expected points), the highlighted row is the selected player, and ▲ marks the player adding the most right now. Area above a row's line adds value; red below takes it away. Ticks mark that player's dribbles. Credit comes from movement, spacing, dribbling and passes (each pass to the passer). On unseen games this explains 58% of second-to-second change in the advantage line, against 13% for the situation alone. Not causal and not a rating.</p></details>
+<h3>Where the value comes from, one player at a time <span class="vx-tag">same model, split into its parts</span></h3>
+<div class="chart" data-draw="partschart" data-source="states plays va" style="min-height:270px"></div>
+<details class="vx-more"><summary>How to read this chart</summary><p class="cap">Pick an attacker. Each row is one part of their value added over the last second, measured every 0.2 s through the whole possession: getting open, moving toward the rim, space beyond the arc, spacing, dribbling and passing. The six rows add up exactly to that player’s row in the chart above. Area above a line adds value; red below takes it away. The number on the right is the part’s value right now, and the highlighted row is the part doing the most. Dashed lines mark shots. Hover for values, click to jump there. It follows the selected player.</p></details>
+<h3>SkillCorner markings for the whole possession</h3>
+<div data-draw="feed" data-source="plays"></div>
+<details class="vx-more"><summary>About the markings</summary><p class="cap">Labels along the top of the value chart: SkillCorner's action markings (hover for details, click to jump there). Shots: a dotted line at the release, then a green (made) or red (missed) line when the ball reaches the rim. Short ticks along the bottom: passes. Advantage windows (the table below): an advantage starts at 9 ft of separation between the ball handler and the nearest defender (top 10% of half-court moments) or a goal-side margin of 0.45 ft (bottom 10%), and ends when the defence recovers or the ball moves.</p></details>
+</div>
+</div>
+</div>
+</section>
+<section id="context">
+<h2>Across all 60 possessions</h2>
+<div class="vx-tiles" data-draw="overall" data-source="plays"></div>
+<p class="cap">League context from the full half-court data (validated in AX7E, AX7V and AX7Z): when the ball handler gets 9 ft of space, half of it is gone in about 1.2 seconds. When the nearest defender is beaten, half of the lost ground is back in about 1.6 seconds.</p>
+</section>
+<section id="how">
+<h2>How to read it</h2>
+<ul>
+<li><b>Separation</b> is the distance from the ball handler to the closest defender. Rising means the offence is creating space. Falling means the defence is closing it.</li>
+<li><b>Goal-side margin</b> compares how far the ball handler and that defender are from the rim. Positive means the defender is between the ball and the basket. Near zero or negative means the defender has been beaten.</li>
+<li><b>Most open teammate</b> shows whether the defence has left someone else free while it deals with the ball.</li>
+<li><b>Advantage windows</b> start when a measure crosses its line for two samples in a row (0.4 s) with the same ball handler. They end when the defence pushes it back across the line (recovered), when the ball leaves the handler (pass, shot or loose ball), or when the possession ends.</li>
+</ul>
+</section>
+<section id="scope">
+<h2>What this tool does and doesn't claim</h2>
+<ul>
+<li><b>Shows:</b> measured positions and distances, and when an advantage started and ended. These can be checked by eye against the animation. SkillCorner's own fields are shown as delivered and labelled as theirs.</li>
+<li><b>Shot quality</b> is SkillCorner's 0–100 score for each attempt. In these games it behaves like the chance the shot goes in (AX7C). SkillCorner publishes no possession-value or EPV field for basketball, so none is shown.</li>
+<li><b>Value added</b> (AX8C movement, AX8D spacing, AX8F passing, AX8G dribbling) is the one model of ours in the tool. For each attacker it credits the change in the team's expected points over the last second that their own movement accounts for (space from their defender, getting closer to the rim, spacing), plus the value of each pass they make (from the passer's position at release to the receiver's at the catch) and an extra term for ground gained toward the rim on the dribble. Fitted with the situation held fixed and checked on unseen games: 13% of second-to-second change explained by the situation alone, 49% with movement, 57% with passing, 58% with dribbling (each step better in all ten games). Across 6,759 dribbles, the handler's movement gains about 0.02 expected points per dribble on the first two of a touch, 0.08 on dribbles three to nine, and 0.05 from the tenth on. Screen value was tested and did not pass; shots are not scored (no like-for-like baseline). A description of the play, not causal, and not a rating.</li><li><b>Inside-out</b> (AX8H): a three is tagged inside-out when the ball was touched in the paint or at the rim in the 6 seconds before it. In these games such threes had higher SkillCorner shot quality (+3.2 points, interval +2.1 to +4.4) and the nearest defender was 0.9 ft farther away, with shot type, corner and shot clock held fixed; defences had 1.8 players in the paint when a touch started there, against 1.1 otherwise. League points per shot by zone (season data): rim 1.35, corner three 1.13, above-the-break three 1.05, paint 0.98, mid-range 0.81. Weighting ground gained by these zone values did not pass its test on unseen games, so value added does not use it. Associational, not causal.</li>
+<li><b>Doesn't show:</b> scores against expectation or player and team grades. Our tests found that ten games can't support those reliably (AX7X–AX8A), so they stay in the research write-up, not in the tool.</li>
+<li><b>Choice of possessions:</b> six per game, by a rule fixed before any possession was looked at. Three have a space advantage, two have a beaten defender, and one has neither, picked at random within each group. Fast breaks are excluded.</li>
+<li><b>Data caveats:</b> the shot clock is SkillCorner's own per-frame clock from the tracking feed. The ball handler is the attacker within 4 ft of the ball. SkillCorner doesn't publish player positions, so the lineup shows names and jersey numbers only.</li>
+</ul>
+</section>
+</div>

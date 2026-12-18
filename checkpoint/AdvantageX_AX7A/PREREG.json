@@ -1,0 +1,23 @@
+{
+ "stage": "AX7A",
+ "title": "Continuous bend-but-not-break curve: universal defensive optimum and breakpoint",
+ "written_before_results": "2026-12-18T07:11Z",
+ "advantage": "a(t) = HLGS expected points of the near-term (3 s) outcome at each AX5B state (5 Hz). Primary: held (leave-one-game-out) predictions for all 10 games. Forward predictions on 7 games for the prospective check.",
+ "outcome": "stop = 1 if the chance containing the state ends with 0 points scored (provider ptsScored), else 0",
+ "binning": "For speed, states are pooled into 200 global equal-count bins of a; each game contributes per-bin state counts, stop counts and mean a. All models are fitted to these weighted bin-game cells (exact sufficient statistics for counts; a evaluated at the cell mean).",
+ "models": {
+  "M0_linear": "logit P(stop) = b0 + b1 a",
+  "M1_three_segment": "logit P(stop) = b0 + b1 a + b2 max(0, a-k1) + b3 max(0, a-k2), k1 < k2 chosen by maximum likelihood over the grid of bin edges at the 5th to 95th percentiles of a (2.5-point steps), at least 10 percentiles apart",
+  "M2_smooth": "logit with a cubic B-spline in a, 6 basis functions, knots at quantiles, ridge C=1 (flexible comparator)"
+ },
+ "thresholds": "optimum = k1 (below it the defence is on the safe plateau), breakpoint = k2 (beyond it the defence rarely recovers). Reported with P(stop) at each knot and segment slopes.",
+ "validation": {
+  "held_out": "Leave-one-game-out over 10 games: fit each model (including knot search) on 9 games, score mean log loss per state on the held-out game. Paired per-game differences M1-M0 and M1-M2; whole-game bootstrap 95% interval (10,000 draws, seed 62031).",
+  "forward": "For each of the 7 forward games, fit on earlier games only (forward predictions), score the game; same differences reported.",
+  "uncertainty": "Whole-game bootstrap (2,000 draws, seed 62031) of k1, k2 with knot search refitted in every draw."
+ },
+ "rule": "Universal thresholds are supported if (i) M1 beats M0 in held-out log loss with the bootstrap interval of M1-M0 entirely below 0, (ii) M1 is not worse than M2 (upper bound of M1-M2 interval below +0.001 nats per state), (iii) the bootstrap intervals of k1 and k2 do not overlap, and (iv) the shape is plateau-slide-plateau: the middle-segment slope is more negative than both outer slopes. Forward results must have the same sign for (i).",
+ "sensitivity": ["S1: exclude states within 1 s (25 frames) of the chance end", "S2: refit M1 separately in effective shot-clock bands <=8 s, 8-16 s, >16 s; universality is described by whether each band's knots fall inside the pooled bootstrap intervals", "S3: forward EP on 7 games"],
+ "stop_rule": "One round. If the rule fails, no breakpoint or optimum is claimed: the calibrated smooth curve M2 is published as the bend-but-not-break curve, and thresholds are not re-defined after seeing results.",
+ "caveats": "Ten previously studied games; provider points as outcome; a(t) is a near-term value, so late-chance states carry the shot itself (handled by S1). Associational, not causal."
+}

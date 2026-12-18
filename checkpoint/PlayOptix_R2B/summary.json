@@ -1,0 +1,62 @@
+{
+  "n": 1319,
+  "snapshots": [
+    [
+      "action",
+      "invalid_geometry",
+      10
+    ],
+    [
+      "action",
+      "ok",
+      1309
+    ],
+    [
+      "frontcourt",
+      "invalid_geometry",
+      10
+    ],
+    [
+      "frontcourt",
+      "ok",
+      1212
+    ],
+    [
+      "frontcourt",
+      "outside_or_not_before_action",
+      97
+    ],
+    [
+      "pre_action",
+      "invalid_geometry",
+      11
+    ],
+    [
+      "pre_action",
+      "ok",
+      1273
+    ],
+    [
+      "pre_action",
+      "outside_or_not_before_action",
+      35
+    ]
+  ],
+  "side_pick_corner_counts": {
+    "empty_corner": 138,
+    "occupied_corner": 108
+  },
+  "side_pick_corner_games": {
+    "empty_corner": 10,
+    "occupied_corner": 10
+  },
+  "all_three_ok": 1181,
+  "families_frontcourt_ok": {
+    "off_ball_screens": 376,
+    "picks": 546,
+    "drives": 105,
+    "handoffs": 124,
+    "posts": 28,
+    "isolations": 33
+  }
+}

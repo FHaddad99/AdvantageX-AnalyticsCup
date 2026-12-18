@@ -1,0 +1,116 @@
+{
+ "passed": 22,
+ "total": 22,
+ "checks": [
+  {
+   "check": "prereg hash",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "pool size",
+   "ok": true,
+   "info": "942"
+  },
+  {
+   "check": "selection reproduces the preregistered rule",
+   "ok": true,
+   "info": "60 plays"
+  },
+  {
+   "check": "every play is half-court and usable",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "no play repeated",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "states/plays: index",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "states/plays: time",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "states/plays: clock",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "states/plays: attacks_right",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "states/plays: handler",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "states/plays: sep",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "states/plays: gm",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "states/plays: open",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "states/plays: windows",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "states/plays: n_windows",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "states/plays: seconds",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "lineup names and jerseys match the provider roster",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "shot outcomes match the provider shots table",
+   "ok": true,
+   "info": "0"
+  },
+  {
+   "check": "provider action markings and shot quality carried over exactly",
+   "ok": true,
+   "info": "actions 0, quality 0"
+  },
+  {
+   "check": "tracking matches the AX6F state table (handler)",
+   "ok": true,
+   "info": "{'handler_match': 628, 'sep_exact': 628, 'state_samples': 636}"
+  },
+  {
+   "check": "separation exact whenever the handler matches",
+   "ok": true,
+   "info": "{'handler_match': 628, 'sep_exact': 628, 'state_samples': 636}"
+  },
+  {
+   "check": "no outcome or value fields shipped",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}

@@ -1,0 +1,3286 @@
+[
+  {
+    "allowed_earlier_games": [],
+    "chances": 166,
+    "counts_sha256": "721c4785a58266d995b9dc9a9b8876f61e712a0df1ef3bea70f93623bbe644b6",
+    "excluded": [
+      114243
+    ],
+    "feature_sha256": {
+      "full": "68bc0a27cd1724baea371d34c2cad09b3390f3f345e76f7df98032b841feeced",
+      "interactions": "369f8ccec9699e3cd277348b95469a42ee91c1bb52b847c3e1a453171cf611b9",
+      "role": "a5ca36bda9989659f02c6cfdf7a1c5d210424b94ffdc2ec7d19c36ff2ff15ced",
+      "shoot": "2ffc226ac9cdf6228a8ae23ab017916cf8311ecedd89c9f0b6e0826b41dc8ccf"
+    },
+    "game": 114243,
+    "rows": 5657,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3602,
+      "active_role": 5599,
+      "active_shoot": 5579,
+      "carrier20": 3211,
+      "help_shooter_profile": 813,
+      "offball20_all": 1468,
+      "scheme20": 4303
+    },
+    "team_counts_sha256": "e80bf2805739d5145665fdec3fb1efa63803c11fa6e781a48f9dc6a863a6bd76"
+  },
+  {
+    "allowed_earlier_games": [],
+    "chances": 159,
+    "counts_sha256": "c636d8f6f3648544cb9ce455a895dcdadc3e5baeb0e7b814eefb106db765aacd",
+    "excluded": [
+      114234,
+      114243
+    ],
+    "feature_sha256": {
+      "full": "c99dbb148fe2c1e67226951e0db59fb28f17da525b1ba8868013361f2e8f44e5",
+      "interactions": "06ef042cba38966fbaa78cf0603eccc6d32f0a839e07bfab6c2833ff7b95dad7",
+      "role": "172a68ec865a3e5a81303aeae4b9ab52b07cac468cab6dd39ff697aa9d56a346",
+      "shoot": "7d98f9232ccfe52015bc1e4b9e14ddc17e5cdd26ecd4f891a4a38776038d454e"
+    },
+    "game": 114234,
+    "rows": 5217,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3223,
+      "active_role": 5113,
+      "active_shoot": 5086,
+      "carrier20": 3146,
+      "help_shooter_profile": 910,
+      "offball20_all": 2260,
+      "scheme20": 4183
+    },
+    "team_counts_sha256": "24374d81740a6f0e1836e23cec288daf99fa67dcf0ce6e8e358bee7f15c98917"
+  },
+  {
+    "allowed_earlier_games": [
+      114234
+    ],
+    "chances": 171,
+    "counts_sha256": "11a24e70416439fe7db9b944701d632d639749c7a122d120094cf1bdded6f15b",
+    "excluded": [
+      114169,
+      114243
+    ],
+    "feature_sha256": {
+      "full": "c98785b385bd7dcfee46fb1564d63135d15f420676543d2a456e74c9a836d8ff",
+      "interactions": "9746d9625b0f318892abd267fc634e011159cbe7be03bd3fbb7d01b6b735859a",
+      "role": "05648118a26092df0fd356ed5ee1ed80fb3b264304e3ae3d4f28dc229ab898a8",
+      "shoot": "24e049948918d018efbe1dab11a5d3b1b870579b7dbad77aae9879ebf17b9867"
+    },
+    "game": 114169,
+    "rows": 5809,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3912,
+      "active_role": 5685,
+      "active_shoot": 5684,
+      "carrier20": 3577,
+      "help_shooter_profile": 1170,
+      "offball20_all": 2542,
+      "scheme20": 4728
+    },
+    "team_counts_sha256": "364b115e3b64d6d556074597a6e18cc7082313cef929a7f38c317dbf3f381684"
+  },
+  {
+    "allowed_earlier_games": [
+      114234,
+      114169
+    ],
+    "chances": 162,
+    "counts_sha256": "70edad4fac7ccadee9dd915921bef0f7d5e4feaa04f134481e9f4d354682def1",
+    "excluded": [
+      114099,
+      114243
+    ],
+    "feature_sha256": {
+      "full": "549e2ca6d09e7a3494561eed9338378ae6cc2e693dcaf6828cfc2d19ca823a29",
+      "interactions": "15b93bfb2182803dbd2fc2836ed55a358e9925286b7ed9b527dea8731394df2f",
+      "role": "ea044100af74f1b93060b808567a7a4ade5d0a7eaac8e7c0d8d6837781e76df9",
+      "shoot": "57c8d777822948b530d4bbf762eae10a06a2e332cc22958eeab9e094c394c24e"
+    },
+    "game": 114099,
+    "rows": 5457,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3312,
+      "active_role": 5439,
+      "active_shoot": 5429,
+      "carrier20": 3207,
+      "help_shooter_profile": 1103,
+      "offball20_all": 2522,
+      "scheme20": 4114
+    },
+    "team_counts_sha256": "29b92d5f469c1acd5f71f46093d73fe36e855b43575a1a9f21bc569617a6c66e"
+  },
+  {
+    "allowed_earlier_games": [
+      114234,
+      114169,
+      114099
+    ],
+    "chances": 150,
+    "counts_sha256": "c4dcc749e4059dd126ba244d902d8a7e93543e0f370e14c2b80ed6c3dee98cc0",
+    "excluded": [
+      114086,
+      114243
+    ],
+    "feature_sha256": {
+      "full": "ca5c1d969ffc95be4a567c2b76c09e590c99b5eda1013df081da66c1fadd98fb",
+      "interactions": "e4a060838ecedad137e6446ca44f9969edc37dc4b2f7616d9f75ebe89f5e9a9f",
+      "role": "42a94118d5f5e2c7847c949a10e83be1491ee36fe6bbf15c12074fb285dbf71d",
+      "shoot": "c7331c9666963bf4103b818049e5acb51745b1d77a4ca79ceac27c33e2467182"
+    },
+    "game": 114086,
+    "rows": 5704,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3588,
+      "active_role": 5609,
+      "active_shoot": 5597,
+      "carrier20": 2922,
+      "help_shooter_profile": 962,
+      "offball20_all": 1435,
+      "scheme20": 4462
+    },
+    "team_counts_sha256": "2310044649c7fa713327b44e2947af656932314c235e455e959d18c4db4577bc"
+  },
+  {
+    "allowed_earlier_games": [
+      114234,
+      114169,
+      114099,
+      114086
+    ],
+    "chances": 167,
+    "counts_sha256": "3bb23c08157619be046003deb52abbc6e99540db12355a29b12dea1a95d18796",
+    "excluded": [
+      114243,
+      178442
+    ],
+    "feature_sha256": {
+      "full": "ae98c67638c1962bc3e1f945bd63fae6c1d5cbe08678daba56de1e0086834ff6",
+      "interactions": "c28cb4e5b799d1c0cd536eebd8d369aa56003acdc8f1b3531089aac3d411d216",
+      "role": "31ab18c12e1cfb9c5c8031574fef260e00ba00502ef806ae378ccd910be13ef6",
+      "shoot": "5b2a6f2e83f172347067db318ff4d593f46fe6b328da22611e18e38d32f4ba00"
+    },
+    "game": 178442,
+    "rows": 5696,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3682,
+      "active_role": 5600,
+      "active_shoot": 5600,
+      "carrier20": 3479,
+      "help_shooter_profile": 1153,
+      "offball20_all": 2794,
+      "scheme20": 4506
+    },
+    "team_counts_sha256": "1cfd6f0c8d6a11eb29a12ff4442dca73404f81de55e98564775bcc96e8f5708e"
+  },
+  {
+    "allowed_earlier_games": [
+      114234,
+      114169,
+      114099,
+      114086,
+      178442
+    ],
+    "chances": 154,
+    "counts_sha256": "164dc2a844ca639dbc918e170542a79f186561f12387de73c29617f96518787f",
+    "excluded": [
+      114243,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "db9f0cd19403f1dbac45191cdd10872e18ddd97f7d46c1d6b43c3dd495685494",
+      "interactions": "6631167760313657c86e97045fbe5eb30cbfd45cf0445a8ffe97e37229eebed9",
+      "role": "934fc6aeb4e781e8c9879857648cfff4c4ce7a13732959c9a73e533520240efb",
+      "shoot": "d4efbe6cae7ae420910c647136ee5f9ae88a89e942018824c9bac7f77a464939"
+    },
+    "game": 179612,
+    "rows": 5537,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3507,
+      "active_role": 5529,
+      "active_shoot": 5511,
+      "carrier20": 2861,
+      "help_shooter_profile": 737,
+      "offball20_all": 1805,
+      "scheme20": 4375
+    },
+    "team_counts_sha256": "9683d9721ceae5231e4c20a25b1822c08393e19c170194a664a87a66087c6a7c"
+  },
+  {
+    "allowed_earlier_games": [
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612
+    ],
+    "chances": 150,
+    "counts_sha256": "79c6a3cb79043e6fe54c21b04ffbf720ce80ad3854fbae3a8d679c4e58efda8f",
+    "excluded": [
+      114243,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "961d371ac7f25ecf2380b3715f38b398a83ae5262178890f09d8ca9d7f755a1d",
+      "interactions": "0dce6099349bbb62b1dbe2dad2fe11ed695e3449afab82880c5b4a8f63b46fc8",
+      "role": "c2c8e40e6c318f6b05b08da34815d33d1208d4375780ec740af4d139df690b17",
+      "shoot": "8bdfd96d391a3d9907dc18a06d2d8dfbdd64747656fb82cdd62a82457547a0ee"
+    },
+    "game": 184439,
+    "rows": 5043,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3137,
+      "active_role": 4943,
+      "active_shoot": 4938,
+      "carrier20": 3001,
+      "help_shooter_profile": 1125,
+      "offball20_all": 1766,
+      "scheme20": 4140
+    },
+    "team_counts_sha256": "2f7a96159c05ff38d42a6d76132cfe907e8e3ab4dd7f6be85690e42a01470f2c"
+  },
+  {
+    "allowed_earlier_games": [
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612,
+      184439
+    ],
+    "chances": 148,
+    "counts_sha256": "bf1aff6f470ed9d00c2ff7e20511b63a708d1ab1b471072099ead89fdf7d8df9",
+    "excluded": [
+      114243,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "40b6c6ad405b11ae063bf71aac71e6144ee3640d1717432d610d9f5d1e6dbf8d",
+      "interactions": "9b67fe5e42dd098026049b4a8b772fbdc212e331bdb02a04004f8f1e1911e5c6",
+      "role": "292dbdd9cf7d64a0bd0c669e8a99f33d4b9c4826fa0e2598aa1546f905f744cb",
+      "shoot": "26ba2fefc9c26561a450197afa0257e3f243b02d02414442f82b4acf774140d3"
+    },
+    "game": 188630,
+    "rows": 5690,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3521,
+      "active_role": 5689,
+      "active_shoot": 5680,
+      "carrier20": 3931,
+      "help_shooter_profile": 1219,
+      "offball20_all": 2297,
+      "scheme20": 5134
+    },
+    "team_counts_sha256": "82091042bff3cfee8a6774665fbd48ff83ea68d86c839e8eb247abd7838a8ec3"
+  },
+  {
+    "allowed_earlier_games": [
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612,
+      184439,
+      188630
+    ],
+    "chances": 154,
+    "counts_sha256": "50be9921fe31dcfd75a9b93eb7e0e5580ec5c2530623042c7b334ea4fa48e2f5",
+    "excluded": [
+      114243,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "a7bbd5a03062bad4805e2adc81b2161e2798a4182314203363be8a290ea26a4e",
+      "interactions": "213d7a4233c7cfc3c8f9c4610fdb56b847ea9eae6b8ad010a16c2ac1e9ee4d71",
+      "role": "b387b31a944b816e8c97b7980cf34bb75cc4d0c38a39089a3ebaa548c9d9c0d6",
+      "shoot": "cdda2c9f4807697d04d01bf8817a2f861eb0e61b8317166722827d1a6bc83cab"
+    },
+    "game": 191313,
+    "rows": 5203,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3313,
+      "active_role": 5203,
+      "active_shoot": 5191,
+      "carrier20": 4813,
+      "help_shooter_profile": 1564,
+      "offball20_all": 3845,
+      "scheme20": 5203
+    },
+    "team_counts_sha256": "fe8a8bbdc986b86c3bba7aa689ad941c0ba4993d555a0e82d598e1848e5b7198"
+  },
+  {
+    "allowed_earlier_games": [
+      114243
+    ],
+    "chances": 159,
+    "counts_sha256": "c636d8f6f3648544cb9ce455a895dcdadc3e5baeb0e7b814eefb106db765aacd",
+    "excluded": [
+      114234
+    ],
+    "feature_sha256": {
+      "full": "1eea0b9352a7bc7757ab7a384c007a07b6c2c1cc281ac42f25a0d4b6195e5a2b",
+      "interactions": "1b165c236fa7930b1f2a9776336826688b4231e45e91fc082d4777b3f6a62cfc",
+      "role": "6d3d8d5a462acbd5e03dfe9d2a4e4110da73622b50fbf6fde48fa1cd798ef9af",
+      "shoot": "93ac704e89a49924efb3c6e3c5de786b5e07799fdf3a65f717a01788fb01f997"
+    },
+    "game": 114234,
+    "rows": 5217,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3223,
+      "active_role": 5113,
+      "active_shoot": 5086,
+      "carrier20": 3146,
+      "help_shooter_profile": 910,
+      "offball20_all": 2260,
+      "scheme20": 4183
+    },
+    "team_counts_sha256": "24374d81740a6f0e1836e23cec288daf99fa67dcf0ce6e8e358bee7f15c98917"
+  },
+  {
+    "allowed_earlier_games": [],
+    "chances": 166,
+    "counts_sha256": "721c4785a58266d995b9dc9a9b8876f61e712a0df1ef3bea70f93623bbe644b6",
+    "excluded": [
+      114234,
+      114243
+    ],
+    "feature_sha256": {
+      "full": "68bc0a27cd1724baea371d34c2cad09b3390f3f345e76f7df98032b841feeced",
+      "interactions": "369f8ccec9699e3cd277348b95469a42ee91c1bb52b847c3e1a453171cf611b9",
+      "role": "a5ca36bda9989659f02c6cfdf7a1c5d210424b94ffdc2ec7d19c36ff2ff15ced",
+      "shoot": "2ffc226ac9cdf6228a8ae23ab017916cf8311ecedd89c9f0b6e0826b41dc8ccf"
+    },
+    "game": 114243,
+    "rows": 5657,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3602,
+      "active_role": 5599,
+      "active_shoot": 5579,
+      "carrier20": 3211,
+      "help_shooter_profile": 813,
+      "offball20_all": 1468,
+      "scheme20": 4303
+    },
+    "team_counts_sha256": "e80bf2805739d5145665fdec3fb1efa63803c11fa6e781a48f9dc6a863a6bd76"
+  },
+  {
+    "allowed_earlier_games": [
+      114243
+    ],
+    "chances": 171,
+    "counts_sha256": "11a24e70416439fe7db9b944701d632d639749c7a122d120094cf1bdded6f15b",
+    "excluded": [
+      114169,
+      114234
+    ],
+    "feature_sha256": {
+      "full": "0768d212bc44276a3e2a1b5e284dbed292e0744d9255d3df91473f204a32a62d",
+      "interactions": "90d5c013411118a31f48957b03b795ac9febe9949ed915172d3e1994759e2cfe",
+      "role": "3503371fbb142e9bd7528f65d86b66694ee3247685aa1e81a5a3f3283379a19f",
+      "shoot": "be9e9e53ca7440cf87b1e34dc0db352190d3e9fa0abc5ed8fc3ba7a1399c9cc6"
+    },
+    "game": 114169,
+    "rows": 5809,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3912,
+      "active_role": 5685,
+      "active_shoot": 5684,
+      "carrier20": 3577,
+      "help_shooter_profile": 1170,
+      "offball20_all": 2542,
+      "scheme20": 4728
+    },
+    "team_counts_sha256": "364b115e3b64d6d556074597a6e18cc7082313cef929a7f38c317dbf3f381684"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114169
+    ],
+    "chances": 162,
+    "counts_sha256": "70edad4fac7ccadee9dd915921bef0f7d5e4feaa04f134481e9f4d354682def1",
+    "excluded": [
+      114099,
+      114234
+    ],
+    "feature_sha256": {
+      "full": "e9fedf989be97e8d221759ab2afa902544db50cbd6bcdd86ed63dae885a71e9b",
+      "interactions": "c9dc935956b80ce15ace7a213554461ecbc4d613a5928ecdccf9692c24226b53",
+      "role": "0a2723960034fb2ed32152b49f9c6758dba838abfd70126c553ecd00247ad223",
+      "shoot": "41a5932e1b324042d7dbb22c5b9254b6c6994bfd972440ee2d980dde891280a4"
+    },
+    "game": 114099,
+    "rows": 5457,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3311,
+      "active_role": 5439,
+      "active_shoot": 5429,
+      "carrier20": 3207,
+      "help_shooter_profile": 1103,
+      "offball20_all": 2522,
+      "scheme20": 4114
+    },
+    "team_counts_sha256": "29b92d5f469c1acd5f71f46093d73fe36e855b43575a1a9f21bc569617a6c66e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114169,
+      114099
+    ],
+    "chances": 150,
+    "counts_sha256": "c4dcc749e4059dd126ba244d902d8a7e93543e0f370e14c2b80ed6c3dee98cc0",
+    "excluded": [
+      114086,
+      114234
+    ],
+    "feature_sha256": {
+      "full": "ce1fa1d895a79a2378f4104d59c597704bfe1dafc8867ecdd844d4bc7138e56a",
+      "interactions": "870ce14c757d555da75e3cce8deb5222326618e76231b36f0b8771a35667b371",
+      "role": "766c0b22ac0656cc2ed74fbfbca7a8d204b60c41a0f6dff2ee1b9bc1fa098427",
+      "shoot": "5e1a794270694a8837acefab6b7363815390924843e27cc92959bc1c7488a66d"
+    },
+    "game": 114086,
+    "rows": 5704,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3588,
+      "active_role": 5609,
+      "active_shoot": 5597,
+      "carrier20": 2922,
+      "help_shooter_profile": 962,
+      "offball20_all": 1435,
+      "scheme20": 4462
+    },
+    "team_counts_sha256": "2310044649c7fa713327b44e2947af656932314c235e455e959d18c4db4577bc"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114169,
+      114099,
+      114086
+    ],
+    "chances": 167,
+    "counts_sha256": "3bb23c08157619be046003deb52abbc6e99540db12355a29b12dea1a95d18796",
+    "excluded": [
+      114234,
+      178442
+    ],
+    "feature_sha256": {
+      "full": "ca6b25a298b7d1afa38b3cfcdcfe5f573861bbebbf3bcb5c16a9f78c43438005",
+      "interactions": "40168cb5d67fb11e26d5719d95646b1799d126474bd97b4ba4ec2966a5e3f653",
+      "role": "e42e036d99d7f5a15bea6a4318b2c3c2f8766ca88bcc50cd7f6dd99752130cf4",
+      "shoot": "24a8b51cf221bcc44947c3b351376ac5adaa7fcab39424f4df626745af44269a"
+    },
+    "game": 178442,
+    "rows": 5696,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3682,
+      "active_role": 5600,
+      "active_shoot": 5600,
+      "carrier20": 3479,
+      "help_shooter_profile": 1153,
+      "offball20_all": 2794,
+      "scheme20": 4506
+    },
+    "team_counts_sha256": "1cfd6f0c8d6a11eb29a12ff4442dca73404f81de55e98564775bcc96e8f5708e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114169,
+      114099,
+      114086,
+      178442
+    ],
+    "chances": 154,
+    "counts_sha256": "164dc2a844ca639dbc918e170542a79f186561f12387de73c29617f96518787f",
+    "excluded": [
+      114234,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "a3c27487a0f6be36b256b882f2baccdad746b4e90e5134ac1e3aa7bf06c08dba",
+      "interactions": "78790b40521c4460c5279ab62474ff7851ef73d3dff524c701e16ea946caf5e5",
+      "role": "d0218ce553f099dfd1e7158ba11765e569436dfa25a1a790a8c2d6d0a620c52a",
+      "shoot": "8ea574f15da4e1c4f4e050871b9eaf9181806b9d12fae6bdfa846dbd94e75798"
+    },
+    "game": 179612,
+    "rows": 5537,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3507,
+      "active_role": 5529,
+      "active_shoot": 5511,
+      "carrier20": 2861,
+      "help_shooter_profile": 737,
+      "offball20_all": 1805,
+      "scheme20": 4375
+    },
+    "team_counts_sha256": "9683d9721ceae5231e4c20a25b1822c08393e19c170194a664a87a66087c6a7c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612
+    ],
+    "chances": 150,
+    "counts_sha256": "79c6a3cb79043e6fe54c21b04ffbf720ce80ad3854fbae3a8d679c4e58efda8f",
+    "excluded": [
+      114234,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "8cdd12c943b546a56188e852aec410bb0924dbe0c169043f71156f78c7d08277",
+      "interactions": "f02710b0eabd44ec4fa2cbff9ed6c81dfc1b2e198d4882673a560f5478584af7",
+      "role": "b6219802379cd5fb4894a0b09a8d452382eed31431ec225000ccee7a197b62ad",
+      "shoot": "097240b1990fb68b195f8de8d2486b63b82f60deabce48794935bf43cb928856"
+    },
+    "game": 184439,
+    "rows": 5043,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3137,
+      "active_role": 4943,
+      "active_shoot": 4938,
+      "carrier20": 3001,
+      "help_shooter_profile": 1125,
+      "offball20_all": 1766,
+      "scheme20": 4140
+    },
+    "team_counts_sha256": "2f7a96159c05ff38d42a6d76132cfe907e8e3ab4dd7f6be85690e42a01470f2c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612,
+      184439
+    ],
+    "chances": 148,
+    "counts_sha256": "bf1aff6f470ed9d00c2ff7e20511b63a708d1ab1b471072099ead89fdf7d8df9",
+    "excluded": [
+      114234,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "53e2306747170c8bfbb697b90dbdccdfd451444968f04ab71ccc07b975c18c02",
+      "interactions": "3c009d45fa02bc30bb4d26f1482928bba06608620067f0015c40b7986ab127cf",
+      "role": "ac06880d22b648272f4e5ac127f0ee6118f67387d9d46af727072dfebf2e41b4",
+      "shoot": "447c2bf02bba01a24fd9b5539749c0e4859ab168840b4c65de3623f8cfe1f9e4"
+    },
+    "game": 188630,
+    "rows": 5690,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3521,
+      "active_role": 5689,
+      "active_shoot": 5680,
+      "carrier20": 3931,
+      "help_shooter_profile": 1219,
+      "offball20_all": 2297,
+      "scheme20": 5134
+    },
+    "team_counts_sha256": "82091042bff3cfee8a6774665fbd48ff83ea68d86c839e8eb247abd7838a8ec3"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612,
+      184439,
+      188630
+    ],
+    "chances": 154,
+    "counts_sha256": "b663c672505d7a9a7ef4c4d92bf428915614ec8d8b5695f9af29fc710deb7f9e",
+    "excluded": [
+      114234,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "848ef23b002407f3e5938d5554b6119cb9400b571347710a20586886356843d4",
+      "interactions": "0d5b7d2ed3bf5608e78705dfb0c67dd4d484aa5c08d7e302ba65e352b6ce04c7",
+      "role": "e0c052d0449ca8b742630c5756d49575642ce12f4abb243934a7740bce2217d8",
+      "shoot": "36f842633d16ec82ef42dbcf4b975047ea72cad5707086e42bf1dedf4695c689"
+    },
+    "game": 191313,
+    "rows": 5203,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3277,
+      "active_role": 5162,
+      "active_shoot": 5150,
+      "carrier20": 3215,
+      "help_shooter_profile": 1032,
+      "offball20_all": 2012,
+      "scheme20": 3914
+    },
+    "team_counts_sha256": "5e04f3df4feb35cda2ec4b325dcdcb7e450e7fa5a377dd29c63a529680c1b2a7"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234
+    ],
+    "chances": 171,
+    "counts_sha256": "11a24e70416439fe7db9b944701d632d639749c7a122d120094cf1bdded6f15b",
+    "excluded": [
+      114169
+    ],
+    "feature_sha256": {
+      "full": "461c6b25380f3ca59757c65644037905239ae8e06081e8ed220b9e7c3fae0526",
+      "interactions": "59304c59df71dc0ea7d8f2efc490b4d2c62bcdb23703bd22870701dc89782a6c",
+      "role": "e374c6b7b138c813b11a4896b038bf4a3ceebf92f2f33e0eaa980d4c4b59e16b",
+      "shoot": "33228807c5e52515cfccb7217cc9c8419fcb2272d505f0cf47e282fbb944fff5"
+    },
+    "game": 114169,
+    "rows": 5809,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3912,
+      "active_role": 5685,
+      "active_shoot": 5684,
+      "carrier20": 3577,
+      "help_shooter_profile": 1170,
+      "offball20_all": 2542,
+      "scheme20": 4728
+    },
+    "team_counts_sha256": "364b115e3b64d6d556074597a6e18cc7082313cef929a7f38c317dbf3f381684"
+  },
+  {
+    "allowed_earlier_games": [],
+    "chances": 166,
+    "counts_sha256": "721c4785a58266d995b9dc9a9b8876f61e712a0df1ef3bea70f93623bbe644b6",
+    "excluded": [
+      114169,
+      114243
+    ],
+    "feature_sha256": {
+      "full": "68bc0a27cd1724baea371d34c2cad09b3390f3f345e76f7df98032b841feeced",
+      "interactions": "369f8ccec9699e3cd277348b95469a42ee91c1bb52b847c3e1a453171cf611b9",
+      "role": "a5ca36bda9989659f02c6cfdf7a1c5d210424b94ffdc2ec7d19c36ff2ff15ced",
+      "shoot": "2ffc226ac9cdf6228a8ae23ab017916cf8311ecedd89c9f0b6e0826b41dc8ccf"
+    },
+    "game": 114243,
+    "rows": 5657,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3602,
+      "active_role": 5599,
+      "active_shoot": 5579,
+      "carrier20": 3211,
+      "help_shooter_profile": 813,
+      "offball20_all": 1468,
+      "scheme20": 4303
+    },
+    "team_counts_sha256": "e80bf2805739d5145665fdec3fb1efa63803c11fa6e781a48f9dc6a863a6bd76"
+  },
+  {
+    "allowed_earlier_games": [
+      114243
+    ],
+    "chances": 159,
+    "counts_sha256": "c636d8f6f3648544cb9ce455a895dcdadc3e5baeb0e7b814eefb106db765aacd",
+    "excluded": [
+      114169,
+      114234
+    ],
+    "feature_sha256": {
+      "full": "1eea0b9352a7bc7757ab7a384c007a07b6c2c1cc281ac42f25a0d4b6195e5a2b",
+      "interactions": "1b165c236fa7930b1f2a9776336826688b4231e45e91fc082d4777b3f6a62cfc",
+      "role": "6d3d8d5a462acbd5e03dfe9d2a4e4110da73622b50fbf6fde48fa1cd798ef9af",
+      "shoot": "93ac704e89a49924efb3c6e3c5de786b5e07799fdf3a65f717a01788fb01f997"
+    },
+    "game": 114234,
+    "rows": 5217,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3223,
+      "active_role": 5113,
+      "active_shoot": 5086,
+      "carrier20": 3146,
+      "help_shooter_profile": 910,
+      "offball20_all": 2260,
+      "scheme20": 4183
+    },
+    "team_counts_sha256": "24374d81740a6f0e1836e23cec288daf99fa67dcf0ce6e8e358bee7f15c98917"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234
+    ],
+    "chances": 162,
+    "counts_sha256": "70edad4fac7ccadee9dd915921bef0f7d5e4feaa04f134481e9f4d354682def1",
+    "excluded": [
+      114099,
+      114169
+    ],
+    "feature_sha256": {
+      "full": "e55ebf296d3bf2b2f001878398f603d2cd4af7c9aad8f1c0bcba2645548e758c",
+      "interactions": "087261fd516820bcfe20f9053ea79c524cff494214f06747e50045f4785c6079",
+      "role": "af2c658f2c727498a05b17cd2437ebdd1100513ba0d0226e02c682955a363b08",
+      "shoot": "92bf71ef4b51877a083c80a0b7896d6fe5e202e74ab8d878662dae0b82d7d4e2"
+    },
+    "game": 114099,
+    "rows": 5457,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3312,
+      "active_role": 5439,
+      "active_shoot": 5429,
+      "carrier20": 3207,
+      "help_shooter_profile": 1103,
+      "offball20_all": 2522,
+      "scheme20": 4114
+    },
+    "team_counts_sha256": "29b92d5f469c1acd5f71f46093d73fe36e855b43575a1a9f21bc569617a6c66e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114099
+    ],
+    "chances": 150,
+    "counts_sha256": "c4dcc749e4059dd126ba244d902d8a7e93543e0f370e14c2b80ed6c3dee98cc0",
+    "excluded": [
+      114086,
+      114169
+    ],
+    "feature_sha256": {
+      "full": "e4ea5bcb1f2167f3c454e45c43fde1dcad067d80cd0e47a0a90e12cd98e821bb",
+      "interactions": "46ca9ec1a0e1b6180dd8a745fe0553957b5505459652b3c0bbacee7950cb08cb",
+      "role": "7e4f7223304d03284d5dca5d655ae536e0d9c144d9cdd20f9fad32a7d906cd75",
+      "shoot": "1f035276f1e186feca8ee8bdfdcf0afef6c2f5d3179060a7b79c101328a967ae"
+    },
+    "game": 114086,
+    "rows": 5704,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3588,
+      "active_role": 5609,
+      "active_shoot": 5597,
+      "carrier20": 2922,
+      "help_shooter_profile": 962,
+      "offball20_all": 1435,
+      "scheme20": 4462
+    },
+    "team_counts_sha256": "2310044649c7fa713327b44e2947af656932314c235e455e959d18c4db4577bc"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114099,
+      114086
+    ],
+    "chances": 167,
+    "counts_sha256": "3bb23c08157619be046003deb52abbc6e99540db12355a29b12dea1a95d18796",
+    "excluded": [
+      114169,
+      178442
+    ],
+    "feature_sha256": {
+      "full": "ce257f07572e9b29335447fd7bf86fb5ff7023e789dc388de1e76ab30bcaac83",
+      "interactions": "8ea8faaa4870be00a8a6a153f30e0017d87b78f97291aa33c42fca2eb99ded3c",
+      "role": "6810a85e7cbbdb3178fe29961cba23a8b07b9d20c61c43343503f063151c30f7",
+      "shoot": "d551742e5d7ae18c2d9af77c3206baef6f082537743ebd30a2dddae3d5ad48d5"
+    },
+    "game": 178442,
+    "rows": 5696,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3682,
+      "active_role": 5600,
+      "active_shoot": 5600,
+      "carrier20": 3479,
+      "help_shooter_profile": 1153,
+      "offball20_all": 2794,
+      "scheme20": 4506
+    },
+    "team_counts_sha256": "1cfd6f0c8d6a11eb29a12ff4442dca73404f81de55e98564775bcc96e8f5708e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114099,
+      114086,
+      178442
+    ],
+    "chances": 154,
+    "counts_sha256": "164dc2a844ca639dbc918e170542a79f186561f12387de73c29617f96518787f",
+    "excluded": [
+      114169,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "aac8018f87100e3e356e04711e23512e4ae44a491fdaff741e8fb2c317bd8768",
+      "interactions": "6615ea6a6d62a5e800944ec3b376192fd76edff27d9884300c8ae0f2d03a6588",
+      "role": "d544564570539e0af180d3491e90007fa3da616065c0ccd831311c45f47bfa4c",
+      "shoot": "50748c4a5da5787cadc9bda12bc47ea72643c55bcb753e2a352d200bdb83934f"
+    },
+    "game": 179612,
+    "rows": 5537,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3507,
+      "active_role": 5529,
+      "active_shoot": 5511,
+      "carrier20": 2861,
+      "help_shooter_profile": 737,
+      "offball20_all": 1805,
+      "scheme20": 4375
+    },
+    "team_counts_sha256": "9683d9721ceae5231e4c20a25b1822c08393e19c170194a664a87a66087c6a7c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114099,
+      114086,
+      178442,
+      179612
+    ],
+    "chances": 150,
+    "counts_sha256": "79c6a3cb79043e6fe54c21b04ffbf720ce80ad3854fbae3a8d679c4e58efda8f",
+    "excluded": [
+      114169,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "de454bb847d1dd50d7d4acce637d01e1879a9d61442620a8a02ffe8bfbe95cd8",
+      "interactions": "e3c95006a1c4b9a085c3908c0ba2fd783c92eb294fb24397f9ec4a8ce8f1b7f7",
+      "role": "4176162706aef9855ae887b5440370946d1f1433cf56074e64af818b9b9a29a3",
+      "shoot": "82846dd88e05d57d2a25b82f151ebaf16a38b72942489a113656877ebb020b88"
+    },
+    "game": 184439,
+    "rows": 5043,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3137,
+      "active_role": 4943,
+      "active_shoot": 4938,
+      "carrier20": 3001,
+      "help_shooter_profile": 1125,
+      "offball20_all": 1766,
+      "scheme20": 4140
+    },
+    "team_counts_sha256": "2f7a96159c05ff38d42a6d76132cfe907e8e3ab4dd7f6be85690e42a01470f2c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114099,
+      114086,
+      178442,
+      179612,
+      184439
+    ],
+    "chances": 148,
+    "counts_sha256": "bf1aff6f470ed9d00c2ff7e20511b63a708d1ab1b471072099ead89fdf7d8df9",
+    "excluded": [
+      114169,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "97d22bbe27e0d19e254c74ed2cf8512de07b3361aabb3e0f5f2bf4d4a5406c05",
+      "interactions": "2283d9f1530f3cf78118c3836ab85aa62ff62eb5151a320a33fed5c49cb6562e",
+      "role": "dce2853adb05b27c2e959b0f0ec97ccc964581a5c5df267b5ff0ba311f472795",
+      "shoot": "4f37bf720a1058daa02de98d3218c37e8d972b27eba63727928fcda29513992c"
+    },
+    "game": 188630,
+    "rows": 5690,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3521,
+      "active_role": 5689,
+      "active_shoot": 5680,
+      "carrier20": 3931,
+      "help_shooter_profile": 1219,
+      "offball20_all": 2297,
+      "scheme20": 5134
+    },
+    "team_counts_sha256": "82091042bff3cfee8a6774665fbd48ff83ea68d86c839e8eb247abd7838a8ec3"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114099,
+      114086,
+      178442,
+      179612,
+      184439,
+      188630
+    ],
+    "chances": 154,
+    "counts_sha256": "50be9921fe31dcfd75a9b93eb7e0e5580ec5c2530623042c7b334ea4fa48e2f5",
+    "excluded": [
+      114169,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "ff661dbd3e9673c27e91a55a89507e9197df9736b49e37c10b772f4b8f47b765",
+      "interactions": "3b19a03918ad61aac3c1fcd212fd5f11df038b0a723a2589a594db82cab03d49",
+      "role": "7fc419277d5ee270f84a59a31cc37f0b77b1d9d5ca9587c2cfa1ac4e2ac6e942",
+      "shoot": "b32d3bc70703ce6cf365a49923b8630c47ebb877569a061d92fcd13625c39288"
+    },
+    "game": 191313,
+    "rows": 5203,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3313,
+      "active_role": 5203,
+      "active_shoot": 5191,
+      "carrier20": 4813,
+      "help_shooter_profile": 1564,
+      "offball20_all": 3845,
+      "scheme20": 5203
+    },
+    "team_counts_sha256": "fe8a8bbdc986b86c3bba7aa689ad941c0ba4993d555a0e82d598e1848e5b7198"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169
+    ],
+    "chances": 162,
+    "counts_sha256": "70edad4fac7ccadee9dd915921bef0f7d5e4feaa04f134481e9f4d354682def1",
+    "excluded": [
+      114099
+    ],
+    "feature_sha256": {
+      "full": "e9f176aefd54fc03a0970fce97fba8d36129e903caea466e455291c4c27b0d9b",
+      "interactions": "c63a3eb736b538c4614ab7308912a7aff3079aedaed000cce3c8c3be81b22e71",
+      "role": "1e2c43f1f66f55c5661c9d21dd74c6e20689596fdd8917ce3c5432d252ab4b9d",
+      "shoot": "56b93762cb486fd354ca8be091138c39539ea52b8ab4289b6ae826705fd941b4"
+    },
+    "game": 114099,
+    "rows": 5457,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3312,
+      "active_role": 5439,
+      "active_shoot": 5429,
+      "carrier20": 3207,
+      "help_shooter_profile": 1103,
+      "offball20_all": 2522,
+      "scheme20": 4114
+    },
+    "team_counts_sha256": "29b92d5f469c1acd5f71f46093d73fe36e855b43575a1a9f21bc569617a6c66e"
+  },
+  {
+    "allowed_earlier_games": [],
+    "chances": 166,
+    "counts_sha256": "721c4785a58266d995b9dc9a9b8876f61e712a0df1ef3bea70f93623bbe644b6",
+    "excluded": [
+      114099,
+      114243
+    ],
+    "feature_sha256": {
+      "full": "68bc0a27cd1724baea371d34c2cad09b3390f3f345e76f7df98032b841feeced",
+      "interactions": "369f8ccec9699e3cd277348b95469a42ee91c1bb52b847c3e1a453171cf611b9",
+      "role": "a5ca36bda9989659f02c6cfdf7a1c5d210424b94ffdc2ec7d19c36ff2ff15ced",
+      "shoot": "2ffc226ac9cdf6228a8ae23ab017916cf8311ecedd89c9f0b6e0826b41dc8ccf"
+    },
+    "game": 114243,
+    "rows": 5657,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3602,
+      "active_role": 5599,
+      "active_shoot": 5579,
+      "carrier20": 3211,
+      "help_shooter_profile": 813,
+      "offball20_all": 1468,
+      "scheme20": 4303
+    },
+    "team_counts_sha256": "e80bf2805739d5145665fdec3fb1efa63803c11fa6e781a48f9dc6a863a6bd76"
+  },
+  {
+    "allowed_earlier_games": [
+      114243
+    ],
+    "chances": 159,
+    "counts_sha256": "c636d8f6f3648544cb9ce455a895dcdadc3e5baeb0e7b814eefb106db765aacd",
+    "excluded": [
+      114099,
+      114234
+    ],
+    "feature_sha256": {
+      "full": "1eea0b9352a7bc7757ab7a384c007a07b6c2c1cc281ac42f25a0d4b6195e5a2b",
+      "interactions": "1b165c236fa7930b1f2a9776336826688b4231e45e91fc082d4777b3f6a62cfc",
+      "role": "6d3d8d5a462acbd5e03dfe9d2a4e4110da73622b50fbf6fde48fa1cd798ef9af",
+      "shoot": "93ac704e89a49924efb3c6e3c5de786b5e07799fdf3a65f717a01788fb01f997"
+    },
+    "game": 114234,
+    "rows": 5217,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3223,
+      "active_role": 5113,
+      "active_shoot": 5086,
+      "carrier20": 3146,
+      "help_shooter_profile": 910,
+      "offball20_all": 2260,
+      "scheme20": 4183
+    },
+    "team_counts_sha256": "24374d81740a6f0e1836e23cec288daf99fa67dcf0ce6e8e358bee7f15c98917"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234
+    ],
+    "chances": 171,
+    "counts_sha256": "11a24e70416439fe7db9b944701d632d639749c7a122d120094cf1bdded6f15b",
+    "excluded": [
+      114099,
+      114169
+    ],
+    "feature_sha256": {
+      "full": "461c6b25380f3ca59757c65644037905239ae8e06081e8ed220b9e7c3fae0526",
+      "interactions": "59304c59df71dc0ea7d8f2efc490b4d2c62bcdb23703bd22870701dc89782a6c",
+      "role": "e374c6b7b138c813b11a4896b038bf4a3ceebf92f2f33e0eaa980d4c4b59e16b",
+      "shoot": "33228807c5e52515cfccb7217cc9c8419fcb2272d505f0cf47e282fbb944fff5"
+    },
+    "game": 114169,
+    "rows": 5809,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3912,
+      "active_role": 5685,
+      "active_shoot": 5684,
+      "carrier20": 3577,
+      "help_shooter_profile": 1170,
+      "offball20_all": 2542,
+      "scheme20": 4728
+    },
+    "team_counts_sha256": "364b115e3b64d6d556074597a6e18cc7082313cef929a7f38c317dbf3f381684"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169
+    ],
+    "chances": 150,
+    "counts_sha256": "c4dcc749e4059dd126ba244d902d8a7e93543e0f370e14c2b80ed6c3dee98cc0",
+    "excluded": [
+      114086,
+      114099
+    ],
+    "feature_sha256": {
+      "full": "acf0e735a73976ba6aa85e904a8a288fc68371f5ce19af3fb97713c33b4f795c",
+      "interactions": "437efe25ab3abd2b8610f4497703d98e82675d831c6e8338d4361a2d1f32b405",
+      "role": "2d5f97fea6a01be8fa738abfd38bc4d1deaf7aff5c060cdad0e1b2e9db7907d8",
+      "shoot": "2bf2a81454b9a01fbc1ba456575bfb6b0db3b052192ba3cd62381cef1931a875"
+    },
+    "game": 114086,
+    "rows": 5704,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3588,
+      "active_role": 5609,
+      "active_shoot": 5597,
+      "carrier20": 2922,
+      "help_shooter_profile": 962,
+      "offball20_all": 1435,
+      "scheme20": 4462
+    },
+    "team_counts_sha256": "2310044649c7fa713327b44e2947af656932314c235e455e959d18c4db4577bc"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114086
+    ],
+    "chances": 167,
+    "counts_sha256": "3bb23c08157619be046003deb52abbc6e99540db12355a29b12dea1a95d18796",
+    "excluded": [
+      114099,
+      178442
+    ],
+    "feature_sha256": {
+      "full": "9ec1cf434bb9b30d22a6dc63f7e73ffb3dca017efc56a4ee4dca1d020fa46bdc",
+      "interactions": "913b08adf722d80204e6bf027a63e5c36b4ee1d1a527ff23eab9852b2b9f09ea",
+      "role": "e6e95d57f724dbe1443a658a2b90b4babf1be35752d5c6e04992557c79240b29",
+      "shoot": "5b062810178f64365bf2a6bde0982eb4c8275d8b37c184b424d3acfbc496f8cb"
+    },
+    "game": 178442,
+    "rows": 5696,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3682,
+      "active_role": 5600,
+      "active_shoot": 5600,
+      "carrier20": 3479,
+      "help_shooter_profile": 1153,
+      "offball20_all": 2794,
+      "scheme20": 4506
+    },
+    "team_counts_sha256": "1cfd6f0c8d6a11eb29a12ff4442dca73404f81de55e98564775bcc96e8f5708e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114086,
+      178442
+    ],
+    "chances": 154,
+    "counts_sha256": "164dc2a844ca639dbc918e170542a79f186561f12387de73c29617f96518787f",
+    "excluded": [
+      114099,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "1ab715025fdb663c846a4b303c0135070bf31f9b3dccedc5b86b60376f8cbc98",
+      "interactions": "d5c82df3ca5202729b0d5b41e5dcf59f8390a9d8f317ee5c9b2467a53939fe53",
+      "role": "8b17a096e925fa948b717a72b1c0ef908d4a65d53b34bc94b6f5adced755f631",
+      "shoot": "ce261a316b9f4098fbd320368edab66870fa2aac8fdc79b1bc5d3cc81adf7d9b"
+    },
+    "game": 179612,
+    "rows": 5537,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3507,
+      "active_role": 5529,
+      "active_shoot": 5511,
+      "carrier20": 2861,
+      "help_shooter_profile": 737,
+      "offball20_all": 1805,
+      "scheme20": 4375
+    },
+    "team_counts_sha256": "9683d9721ceae5231e4c20a25b1822c08393e19c170194a664a87a66087c6a7c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114086,
+      178442,
+      179612
+    ],
+    "chances": 150,
+    "counts_sha256": "79c6a3cb79043e6fe54c21b04ffbf720ce80ad3854fbae3a8d679c4e58efda8f",
+    "excluded": [
+      114099,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "0e985d93b33f741613683247817dc2d5d0df53c41d6db1f5d60532c1acf11576",
+      "interactions": "27c09490a0130f49d06a3ca2559024a7a0eec37ef272606588dff2243fbf832d",
+      "role": "9bd19500e0b84f13955d046e2cdee214e6c9ba7da82c604675c4c117db704aba",
+      "shoot": "7390b8bb6a28dc160de869c0ac8277ad8c24a538a5531beebfb311bc7c469cf6"
+    },
+    "game": 184439,
+    "rows": 5043,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3137,
+      "active_role": 4943,
+      "active_shoot": 4938,
+      "carrier20": 3001,
+      "help_shooter_profile": 1125,
+      "offball20_all": 1766,
+      "scheme20": 4140
+    },
+    "team_counts_sha256": "2f7a96159c05ff38d42a6d76132cfe907e8e3ab4dd7f6be85690e42a01470f2c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114086,
+      178442,
+      179612,
+      184439
+    ],
+    "chances": 148,
+    "counts_sha256": "bf1aff6f470ed9d00c2ff7e20511b63a708d1ab1b471072099ead89fdf7d8df9",
+    "excluded": [
+      114099,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "d1e35b3042d1a3f8d661741dbae354ab37c54050781b4b292300f20a74c31b55",
+      "interactions": "b399a5eac8bc0b8d4568b7b1665afaf530e3931f79f180316d4f05b73633ae53",
+      "role": "b8c19e69daec24cbe8a3a856ddf03c84cf298ce2cc6773b9c485c41767e7837d",
+      "shoot": "43c5a5626a36c1790d5cfc93338a5fecb1a24240cb34c8bacb51c5c460d8ce41"
+    },
+    "game": 188630,
+    "rows": 5690,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3521,
+      "active_role": 5689,
+      "active_shoot": 5680,
+      "carrier20": 3931,
+      "help_shooter_profile": 1219,
+      "offball20_all": 2297,
+      "scheme20": 5134
+    },
+    "team_counts_sha256": "82091042bff3cfee8a6774665fbd48ff83ea68d86c839e8eb247abd7838a8ec3"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114086,
+      178442,
+      179612,
+      184439,
+      188630
+    ],
+    "chances": 154,
+    "counts_sha256": "50be9921fe31dcfd75a9b93eb7e0e5580ec5c2530623042c7b334ea4fa48e2f5",
+    "excluded": [
+      114099,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "c9cb2ea6d26f2e6658560177490e21a61ab1a7e5f5a39f50d977a3f1441ca393",
+      "interactions": "10052ed454785e406ab5c3d49d4e31b4ae0bfb18431818d77c3edd755a0a7883",
+      "role": "96157176feed34a608c50cdfa201787b8d2aa0d26dec746067085566e09dc78c",
+      "shoot": "2ada3a98fbb0171e918c6304d0a984aca9aa314781a60b8c7b984fef86d990d7"
+    },
+    "game": 191313,
+    "rows": 5203,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3313,
+      "active_role": 5203,
+      "active_shoot": 5191,
+      "carrier20": 4813,
+      "help_shooter_profile": 1564,
+      "offball20_all": 3845,
+      "scheme20": 5203
+    },
+    "team_counts_sha256": "fe8a8bbdc986b86c3bba7aa689ad941c0ba4993d555a0e82d598e1848e5b7198"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099
+    ],
+    "chances": 150,
+    "counts_sha256": "c4dcc749e4059dd126ba244d902d8a7e93543e0f370e14c2b80ed6c3dee98cc0",
+    "excluded": [
+      114086
+    ],
+    "feature_sha256": {
+      "full": "71c82201bcafcb9c01d94697975916420e6b892489d45335c556cf67ae5b791b",
+      "interactions": "67512d47d138b37ac94b71ee744fb18ab986538c63b3ce4fc80d4c0aef6746dc",
+      "role": "6d122851b8a5c7723211f6efaf79e752cdc1e68539bb87d6115450b3d58a9b30",
+      "shoot": "937c0db37f025e7b9d3e1e1de589556f1b74f111f916aa327e1f5cb77e6a7787"
+    },
+    "game": 114086,
+    "rows": 5704,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3588,
+      "active_role": 5609,
+      "active_shoot": 5597,
+      "carrier20": 2922,
+      "help_shooter_profile": 962,
+      "offball20_all": 1435,
+      "scheme20": 4462
+    },
+    "team_counts_sha256": "2310044649c7fa713327b44e2947af656932314c235e455e959d18c4db4577bc"
+  },
+  {
+    "allowed_earlier_games": [],
+    "chances": 166,
+    "counts_sha256": "721c4785a58266d995b9dc9a9b8876f61e712a0df1ef3bea70f93623bbe644b6",
+    "excluded": [
+      114086,
+      114243
+    ],
+    "feature_sha256": {
+      "full": "68bc0a27cd1724baea371d34c2cad09b3390f3f345e76f7df98032b841feeced",
+      "interactions": "369f8ccec9699e3cd277348b95469a42ee91c1bb52b847c3e1a453171cf611b9",
+      "role": "a5ca36bda9989659f02c6cfdf7a1c5d210424b94ffdc2ec7d19c36ff2ff15ced",
+      "shoot": "2ffc226ac9cdf6228a8ae23ab017916cf8311ecedd89c9f0b6e0826b41dc8ccf"
+    },
+    "game": 114243,
+    "rows": 5657,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3602,
+      "active_role": 5599,
+      "active_shoot": 5579,
+      "carrier20": 3211,
+      "help_shooter_profile": 813,
+      "offball20_all": 1468,
+      "scheme20": 4303
+    },
+    "team_counts_sha256": "e80bf2805739d5145665fdec3fb1efa63803c11fa6e781a48f9dc6a863a6bd76"
+  },
+  {
+    "allowed_earlier_games": [
+      114243
+    ],
+    "chances": 159,
+    "counts_sha256": "c636d8f6f3648544cb9ce455a895dcdadc3e5baeb0e7b814eefb106db765aacd",
+    "excluded": [
+      114086,
+      114234
+    ],
+    "feature_sha256": {
+      "full": "1eea0b9352a7bc7757ab7a384c007a07b6c2c1cc281ac42f25a0d4b6195e5a2b",
+      "interactions": "1b165c236fa7930b1f2a9776336826688b4231e45e91fc082d4777b3f6a62cfc",
+      "role": "6d3d8d5a462acbd5e03dfe9d2a4e4110da73622b50fbf6fde48fa1cd798ef9af",
+      "shoot": "93ac704e89a49924efb3c6e3c5de786b5e07799fdf3a65f717a01788fb01f997"
+    },
+    "game": 114234,
+    "rows": 5217,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3223,
+      "active_role": 5113,
+      "active_shoot": 5086,
+      "carrier20": 3146,
+      "help_shooter_profile": 910,
+      "offball20_all": 2260,
+      "scheme20": 4183
+    },
+    "team_counts_sha256": "24374d81740a6f0e1836e23cec288daf99fa67dcf0ce6e8e358bee7f15c98917"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234
+    ],
+    "chances": 171,
+    "counts_sha256": "11a24e70416439fe7db9b944701d632d639749c7a122d120094cf1bdded6f15b",
+    "excluded": [
+      114086,
+      114169
+    ],
+    "feature_sha256": {
+      "full": "461c6b25380f3ca59757c65644037905239ae8e06081e8ed220b9e7c3fae0526",
+      "interactions": "59304c59df71dc0ea7d8f2efc490b4d2c62bcdb23703bd22870701dc89782a6c",
+      "role": "e374c6b7b138c813b11a4896b038bf4a3ceebf92f2f33e0eaa980d4c4b59e16b",
+      "shoot": "33228807c5e52515cfccb7217cc9c8419fcb2272d505f0cf47e282fbb944fff5"
+    },
+    "game": 114169,
+    "rows": 5809,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3912,
+      "active_role": 5685,
+      "active_shoot": 5684,
+      "carrier20": 3577,
+      "help_shooter_profile": 1170,
+      "offball20_all": 2542,
+      "scheme20": 4728
+    },
+    "team_counts_sha256": "364b115e3b64d6d556074597a6e18cc7082313cef929a7f38c317dbf3f381684"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169
+    ],
+    "chances": 162,
+    "counts_sha256": "70edad4fac7ccadee9dd915921bef0f7d5e4feaa04f134481e9f4d354682def1",
+    "excluded": [
+      114086,
+      114099
+    ],
+    "feature_sha256": {
+      "full": "e9f176aefd54fc03a0970fce97fba8d36129e903caea466e455291c4c27b0d9b",
+      "interactions": "c63a3eb736b538c4614ab7308912a7aff3079aedaed000cce3c8c3be81b22e71",
+      "role": "1e2c43f1f66f55c5661c9d21dd74c6e20689596fdd8917ce3c5432d252ab4b9d",
+      "shoot": "56b93762cb486fd354ca8be091138c39539ea52b8ab4289b6ae826705fd941b4"
+    },
+    "game": 114099,
+    "rows": 5457,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3312,
+      "active_role": 5439,
+      "active_shoot": 5429,
+      "carrier20": 3207,
+      "help_shooter_profile": 1103,
+      "offball20_all": 2522,
+      "scheme20": 4114
+    },
+    "team_counts_sha256": "29b92d5f469c1acd5f71f46093d73fe36e855b43575a1a9f21bc569617a6c66e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099
+    ],
+    "chances": 167,
+    "counts_sha256": "3bb23c08157619be046003deb52abbc6e99540db12355a29b12dea1a95d18796",
+    "excluded": [
+      114086,
+      178442
+    ],
+    "feature_sha256": {
+      "full": "3bb90c33edbaefeb7205ad351b0efa27c5f33ead2416fcc9411cbee5d70c673e",
+      "interactions": "a5086e761360edb2f02fc6c536ed4c985db600fd40a28522b96883ee52c3b66f",
+      "role": "60d6744b16e28b84735f891d594ae0dcae4a0eb9751794ba56619a5b4915833c",
+      "shoot": "dc37607fe77d2e4ff66959364f7577b418f178ac839a2c758a473a233b3c43a1"
+    },
+    "game": 178442,
+    "rows": 5696,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3682,
+      "active_role": 5600,
+      "active_shoot": 5600,
+      "carrier20": 3479,
+      "help_shooter_profile": 1153,
+      "offball20_all": 2794,
+      "scheme20": 4506
+    },
+    "team_counts_sha256": "1cfd6f0c8d6a11eb29a12ff4442dca73404f81de55e98564775bcc96e8f5708e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      178442
+    ],
+    "chances": 154,
+    "counts_sha256": "164dc2a844ca639dbc918e170542a79f186561f12387de73c29617f96518787f",
+    "excluded": [
+      114086,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "ba8402dad828ae018bc348cbaf87b31d28ed172d23a10725c3167a24d7765d09",
+      "interactions": "82c5554a3ec1bf1cb462ab835ee84899fff9ebac45269f91b8a06d583ab0bcb4",
+      "role": "567a1609d7d1b518ae620e2864a6e84256dceee5f009de811050ee70f2e44a09",
+      "shoot": "d10881a9c37dad9bab4607a2ebede0b1bcb6ac2e5bcb8f521236223847b61859"
+    },
+    "game": 179612,
+    "rows": 5537,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3507,
+      "active_role": 5529,
+      "active_shoot": 5511,
+      "carrier20": 2861,
+      "help_shooter_profile": 737,
+      "offball20_all": 1805,
+      "scheme20": 4375
+    },
+    "team_counts_sha256": "9683d9721ceae5231e4c20a25b1822c08393e19c170194a664a87a66087c6a7c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      178442,
+      179612
+    ],
+    "chances": 150,
+    "counts_sha256": "79c6a3cb79043e6fe54c21b04ffbf720ce80ad3854fbae3a8d679c4e58efda8f",
+    "excluded": [
+      114086,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "b6f53a2707c81884b88f897c3cf9c1634ddc52376b972bf878b39b83180dea53",
+      "interactions": "137502ca62c230b08b3fe9e109d5cc3f188806823a3486d46a5a88d9ddfae432",
+      "role": "67705bcdb9b9fbe98ac4704b374f767e60c783a264132bca6bb632f3ff5b6be3",
+      "shoot": "e235fac1f093f850102d7cd5d2447e42e46cf0df74ba2bc8e5d94dbf2b4b85cc"
+    },
+    "game": 184439,
+    "rows": 5043,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3137,
+      "active_role": 4943,
+      "active_shoot": 4938,
+      "carrier20": 3001,
+      "help_shooter_profile": 1125,
+      "offball20_all": 1766,
+      "scheme20": 4140
+    },
+    "team_counts_sha256": "2f7a96159c05ff38d42a6d76132cfe907e8e3ab4dd7f6be85690e42a01470f2c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      178442,
+      179612,
+      184439
+    ],
+    "chances": 148,
+    "counts_sha256": "defb9b47e02f2e5cc7ab9ff3501d2b26875a5e1df4c1cfcfd790342eb4595d29",
+    "excluded": [
+      114086,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "bb7f2f8a87269515c62aed8a61149b61e6e2c7c4bd0740ad34554912aa5934c0",
+      "interactions": "1ad1ec471b9732915a431044240d679340f8dcc1652502abbf4b45c5673e05a9",
+      "role": "eab864b966a31849d03d1e08197fea26a84f05402453f2a659d6fca0ece55b76",
+      "shoot": "02e0e2e1c8b23d362b5b12888b435bf46c02328582ed024d5711f48e147eb1a4"
+    },
+    "game": 188630,
+    "rows": 5690,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3493,
+      "active_role": 5674,
+      "active_shoot": 5665,
+      "carrier20": 3038,
+      "help_shooter_profile": 886,
+      "offball20_all": 1362,
+      "scheme20": 4258
+    },
+    "team_counts_sha256": "48a70a723190f743613d86ad2291fd489ce29dd8df6278da09cebc334f8299a0"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      178442,
+      179612,
+      184439,
+      188630
+    ],
+    "chances": 154,
+    "counts_sha256": "50be9921fe31dcfd75a9b93eb7e0e5580ec5c2530623042c7b334ea4fa48e2f5",
+    "excluded": [
+      114086,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "f85de8b667c4fb854ed3803f395f8ee75cb92914d34c8ea26bb9ce723946cfda",
+      "interactions": "4ef50dda6076ac00a29b800ca624ddf6c8a5de3f27f6324b07bf471d3039261d",
+      "role": "a385d5f5bb36f948cc68a67a2ed571d8f095fb4eb414646d5e95bdee80031c3f",
+      "shoot": "6405b4e08a7cb026c307e50285522c8ebc4856406c9830e8679d121f2e308371"
+    },
+    "game": 191313,
+    "rows": 5203,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3313,
+      "active_role": 5203,
+      "active_shoot": 5191,
+      "carrier20": 4813,
+      "help_shooter_profile": 1564,
+      "offball20_all": 3845,
+      "scheme20": 5203
+    },
+    "team_counts_sha256": "fe8a8bbdc986b86c3bba7aa689ad941c0ba4993d555a0e82d598e1848e5b7198"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086
+    ],
+    "chances": 167,
+    "counts_sha256": "3bb23c08157619be046003deb52abbc6e99540db12355a29b12dea1a95d18796",
+    "excluded": [
+      178442
+    ],
+    "feature_sha256": {
+      "full": "067edc9207dba4b16fc29174a390757cb1e023474b96deb95f99fbeb97ea1446",
+      "interactions": "7b11eb91f38c55f4fbff3dd27f03f33fe2636acd0abc6a1afd8a280dbaca1e9a",
+      "role": "9246d9c4c28934507f704ee3efa3c25a276d8b93e8cec0c7c39316fe396ebe72",
+      "shoot": "247d4f97eda349a93d5d760c05e0ad6f60294f7635437000ffcce32ba222ab93"
+    },
+    "game": 178442,
+    "rows": 5696,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3682,
+      "active_role": 5600,
+      "active_shoot": 5600,
+      "carrier20": 3479,
+      "help_shooter_profile": 1153,
+      "offball20_all": 2794,
+      "scheme20": 4506
+    },
+    "team_counts_sha256": "1cfd6f0c8d6a11eb29a12ff4442dca73404f81de55e98564775bcc96e8f5708e"
+  },
+  {
+    "allowed_earlier_games": [],
+    "chances": 166,
+    "counts_sha256": "721c4785a58266d995b9dc9a9b8876f61e712a0df1ef3bea70f93623bbe644b6",
+    "excluded": [
+      114243,
+      178442
+    ],
+    "feature_sha256": {
+      "full": "68bc0a27cd1724baea371d34c2cad09b3390f3f345e76f7df98032b841feeced",
+      "interactions": "369f8ccec9699e3cd277348b95469a42ee91c1bb52b847c3e1a453171cf611b9",
+      "role": "a5ca36bda9989659f02c6cfdf7a1c5d210424b94ffdc2ec7d19c36ff2ff15ced",
+      "shoot": "2ffc226ac9cdf6228a8ae23ab017916cf8311ecedd89c9f0b6e0826b41dc8ccf"
+    },
+    "game": 114243,
+    "rows": 5657,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3602,
+      "active_role": 5599,
+      "active_shoot": 5579,
+      "carrier20": 3211,
+      "help_shooter_profile": 813,
+      "offball20_all": 1468,
+      "scheme20": 4303
+    },
+    "team_counts_sha256": "e80bf2805739d5145665fdec3fb1efa63803c11fa6e781a48f9dc6a863a6bd76"
+  },
+  {
+    "allowed_earlier_games": [
+      114243
+    ],
+    "chances": 159,
+    "counts_sha256": "c636d8f6f3648544cb9ce455a895dcdadc3e5baeb0e7b814eefb106db765aacd",
+    "excluded": [
+      114234,
+      178442
+    ],
+    "feature_sha256": {
+      "full": "1eea0b9352a7bc7757ab7a384c007a07b6c2c1cc281ac42f25a0d4b6195e5a2b",
+      "interactions": "1b165c236fa7930b1f2a9776336826688b4231e45e91fc082d4777b3f6a62cfc",
+      "role": "6d3d8d5a462acbd5e03dfe9d2a4e4110da73622b50fbf6fde48fa1cd798ef9af",
+      "shoot": "93ac704e89a49924efb3c6e3c5de786b5e07799fdf3a65f717a01788fb01f997"
+    },
+    "game": 114234,
+    "rows": 5217,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3223,
+      "active_role": 5113,
+      "active_shoot": 5086,
+      "carrier20": 3146,
+      "help_shooter_profile": 910,
+      "offball20_all": 2260,
+      "scheme20": 4183
+    },
+    "team_counts_sha256": "24374d81740a6f0e1836e23cec288daf99fa67dcf0ce6e8e358bee7f15c98917"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234
+    ],
+    "chances": 171,
+    "counts_sha256": "11a24e70416439fe7db9b944701d632d639749c7a122d120094cf1bdded6f15b",
+    "excluded": [
+      114169,
+      178442
+    ],
+    "feature_sha256": {
+      "full": "461c6b25380f3ca59757c65644037905239ae8e06081e8ed220b9e7c3fae0526",
+      "interactions": "59304c59df71dc0ea7d8f2efc490b4d2c62bcdb23703bd22870701dc89782a6c",
+      "role": "e374c6b7b138c813b11a4896b038bf4a3ceebf92f2f33e0eaa980d4c4b59e16b",
+      "shoot": "33228807c5e52515cfccb7217cc9c8419fcb2272d505f0cf47e282fbb944fff5"
+    },
+    "game": 114169,
+    "rows": 5809,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3912,
+      "active_role": 5685,
+      "active_shoot": 5684,
+      "carrier20": 3577,
+      "help_shooter_profile": 1170,
+      "offball20_all": 2542,
+      "scheme20": 4728
+    },
+    "team_counts_sha256": "364b115e3b64d6d556074597a6e18cc7082313cef929a7f38c317dbf3f381684"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169
+    ],
+    "chances": 162,
+    "counts_sha256": "70edad4fac7ccadee9dd915921bef0f7d5e4feaa04f134481e9f4d354682def1",
+    "excluded": [
+      114099,
+      178442
+    ],
+    "feature_sha256": {
+      "full": "e9f176aefd54fc03a0970fce97fba8d36129e903caea466e455291c4c27b0d9b",
+      "interactions": "c63a3eb736b538c4614ab7308912a7aff3079aedaed000cce3c8c3be81b22e71",
+      "role": "1e2c43f1f66f55c5661c9d21dd74c6e20689596fdd8917ce3c5432d252ab4b9d",
+      "shoot": "56b93762cb486fd354ca8be091138c39539ea52b8ab4289b6ae826705fd941b4"
+    },
+    "game": 114099,
+    "rows": 5457,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3312,
+      "active_role": 5439,
+      "active_shoot": 5429,
+      "carrier20": 3207,
+      "help_shooter_profile": 1103,
+      "offball20_all": 2522,
+      "scheme20": 4114
+    },
+    "team_counts_sha256": "29b92d5f469c1acd5f71f46093d73fe36e855b43575a1a9f21bc569617a6c66e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099
+    ],
+    "chances": 150,
+    "counts_sha256": "c4dcc749e4059dd126ba244d902d8a7e93543e0f370e14c2b80ed6c3dee98cc0",
+    "excluded": [
+      114086,
+      178442
+    ],
+    "feature_sha256": {
+      "full": "71c82201bcafcb9c01d94697975916420e6b892489d45335c556cf67ae5b791b",
+      "interactions": "67512d47d138b37ac94b71ee744fb18ab986538c63b3ce4fc80d4c0aef6746dc",
+      "role": "6d122851b8a5c7723211f6efaf79e752cdc1e68539bb87d6115450b3d58a9b30",
+      "shoot": "937c0db37f025e7b9d3e1e1de589556f1b74f111f916aa327e1f5cb77e6a7787"
+    },
+    "game": 114086,
+    "rows": 5704,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3588,
+      "active_role": 5609,
+      "active_shoot": 5597,
+      "carrier20": 2922,
+      "help_shooter_profile": 962,
+      "offball20_all": 1435,
+      "scheme20": 4462
+    },
+    "team_counts_sha256": "2310044649c7fa713327b44e2947af656932314c235e455e959d18c4db4577bc"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086
+    ],
+    "chances": 154,
+    "counts_sha256": "164dc2a844ca639dbc918e170542a79f186561f12387de73c29617f96518787f",
+    "excluded": [
+      178442,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "61b5724b11092952fa80dc532927d6cc8af646ca54c9d509bc49fddb0375b35b",
+      "interactions": "17628b2fd934fb779a0efe407b76b2911afcb2b9ae2bb9ead717727be5cc6508",
+      "role": "9347668602250f2bf87a0b07258f1aacb4c048f9712fcf20774dd8dc7d2acbd2",
+      "shoot": "9ba8ab5f855e575c872614839272652f448376f1b02b23fb41d1aac868a895b2"
+    },
+    "game": 179612,
+    "rows": 5537,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3507,
+      "active_role": 5529,
+      "active_shoot": 5511,
+      "carrier20": 2861,
+      "help_shooter_profile": 737,
+      "offball20_all": 1805,
+      "scheme20": 4375
+    },
+    "team_counts_sha256": "9683d9721ceae5231e4c20a25b1822c08393e19c170194a664a87a66087c6a7c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      179612
+    ],
+    "chances": 150,
+    "counts_sha256": "79c6a3cb79043e6fe54c21b04ffbf720ce80ad3854fbae3a8d679c4e58efda8f",
+    "excluded": [
+      178442,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "fb8f8a0e4c92be4b85558ef57890e2e2752051ee32457fd079b4bda3e39b527b",
+      "interactions": "f77909cadbe8b482ba2b17e3f14661f59f3ee82c2db40bfb5d05b84a26490b4f",
+      "role": "737db4480e048d8c2b147810b5b345a079f97217d10c74d6eb725afec3f3f2b6",
+      "shoot": "786ee57cdeef871279e969b2333a17fde8f140beea2254e1cfee9b082f1d5778"
+    },
+    "game": 184439,
+    "rows": 5043,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3137,
+      "active_role": 4943,
+      "active_shoot": 4938,
+      "carrier20": 3001,
+      "help_shooter_profile": 1125,
+      "offball20_all": 1766,
+      "scheme20": 4140
+    },
+    "team_counts_sha256": "2f7a96159c05ff38d42a6d76132cfe907e8e3ab4dd7f6be85690e42a01470f2c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      179612,
+      184439
+    ],
+    "chances": 148,
+    "counts_sha256": "bf1aff6f470ed9d00c2ff7e20511b63a708d1ab1b471072099ead89fdf7d8df9",
+    "excluded": [
+      178442,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "76221cc2d224367e3bd09925d4f895437e5d5b152c0c6b97f5ec5f96f28a67fa",
+      "interactions": "90c0b23ca41b451f63e1536aa36da9002d86203b168994ee357ba7d66c02ab06",
+      "role": "0e78f5c0453059f8323633c91b7f6146e392e1d09248b4a618e62cea5ed330e6",
+      "shoot": "d83cb23e3379054a164004c881c546a9893b3f3954b3416ec655027e95511fb0"
+    },
+    "game": 188630,
+    "rows": 5690,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3521,
+      "active_role": 5689,
+      "active_shoot": 5680,
+      "carrier20": 3931,
+      "help_shooter_profile": 1219,
+      "offball20_all": 2297,
+      "scheme20": 5134
+    },
+    "team_counts_sha256": "82091042bff3cfee8a6774665fbd48ff83ea68d86c839e8eb247abd7838a8ec3"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      179612,
+      184439,
+      188630
+    ],
+    "chances": 154,
+    "counts_sha256": "50be9921fe31dcfd75a9b93eb7e0e5580ec5c2530623042c7b334ea4fa48e2f5",
+    "excluded": [
+      178442,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "1a57cad4b3c65eb5469d25b72c9f57e7183ee8c3b86a398453054ff44735c8d7",
+      "interactions": "bb5524b99f72c559d582cd7df1ad4fb501d4e9340a2b04e38c59f36773462e6a",
+      "role": "0256ba86677e5e3c2983931a23f45aaa9aa2287853e6da7471b909b2aab79904",
+      "shoot": "03f08aa845014de6e21da93c6851763160c28244d9bb310ccbe35adb4b821d87"
+    },
+    "game": 191313,
+    "rows": 5203,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3313,
+      "active_role": 5203,
+      "active_shoot": 5191,
+      "carrier20": 4813,
+      "help_shooter_profile": 1564,
+      "offball20_all": 3845,
+      "scheme20": 5203
+    },
+    "team_counts_sha256": "fe8a8bbdc986b86c3bba7aa689ad941c0ba4993d555a0e82d598e1848e5b7198"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442
+    ],
+    "chances": 154,
+    "counts_sha256": "164dc2a844ca639dbc918e170542a79f186561f12387de73c29617f96518787f",
+    "excluded": [
+      179612
+    ],
+    "feature_sha256": {
+      "full": "526b555b87c18c4aa0226e6e53ea94ed9b0e50c490cb7f86d5eabf48f028c80f",
+      "interactions": "2ddbabe2fcc32e1160ce7aa6528d2b302f45bb8ffe4ede7ebc236b21d705e791",
+      "role": "fcfd927d42ac7d6aebc4518f805d3a9e8109f6771d742a6cb6c9f5c2510ac284",
+      "shoot": "beade01ce3516512556e071aac0a422edabcf09565b6c89f9acabe6e2f0da4d7"
+    },
+    "game": 179612,
+    "rows": 5537,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3507,
+      "active_role": 5529,
+      "active_shoot": 5511,
+      "carrier20": 2861,
+      "help_shooter_profile": 737,
+      "offball20_all": 1805,
+      "scheme20": 4375
+    },
+    "team_counts_sha256": "9683d9721ceae5231e4c20a25b1822c08393e19c170194a664a87a66087c6a7c"
+  },
+  {
+    "allowed_earlier_games": [],
+    "chances": 166,
+    "counts_sha256": "721c4785a58266d995b9dc9a9b8876f61e712a0df1ef3bea70f93623bbe644b6",
+    "excluded": [
+      114243,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "68bc0a27cd1724baea371d34c2cad09b3390f3f345e76f7df98032b841feeced",
+      "interactions": "369f8ccec9699e3cd277348b95469a42ee91c1bb52b847c3e1a453171cf611b9",
+      "role": "a5ca36bda9989659f02c6cfdf7a1c5d210424b94ffdc2ec7d19c36ff2ff15ced",
+      "shoot": "2ffc226ac9cdf6228a8ae23ab017916cf8311ecedd89c9f0b6e0826b41dc8ccf"
+    },
+    "game": 114243,
+    "rows": 5657,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3602,
+      "active_role": 5599,
+      "active_shoot": 5579,
+      "carrier20": 3211,
+      "help_shooter_profile": 813,
+      "offball20_all": 1468,
+      "scheme20": 4303
+    },
+    "team_counts_sha256": "e80bf2805739d5145665fdec3fb1efa63803c11fa6e781a48f9dc6a863a6bd76"
+  },
+  {
+    "allowed_earlier_games": [
+      114243
+    ],
+    "chances": 159,
+    "counts_sha256": "c636d8f6f3648544cb9ce455a895dcdadc3e5baeb0e7b814eefb106db765aacd",
+    "excluded": [
+      114234,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "1eea0b9352a7bc7757ab7a384c007a07b6c2c1cc281ac42f25a0d4b6195e5a2b",
+      "interactions": "1b165c236fa7930b1f2a9776336826688b4231e45e91fc082d4777b3f6a62cfc",
+      "role": "6d3d8d5a462acbd5e03dfe9d2a4e4110da73622b50fbf6fde48fa1cd798ef9af",
+      "shoot": "93ac704e89a49924efb3c6e3c5de786b5e07799fdf3a65f717a01788fb01f997"
+    },
+    "game": 114234,
+    "rows": 5217,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3223,
+      "active_role": 5113,
+      "active_shoot": 5086,
+      "carrier20": 3146,
+      "help_shooter_profile": 910,
+      "offball20_all": 2260,
+      "scheme20": 4183
+    },
+    "team_counts_sha256": "24374d81740a6f0e1836e23cec288daf99fa67dcf0ce6e8e358bee7f15c98917"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234
+    ],
+    "chances": 171,
+    "counts_sha256": "11a24e70416439fe7db9b944701d632d639749c7a122d120094cf1bdded6f15b",
+    "excluded": [
+      114169,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "461c6b25380f3ca59757c65644037905239ae8e06081e8ed220b9e7c3fae0526",
+      "interactions": "59304c59df71dc0ea7d8f2efc490b4d2c62bcdb23703bd22870701dc89782a6c",
+      "role": "e374c6b7b138c813b11a4896b038bf4a3ceebf92f2f33e0eaa980d4c4b59e16b",
+      "shoot": "33228807c5e52515cfccb7217cc9c8419fcb2272d505f0cf47e282fbb944fff5"
+    },
+    "game": 114169,
+    "rows": 5809,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3912,
+      "active_role": 5685,
+      "active_shoot": 5684,
+      "carrier20": 3577,
+      "help_shooter_profile": 1170,
+      "offball20_all": 2542,
+      "scheme20": 4728
+    },
+    "team_counts_sha256": "364b115e3b64d6d556074597a6e18cc7082313cef929a7f38c317dbf3f381684"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169
+    ],
+    "chances": 162,
+    "counts_sha256": "70edad4fac7ccadee9dd915921bef0f7d5e4feaa04f134481e9f4d354682def1",
+    "excluded": [
+      114099,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "e9f176aefd54fc03a0970fce97fba8d36129e903caea466e455291c4c27b0d9b",
+      "interactions": "c63a3eb736b538c4614ab7308912a7aff3079aedaed000cce3c8c3be81b22e71",
+      "role": "1e2c43f1f66f55c5661c9d21dd74c6e20689596fdd8917ce3c5432d252ab4b9d",
+      "shoot": "56b93762cb486fd354ca8be091138c39539ea52b8ab4289b6ae826705fd941b4"
+    },
+    "game": 114099,
+    "rows": 5457,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3312,
+      "active_role": 5439,
+      "active_shoot": 5429,
+      "carrier20": 3207,
+      "help_shooter_profile": 1103,
+      "offball20_all": 2522,
+      "scheme20": 4114
+    },
+    "team_counts_sha256": "29b92d5f469c1acd5f71f46093d73fe36e855b43575a1a9f21bc569617a6c66e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099
+    ],
+    "chances": 150,
+    "counts_sha256": "c4dcc749e4059dd126ba244d902d8a7e93543e0f370e14c2b80ed6c3dee98cc0",
+    "excluded": [
+      114086,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "71c82201bcafcb9c01d94697975916420e6b892489d45335c556cf67ae5b791b",
+      "interactions": "67512d47d138b37ac94b71ee744fb18ab986538c63b3ce4fc80d4c0aef6746dc",
+      "role": "6d122851b8a5c7723211f6efaf79e752cdc1e68539bb87d6115450b3d58a9b30",
+      "shoot": "937c0db37f025e7b9d3e1e1de589556f1b74f111f916aa327e1f5cb77e6a7787"
+    },
+    "game": 114086,
+    "rows": 5704,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3588,
+      "active_role": 5609,
+      "active_shoot": 5597,
+      "carrier20": 2922,
+      "help_shooter_profile": 962,
+      "offball20_all": 1435,
+      "scheme20": 4462
+    },
+    "team_counts_sha256": "2310044649c7fa713327b44e2947af656932314c235e455e959d18c4db4577bc"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086
+    ],
+    "chances": 167,
+    "counts_sha256": "3bb23c08157619be046003deb52abbc6e99540db12355a29b12dea1a95d18796",
+    "excluded": [
+      178442,
+      179612
+    ],
+    "feature_sha256": {
+      "full": "067edc9207dba4b16fc29174a390757cb1e023474b96deb95f99fbeb97ea1446",
+      "interactions": "7b11eb91f38c55f4fbff3dd27f03f33fe2636acd0abc6a1afd8a280dbaca1e9a",
+      "role": "9246d9c4c28934507f704ee3efa3c25a276d8b93e8cec0c7c39316fe396ebe72",
+      "shoot": "247d4f97eda349a93d5d760c05e0ad6f60294f7635437000ffcce32ba222ab93"
+    },
+    "game": 178442,
+    "rows": 5696,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3682,
+      "active_role": 5600,
+      "active_shoot": 5600,
+      "carrier20": 3479,
+      "help_shooter_profile": 1153,
+      "offball20_all": 2794,
+      "scheme20": 4506
+    },
+    "team_counts_sha256": "1cfd6f0c8d6a11eb29a12ff4442dca73404f81de55e98564775bcc96e8f5708e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442
+    ],
+    "chances": 150,
+    "counts_sha256": "79c6a3cb79043e6fe54c21b04ffbf720ce80ad3854fbae3a8d679c4e58efda8f",
+    "excluded": [
+      179612,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "48080a94ede45baae602090d16d5332bb5dc93ca2188c03c43b48c09c570e306",
+      "interactions": "f1ee3b50cfb4f446ec65075a8c797c4fbcf19867a33654b03b6e31b0adcaa6f4",
+      "role": "2a1cbd1475d3a761e5718787cc03fc33e5edfa274035885ff63d1f5a12bd6582",
+      "shoot": "47810bfc75db597d01d9c09389fd7075ff216aebf936612b6de1c2dcd793c618"
+    },
+    "game": 184439,
+    "rows": 5043,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3137,
+      "active_role": 4943,
+      "active_shoot": 4938,
+      "carrier20": 3001,
+      "help_shooter_profile": 1125,
+      "offball20_all": 1766,
+      "scheme20": 4140
+    },
+    "team_counts_sha256": "2f7a96159c05ff38d42a6d76132cfe907e8e3ab4dd7f6be85690e42a01470f2c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      184439
+    ],
+    "chances": 148,
+    "counts_sha256": "bf1aff6f470ed9d00c2ff7e20511b63a708d1ab1b471072099ead89fdf7d8df9",
+    "excluded": [
+      179612,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "3f78940371c2c514d54a2209f2ee59d2972fd61c4ade0da56fd0fb7a29c7a2ba",
+      "interactions": "046ca02bb639a1a880fcd24ec5f201c085e34dc86f41408426d7ee5f766117af",
+      "role": "80fa9fc963eb6cc1c640554830eb456d247f7623d52fbfa5520f093cd237ffe1",
+      "shoot": "477aa53538a2a32200f7d1087d7ab04e747243fed524389e854dd5164990faf3"
+    },
+    "game": 188630,
+    "rows": 5690,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3521,
+      "active_role": 5689,
+      "active_shoot": 5680,
+      "carrier20": 3931,
+      "help_shooter_profile": 1219,
+      "offball20_all": 2297,
+      "scheme20": 5134
+    },
+    "team_counts_sha256": "82091042bff3cfee8a6774665fbd48ff83ea68d86c839e8eb247abd7838a8ec3"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      184439,
+      188630
+    ],
+    "chances": 154,
+    "counts_sha256": "50be9921fe31dcfd75a9b93eb7e0e5580ec5c2530623042c7b334ea4fa48e2f5",
+    "excluded": [
+      179612,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "b3fa5e874cab8dd0a158ffa2ba405ba5ffef170d2d85a120658b4766c6f3d17c",
+      "interactions": "5cb01035f73b0e609d38d06530b8aa71bbca90a1c967ad24f044fad4ea0563e5",
+      "role": "641ee301a5a52d5371e91c58361a4694d0874c60bb730c0e030bb7c3ca8fc22a",
+      "shoot": "cd8bf7698260fc8b9d3db212dc10902f2e890eaf183315d60f7f6c41b7ebd3ba"
+    },
+    "game": 191313,
+    "rows": 5203,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3313,
+      "active_role": 5203,
+      "active_shoot": 5191,
+      "carrier20": 4813,
+      "help_shooter_profile": 1564,
+      "offball20_all": 3845,
+      "scheme20": 5203
+    },
+    "team_counts_sha256": "fe8a8bbdc986b86c3bba7aa689ad941c0ba4993d555a0e82d598e1848e5b7198"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612
+    ],
+    "chances": 150,
+    "counts_sha256": "79c6a3cb79043e6fe54c21b04ffbf720ce80ad3854fbae3a8d679c4e58efda8f",
+    "excluded": [
+      184439
+    ],
+    "feature_sha256": {
+      "full": "8199a130327289331d84d235765ef080cf707b9cd87e0af6fb4babc5af66094e",
+      "interactions": "b1c805d6f805f0e220984c32c16b4fe4040bc1a89ae4fbf4620663e6a5f65785",
+      "role": "71496203461b68dfb4d23a3f7d17c8849beaee4e47189b847dcb6845cbfa08d9",
+      "shoot": "711ad3af9a08f6231224ff74f33b1cb064c9df27f7ae77f3e3ddacd99196dca1"
+    },
+    "game": 184439,
+    "rows": 5043,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3137,
+      "active_role": 4943,
+      "active_shoot": 4938,
+      "carrier20": 3001,
+      "help_shooter_profile": 1125,
+      "offball20_all": 1766,
+      "scheme20": 4140
+    },
+    "team_counts_sha256": "2f7a96159c05ff38d42a6d76132cfe907e8e3ab4dd7f6be85690e42a01470f2c"
+  },
+  {
+    "allowed_earlier_games": [],
+    "chances": 166,
+    "counts_sha256": "721c4785a58266d995b9dc9a9b8876f61e712a0df1ef3bea70f93623bbe644b6",
+    "excluded": [
+      114243,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "68bc0a27cd1724baea371d34c2cad09b3390f3f345e76f7df98032b841feeced",
+      "interactions": "369f8ccec9699e3cd277348b95469a42ee91c1bb52b847c3e1a453171cf611b9",
+      "role": "a5ca36bda9989659f02c6cfdf7a1c5d210424b94ffdc2ec7d19c36ff2ff15ced",
+      "shoot": "2ffc226ac9cdf6228a8ae23ab017916cf8311ecedd89c9f0b6e0826b41dc8ccf"
+    },
+    "game": 114243,
+    "rows": 5657,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3602,
+      "active_role": 5599,
+      "active_shoot": 5579,
+      "carrier20": 3211,
+      "help_shooter_profile": 813,
+      "offball20_all": 1468,
+      "scheme20": 4303
+    },
+    "team_counts_sha256": "e80bf2805739d5145665fdec3fb1efa63803c11fa6e781a48f9dc6a863a6bd76"
+  },
+  {
+    "allowed_earlier_games": [
+      114243
+    ],
+    "chances": 159,
+    "counts_sha256": "c636d8f6f3648544cb9ce455a895dcdadc3e5baeb0e7b814eefb106db765aacd",
+    "excluded": [
+      114234,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "1eea0b9352a7bc7757ab7a384c007a07b6c2c1cc281ac42f25a0d4b6195e5a2b",
+      "interactions": "1b165c236fa7930b1f2a9776336826688b4231e45e91fc082d4777b3f6a62cfc",
+      "role": "6d3d8d5a462acbd5e03dfe9d2a4e4110da73622b50fbf6fde48fa1cd798ef9af",
+      "shoot": "93ac704e89a49924efb3c6e3c5de786b5e07799fdf3a65f717a01788fb01f997"
+    },
+    "game": 114234,
+    "rows": 5217,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3223,
+      "active_role": 5113,
+      "active_shoot": 5086,
+      "carrier20": 3146,
+      "help_shooter_profile": 910,
+      "offball20_all": 2260,
+      "scheme20": 4183
+    },
+    "team_counts_sha256": "24374d81740a6f0e1836e23cec288daf99fa67dcf0ce6e8e358bee7f15c98917"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234
+    ],
+    "chances": 171,
+    "counts_sha256": "11a24e70416439fe7db9b944701d632d639749c7a122d120094cf1bdded6f15b",
+    "excluded": [
+      114169,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "461c6b25380f3ca59757c65644037905239ae8e06081e8ed220b9e7c3fae0526",
+      "interactions": "59304c59df71dc0ea7d8f2efc490b4d2c62bcdb23703bd22870701dc89782a6c",
+      "role": "e374c6b7b138c813b11a4896b038bf4a3ceebf92f2f33e0eaa980d4c4b59e16b",
+      "shoot": "33228807c5e52515cfccb7217cc9c8419fcb2272d505f0cf47e282fbb944fff5"
+    },
+    "game": 114169,
+    "rows": 5809,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3912,
+      "active_role": 5685,
+      "active_shoot": 5684,
+      "carrier20": 3577,
+      "help_shooter_profile": 1170,
+      "offball20_all": 2542,
+      "scheme20": 4728
+    },
+    "team_counts_sha256": "364b115e3b64d6d556074597a6e18cc7082313cef929a7f38c317dbf3f381684"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169
+    ],
+    "chances": 162,
+    "counts_sha256": "70edad4fac7ccadee9dd915921bef0f7d5e4feaa04f134481e9f4d354682def1",
+    "excluded": [
+      114099,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "e9f176aefd54fc03a0970fce97fba8d36129e903caea466e455291c4c27b0d9b",
+      "interactions": "c63a3eb736b538c4614ab7308912a7aff3079aedaed000cce3c8c3be81b22e71",
+      "role": "1e2c43f1f66f55c5661c9d21dd74c6e20689596fdd8917ce3c5432d252ab4b9d",
+      "shoot": "56b93762cb486fd354ca8be091138c39539ea52b8ab4289b6ae826705fd941b4"
+    },
+    "game": 114099,
+    "rows": 5457,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3312,
+      "active_role": 5439,
+      "active_shoot": 5429,
+      "carrier20": 3207,
+      "help_shooter_profile": 1103,
+      "offball20_all": 2522,
+      "scheme20": 4114
+    },
+    "team_counts_sha256": "29b92d5f469c1acd5f71f46093d73fe36e855b43575a1a9f21bc569617a6c66e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099
+    ],
+    "chances": 150,
+    "counts_sha256": "c4dcc749e4059dd126ba244d902d8a7e93543e0f370e14c2b80ed6c3dee98cc0",
+    "excluded": [
+      114086,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "71c82201bcafcb9c01d94697975916420e6b892489d45335c556cf67ae5b791b",
+      "interactions": "67512d47d138b37ac94b71ee744fb18ab986538c63b3ce4fc80d4c0aef6746dc",
+      "role": "6d122851b8a5c7723211f6efaf79e752cdc1e68539bb87d6115450b3d58a9b30",
+      "shoot": "937c0db37f025e7b9d3e1e1de589556f1b74f111f916aa327e1f5cb77e6a7787"
+    },
+    "game": 114086,
+    "rows": 5704,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3588,
+      "active_role": 5609,
+      "active_shoot": 5597,
+      "carrier20": 2922,
+      "help_shooter_profile": 962,
+      "offball20_all": 1435,
+      "scheme20": 4462
+    },
+    "team_counts_sha256": "2310044649c7fa713327b44e2947af656932314c235e455e959d18c4db4577bc"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086
+    ],
+    "chances": 167,
+    "counts_sha256": "3bb23c08157619be046003deb52abbc6e99540db12355a29b12dea1a95d18796",
+    "excluded": [
+      178442,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "067edc9207dba4b16fc29174a390757cb1e023474b96deb95f99fbeb97ea1446",
+      "interactions": "7b11eb91f38c55f4fbff3dd27f03f33fe2636acd0abc6a1afd8a280dbaca1e9a",
+      "role": "9246d9c4c28934507f704ee3efa3c25a276d8b93e8cec0c7c39316fe396ebe72",
+      "shoot": "247d4f97eda349a93d5d760c05e0ad6f60294f7635437000ffcce32ba222ab93"
+    },
+    "game": 178442,
+    "rows": 5696,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3682,
+      "active_role": 5600,
+      "active_shoot": 5600,
+      "carrier20": 3479,
+      "help_shooter_profile": 1153,
+      "offball20_all": 2794,
+      "scheme20": 4506
+    },
+    "team_counts_sha256": "1cfd6f0c8d6a11eb29a12ff4442dca73404f81de55e98564775bcc96e8f5708e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442
+    ],
+    "chances": 154,
+    "counts_sha256": "164dc2a844ca639dbc918e170542a79f186561f12387de73c29617f96518787f",
+    "excluded": [
+      179612,
+      184439
+    ],
+    "feature_sha256": {
+      "full": "526b555b87c18c4aa0226e6e53ea94ed9b0e50c490cb7f86d5eabf48f028c80f",
+      "interactions": "2ddbabe2fcc32e1160ce7aa6528d2b302f45bb8ffe4ede7ebc236b21d705e791",
+      "role": "fcfd927d42ac7d6aebc4518f805d3a9e8109f6771d742a6cb6c9f5c2510ac284",
+      "shoot": "beade01ce3516512556e071aac0a422edabcf09565b6c89f9acabe6e2f0da4d7"
+    },
+    "game": 179612,
+    "rows": 5537,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3507,
+      "active_role": 5529,
+      "active_shoot": 5511,
+      "carrier20": 2861,
+      "help_shooter_profile": 737,
+      "offball20_all": 1805,
+      "scheme20": 4375
+    },
+    "team_counts_sha256": "9683d9721ceae5231e4c20a25b1822c08393e19c170194a664a87a66087c6a7c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612
+    ],
+    "chances": 148,
+    "counts_sha256": "bf1aff6f470ed9d00c2ff7e20511b63a708d1ab1b471072099ead89fdf7d8df9",
+    "excluded": [
+      184439,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "825cbb99f70cb4c531f6c9e13f8b9b546b88a11a5ca3a07eee29a1f7ce68cf2a",
+      "interactions": "65ff8c882beb5eb10a6f7f71ac8039f408b84b2a4c55b6651a66d027bfbb3275",
+      "role": "00468a8274564b2a6fe145f19af920de0a36990505ad042d61edee883bef8147",
+      "shoot": "62cb7b5e370a8c340ea27708c1de0b8bd53a0f4485ea7f9d2a11e63c6f2dbf55"
+    },
+    "game": 188630,
+    "rows": 5690,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3521,
+      "active_role": 5689,
+      "active_shoot": 5680,
+      "carrier20": 3931,
+      "help_shooter_profile": 1219,
+      "offball20_all": 2297,
+      "scheme20": 5134
+    },
+    "team_counts_sha256": "82091042bff3cfee8a6774665fbd48ff83ea68d86c839e8eb247abd7838a8ec3"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612,
+      188630
+    ],
+    "chances": 154,
+    "counts_sha256": "50be9921fe31dcfd75a9b93eb7e0e5580ec5c2530623042c7b334ea4fa48e2f5",
+    "excluded": [
+      184439,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "6e284574bdbc33ec993237c235984750cf95f98d0c222ea82c7578fc776533b4",
+      "interactions": "89b7051436ee4e0c281c3dd8f75ab05a3a465e2a3d67e5d82f720b366291abd0",
+      "role": "972c88436b80af9fd68377e99d28e9b925cce1514839341a1b673856e67ff7ed",
+      "shoot": "0e874354ce815401e0db27f477f66442d8d8f899fb21bb4284e444eca5011496"
+    },
+    "game": 191313,
+    "rows": 5203,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3313,
+      "active_role": 5203,
+      "active_shoot": 5191,
+      "carrier20": 4813,
+      "help_shooter_profile": 1564,
+      "offball20_all": 3845,
+      "scheme20": 5203
+    },
+    "team_counts_sha256": "fe8a8bbdc986b86c3bba7aa689ad941c0ba4993d555a0e82d598e1848e5b7198"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612,
+      184439
+    ],
+    "chances": 148,
+    "counts_sha256": "bf1aff6f470ed9d00c2ff7e20511b63a708d1ab1b471072099ead89fdf7d8df9",
+    "excluded": [
+      188630
+    ],
+    "feature_sha256": {
+      "full": "02f950638096096a5ec3077cda27df3f7ee07c515c16deab385044f6da53746b",
+      "interactions": "54bd080afaed72147137bacbc702d7d039affc1671077082caccd1aa9fc38b8e",
+      "role": "efd78f43ba5d2fd0c6f19b97c765beff88822e9676ccd7087e39f6282f8d8618",
+      "shoot": "edf4e2583b29c947be8001b32ac6cf6fa4dfeb12d82e45d2acdbdd01c22e5cc5"
+    },
+    "game": 188630,
+    "rows": 5690,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3521,
+      "active_role": 5689,
+      "active_shoot": 5680,
+      "carrier20": 3931,
+      "help_shooter_profile": 1219,
+      "offball20_all": 2297,
+      "scheme20": 5134
+    },
+    "team_counts_sha256": "82091042bff3cfee8a6774665fbd48ff83ea68d86c839e8eb247abd7838a8ec3"
+  },
+  {
+    "allowed_earlier_games": [],
+    "chances": 166,
+    "counts_sha256": "721c4785a58266d995b9dc9a9b8876f61e712a0df1ef3bea70f93623bbe644b6",
+    "excluded": [
+      114243,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "68bc0a27cd1724baea371d34c2cad09b3390f3f345e76f7df98032b841feeced",
+      "interactions": "369f8ccec9699e3cd277348b95469a42ee91c1bb52b847c3e1a453171cf611b9",
+      "role": "a5ca36bda9989659f02c6cfdf7a1c5d210424b94ffdc2ec7d19c36ff2ff15ced",
+      "shoot": "2ffc226ac9cdf6228a8ae23ab017916cf8311ecedd89c9f0b6e0826b41dc8ccf"
+    },
+    "game": 114243,
+    "rows": 5657,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3602,
+      "active_role": 5599,
+      "active_shoot": 5579,
+      "carrier20": 3211,
+      "help_shooter_profile": 813,
+      "offball20_all": 1468,
+      "scheme20": 4303
+    },
+    "team_counts_sha256": "e80bf2805739d5145665fdec3fb1efa63803c11fa6e781a48f9dc6a863a6bd76"
+  },
+  {
+    "allowed_earlier_games": [
+      114243
+    ],
+    "chances": 159,
+    "counts_sha256": "c636d8f6f3648544cb9ce455a895dcdadc3e5baeb0e7b814eefb106db765aacd",
+    "excluded": [
+      114234,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "1eea0b9352a7bc7757ab7a384c007a07b6c2c1cc281ac42f25a0d4b6195e5a2b",
+      "interactions": "1b165c236fa7930b1f2a9776336826688b4231e45e91fc082d4777b3f6a62cfc",
+      "role": "6d3d8d5a462acbd5e03dfe9d2a4e4110da73622b50fbf6fde48fa1cd798ef9af",
+      "shoot": "93ac704e89a49924efb3c6e3c5de786b5e07799fdf3a65f717a01788fb01f997"
+    },
+    "game": 114234,
+    "rows": 5217,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3223,
+      "active_role": 5113,
+      "active_shoot": 5086,
+      "carrier20": 3146,
+      "help_shooter_profile": 910,
+      "offball20_all": 2260,
+      "scheme20": 4183
+    },
+    "team_counts_sha256": "24374d81740a6f0e1836e23cec288daf99fa67dcf0ce6e8e358bee7f15c98917"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234
+    ],
+    "chances": 171,
+    "counts_sha256": "11a24e70416439fe7db9b944701d632d639749c7a122d120094cf1bdded6f15b",
+    "excluded": [
+      114169,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "461c6b25380f3ca59757c65644037905239ae8e06081e8ed220b9e7c3fae0526",
+      "interactions": "59304c59df71dc0ea7d8f2efc490b4d2c62bcdb23703bd22870701dc89782a6c",
+      "role": "e374c6b7b138c813b11a4896b038bf4a3ceebf92f2f33e0eaa980d4c4b59e16b",
+      "shoot": "33228807c5e52515cfccb7217cc9c8419fcb2272d505f0cf47e282fbb944fff5"
+    },
+    "game": 114169,
+    "rows": 5809,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3912,
+      "active_role": 5685,
+      "active_shoot": 5684,
+      "carrier20": 3577,
+      "help_shooter_profile": 1170,
+      "offball20_all": 2542,
+      "scheme20": 4728
+    },
+    "team_counts_sha256": "364b115e3b64d6d556074597a6e18cc7082313cef929a7f38c317dbf3f381684"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169
+    ],
+    "chances": 162,
+    "counts_sha256": "70edad4fac7ccadee9dd915921bef0f7d5e4feaa04f134481e9f4d354682def1",
+    "excluded": [
+      114099,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "e9f176aefd54fc03a0970fce97fba8d36129e903caea466e455291c4c27b0d9b",
+      "interactions": "c63a3eb736b538c4614ab7308912a7aff3079aedaed000cce3c8c3be81b22e71",
+      "role": "1e2c43f1f66f55c5661c9d21dd74c6e20689596fdd8917ce3c5432d252ab4b9d",
+      "shoot": "56b93762cb486fd354ca8be091138c39539ea52b8ab4289b6ae826705fd941b4"
+    },
+    "game": 114099,
+    "rows": 5457,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3312,
+      "active_role": 5439,
+      "active_shoot": 5429,
+      "carrier20": 3207,
+      "help_shooter_profile": 1103,
+      "offball20_all": 2522,
+      "scheme20": 4114
+    },
+    "team_counts_sha256": "29b92d5f469c1acd5f71f46093d73fe36e855b43575a1a9f21bc569617a6c66e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099
+    ],
+    "chances": 150,
+    "counts_sha256": "c4dcc749e4059dd126ba244d902d8a7e93543e0f370e14c2b80ed6c3dee98cc0",
+    "excluded": [
+      114086,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "71c82201bcafcb9c01d94697975916420e6b892489d45335c556cf67ae5b791b",
+      "interactions": "67512d47d138b37ac94b71ee744fb18ab986538c63b3ce4fc80d4c0aef6746dc",
+      "role": "6d122851b8a5c7723211f6efaf79e752cdc1e68539bb87d6115450b3d58a9b30",
+      "shoot": "937c0db37f025e7b9d3e1e1de589556f1b74f111f916aa327e1f5cb77e6a7787"
+    },
+    "game": 114086,
+    "rows": 5704,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3588,
+      "active_role": 5609,
+      "active_shoot": 5597,
+      "carrier20": 2922,
+      "help_shooter_profile": 962,
+      "offball20_all": 1435,
+      "scheme20": 4462
+    },
+    "team_counts_sha256": "2310044649c7fa713327b44e2947af656932314c235e455e959d18c4db4577bc"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086
+    ],
+    "chances": 167,
+    "counts_sha256": "3bb23c08157619be046003deb52abbc6e99540db12355a29b12dea1a95d18796",
+    "excluded": [
+      178442,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "067edc9207dba4b16fc29174a390757cb1e023474b96deb95f99fbeb97ea1446",
+      "interactions": "7b11eb91f38c55f4fbff3dd27f03f33fe2636acd0abc6a1afd8a280dbaca1e9a",
+      "role": "9246d9c4c28934507f704ee3efa3c25a276d8b93e8cec0c7c39316fe396ebe72",
+      "shoot": "247d4f97eda349a93d5d760c05e0ad6f60294f7635437000ffcce32ba222ab93"
+    },
+    "game": 178442,
+    "rows": 5696,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3682,
+      "active_role": 5600,
+      "active_shoot": 5600,
+      "carrier20": 3479,
+      "help_shooter_profile": 1153,
+      "offball20_all": 2794,
+      "scheme20": 4506
+    },
+    "team_counts_sha256": "1cfd6f0c8d6a11eb29a12ff4442dca73404f81de55e98564775bcc96e8f5708e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442
+    ],
+    "chances": 154,
+    "counts_sha256": "164dc2a844ca639dbc918e170542a79f186561f12387de73c29617f96518787f",
+    "excluded": [
+      179612,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "526b555b87c18c4aa0226e6e53ea94ed9b0e50c490cb7f86d5eabf48f028c80f",
+      "interactions": "2ddbabe2fcc32e1160ce7aa6528d2b302f45bb8ffe4ede7ebc236b21d705e791",
+      "role": "fcfd927d42ac7d6aebc4518f805d3a9e8109f6771d742a6cb6c9f5c2510ac284",
+      "shoot": "beade01ce3516512556e071aac0a422edabcf09565b6c89f9acabe6e2f0da4d7"
+    },
+    "game": 179612,
+    "rows": 5537,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3507,
+      "active_role": 5529,
+      "active_shoot": 5511,
+      "carrier20": 2861,
+      "help_shooter_profile": 737,
+      "offball20_all": 1805,
+      "scheme20": 4375
+    },
+    "team_counts_sha256": "9683d9721ceae5231e4c20a25b1822c08393e19c170194a664a87a66087c6a7c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612
+    ],
+    "chances": 150,
+    "counts_sha256": "79c6a3cb79043e6fe54c21b04ffbf720ce80ad3854fbae3a8d679c4e58efda8f",
+    "excluded": [
+      184439,
+      188630
+    ],
+    "feature_sha256": {
+      "full": "8199a130327289331d84d235765ef080cf707b9cd87e0af6fb4babc5af66094e",
+      "interactions": "b1c805d6f805f0e220984c32c16b4fe4040bc1a89ae4fbf4620663e6a5f65785",
+      "role": "71496203461b68dfb4d23a3f7d17c8849beaee4e47189b847dcb6845cbfa08d9",
+      "shoot": "711ad3af9a08f6231224ff74f33b1cb064c9df27f7ae77f3e3ddacd99196dca1"
+    },
+    "game": 184439,
+    "rows": 5043,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3137,
+      "active_role": 4943,
+      "active_shoot": 4938,
+      "carrier20": 3001,
+      "help_shooter_profile": 1125,
+      "offball20_all": 1766,
+      "scheme20": 4140
+    },
+    "team_counts_sha256": "2f7a96159c05ff38d42a6d76132cfe907e8e3ab4dd7f6be85690e42a01470f2c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612,
+      184439
+    ],
+    "chances": 154,
+    "counts_sha256": "50be9921fe31dcfd75a9b93eb7e0e5580ec5c2530623042c7b334ea4fa48e2f5",
+    "excluded": [
+      188630,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "36b7175651bb3ff0067789401a343e96df9537cab03f605f99ec94111896a42c",
+      "interactions": "342945d2f839612c768cefb13823f077cc7671d8772b9ee56a4c321088a1a001",
+      "role": "1aa690129a47d48e24a03e2d600104c60b22cdf82aa8bfe456e36e35b468dc56",
+      "shoot": "e6a840eedeafcbb68f754545a1911101f52b1e9cb886beaa20ec33c9d976fbc8"
+    },
+    "game": 191313,
+    "rows": 5203,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3313,
+      "active_role": 5203,
+      "active_shoot": 5191,
+      "carrier20": 4813,
+      "help_shooter_profile": 1564,
+      "offball20_all": 3845,
+      "scheme20": 5203
+    },
+    "team_counts_sha256": "fe8a8bbdc986b86c3bba7aa689ad941c0ba4993d555a0e82d598e1848e5b7198"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612,
+      184439,
+      188630
+    ],
+    "chances": 154,
+    "counts_sha256": "50be9921fe31dcfd75a9b93eb7e0e5580ec5c2530623042c7b334ea4fa48e2f5",
+    "excluded": [
+      191313
+    ],
+    "feature_sha256": {
+      "full": "b45a4c43ecb5c94d0365a8a37568510c87b36e267ac24ec3499ab1d5cdce824d",
+      "interactions": "ebf03064f529944fa856753a2bc264580b15e5c5eb6d7693f8a008cd2f39d6ef",
+      "role": "55ff90390835e1f25d9f50ff5ea9911c2875440299c33efa76a6ad144b49b401",
+      "shoot": "10e0768e556df7663ede5ae17398a0fb4e6a6b8e9d6aebc0f55fca3fdd2c98cb"
+    },
+    "game": 191313,
+    "rows": 5203,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3313,
+      "active_role": 5203,
+      "active_shoot": 5191,
+      "carrier20": 4813,
+      "help_shooter_profile": 1564,
+      "offball20_all": 3845,
+      "scheme20": 5203
+    },
+    "team_counts_sha256": "fe8a8bbdc986b86c3bba7aa689ad941c0ba4993d555a0e82d598e1848e5b7198"
+  },
+  {
+    "allowed_earlier_games": [],
+    "chances": 166,
+    "counts_sha256": "721c4785a58266d995b9dc9a9b8876f61e712a0df1ef3bea70f93623bbe644b6",
+    "excluded": [
+      114243,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "68bc0a27cd1724baea371d34c2cad09b3390f3f345e76f7df98032b841feeced",
+      "interactions": "369f8ccec9699e3cd277348b95469a42ee91c1bb52b847c3e1a453171cf611b9",
+      "role": "a5ca36bda9989659f02c6cfdf7a1c5d210424b94ffdc2ec7d19c36ff2ff15ced",
+      "shoot": "2ffc226ac9cdf6228a8ae23ab017916cf8311ecedd89c9f0b6e0826b41dc8ccf"
+    },
+    "game": 114243,
+    "rows": 5657,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3602,
+      "active_role": 5599,
+      "active_shoot": 5579,
+      "carrier20": 3211,
+      "help_shooter_profile": 813,
+      "offball20_all": 1468,
+      "scheme20": 4303
+    },
+    "team_counts_sha256": "e80bf2805739d5145665fdec3fb1efa63803c11fa6e781a48f9dc6a863a6bd76"
+  },
+  {
+    "allowed_earlier_games": [
+      114243
+    ],
+    "chances": 159,
+    "counts_sha256": "c636d8f6f3648544cb9ce455a895dcdadc3e5baeb0e7b814eefb106db765aacd",
+    "excluded": [
+      114234,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "1eea0b9352a7bc7757ab7a384c007a07b6c2c1cc281ac42f25a0d4b6195e5a2b",
+      "interactions": "1b165c236fa7930b1f2a9776336826688b4231e45e91fc082d4777b3f6a62cfc",
+      "role": "6d3d8d5a462acbd5e03dfe9d2a4e4110da73622b50fbf6fde48fa1cd798ef9af",
+      "shoot": "93ac704e89a49924efb3c6e3c5de786b5e07799fdf3a65f717a01788fb01f997"
+    },
+    "game": 114234,
+    "rows": 5217,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3223,
+      "active_role": 5113,
+      "active_shoot": 5086,
+      "carrier20": 3146,
+      "help_shooter_profile": 910,
+      "offball20_all": 2260,
+      "scheme20": 4183
+    },
+    "team_counts_sha256": "24374d81740a6f0e1836e23cec288daf99fa67dcf0ce6e8e358bee7f15c98917"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234
+    ],
+    "chances": 171,
+    "counts_sha256": "11a24e70416439fe7db9b944701d632d639749c7a122d120094cf1bdded6f15b",
+    "excluded": [
+      114169,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "461c6b25380f3ca59757c65644037905239ae8e06081e8ed220b9e7c3fae0526",
+      "interactions": "59304c59df71dc0ea7d8f2efc490b4d2c62bcdb23703bd22870701dc89782a6c",
+      "role": "e374c6b7b138c813b11a4896b038bf4a3ceebf92f2f33e0eaa980d4c4b59e16b",
+      "shoot": "33228807c5e52515cfccb7217cc9c8419fcb2272d505f0cf47e282fbb944fff5"
+    },
+    "game": 114169,
+    "rows": 5809,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3912,
+      "active_role": 5685,
+      "active_shoot": 5684,
+      "carrier20": 3577,
+      "help_shooter_profile": 1170,
+      "offball20_all": 2542,
+      "scheme20": 4728
+    },
+    "team_counts_sha256": "364b115e3b64d6d556074597a6e18cc7082313cef929a7f38c317dbf3f381684"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169
+    ],
+    "chances": 162,
+    "counts_sha256": "70edad4fac7ccadee9dd915921bef0f7d5e4feaa04f134481e9f4d354682def1",
+    "excluded": [
+      114099,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "e9f176aefd54fc03a0970fce97fba8d36129e903caea466e455291c4c27b0d9b",
+      "interactions": "c63a3eb736b538c4614ab7308912a7aff3079aedaed000cce3c8c3be81b22e71",
+      "role": "1e2c43f1f66f55c5661c9d21dd74c6e20689596fdd8917ce3c5432d252ab4b9d",
+      "shoot": "56b93762cb486fd354ca8be091138c39539ea52b8ab4289b6ae826705fd941b4"
+    },
+    "game": 114099,
+    "rows": 5457,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3312,
+      "active_role": 5439,
+      "active_shoot": 5429,
+      "carrier20": 3207,
+      "help_shooter_profile": 1103,
+      "offball20_all": 2522,
+      "scheme20": 4114
+    },
+    "team_counts_sha256": "29b92d5f469c1acd5f71f46093d73fe36e855b43575a1a9f21bc569617a6c66e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099
+    ],
+    "chances": 150,
+    "counts_sha256": "c4dcc749e4059dd126ba244d902d8a7e93543e0f370e14c2b80ed6c3dee98cc0",
+    "excluded": [
+      114086,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "71c82201bcafcb9c01d94697975916420e6b892489d45335c556cf67ae5b791b",
+      "interactions": "67512d47d138b37ac94b71ee744fb18ab986538c63b3ce4fc80d4c0aef6746dc",
+      "role": "6d122851b8a5c7723211f6efaf79e752cdc1e68539bb87d6115450b3d58a9b30",
+      "shoot": "937c0db37f025e7b9d3e1e1de589556f1b74f111f916aa327e1f5cb77e6a7787"
+    },
+    "game": 114086,
+    "rows": 5704,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3588,
+      "active_role": 5609,
+      "active_shoot": 5597,
+      "carrier20": 2922,
+      "help_shooter_profile": 962,
+      "offball20_all": 1435,
+      "scheme20": 4462
+    },
+    "team_counts_sha256": "2310044649c7fa713327b44e2947af656932314c235e455e959d18c4db4577bc"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086
+    ],
+    "chances": 167,
+    "counts_sha256": "3bb23c08157619be046003deb52abbc6e99540db12355a29b12dea1a95d18796",
+    "excluded": [
+      178442,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "067edc9207dba4b16fc29174a390757cb1e023474b96deb95f99fbeb97ea1446",
+      "interactions": "7b11eb91f38c55f4fbff3dd27f03f33fe2636acd0abc6a1afd8a280dbaca1e9a",
+      "role": "9246d9c4c28934507f704ee3efa3c25a276d8b93e8cec0c7c39316fe396ebe72",
+      "shoot": "247d4f97eda349a93d5d760c05e0ad6f60294f7635437000ffcce32ba222ab93"
+    },
+    "game": 178442,
+    "rows": 5696,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3682,
+      "active_role": 5600,
+      "active_shoot": 5600,
+      "carrier20": 3479,
+      "help_shooter_profile": 1153,
+      "offball20_all": 2794,
+      "scheme20": 4506
+    },
+    "team_counts_sha256": "1cfd6f0c8d6a11eb29a12ff4442dca73404f81de55e98564775bcc96e8f5708e"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442
+    ],
+    "chances": 154,
+    "counts_sha256": "164dc2a844ca639dbc918e170542a79f186561f12387de73c29617f96518787f",
+    "excluded": [
+      179612,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "526b555b87c18c4aa0226e6e53ea94ed9b0e50c490cb7f86d5eabf48f028c80f",
+      "interactions": "2ddbabe2fcc32e1160ce7aa6528d2b302f45bb8ffe4ede7ebc236b21d705e791",
+      "role": "fcfd927d42ac7d6aebc4518f805d3a9e8109f6771d742a6cb6c9f5c2510ac284",
+      "shoot": "beade01ce3516512556e071aac0a422edabcf09565b6c89f9acabe6e2f0da4d7"
+    },
+    "game": 179612,
+    "rows": 5537,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3507,
+      "active_role": 5529,
+      "active_shoot": 5511,
+      "carrier20": 2861,
+      "help_shooter_profile": 737,
+      "offball20_all": 1805,
+      "scheme20": 4375
+    },
+    "team_counts_sha256": "9683d9721ceae5231e4c20a25b1822c08393e19c170194a664a87a66087c6a7c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612
+    ],
+    "chances": 150,
+    "counts_sha256": "79c6a3cb79043e6fe54c21b04ffbf720ce80ad3854fbae3a8d679c4e58efda8f",
+    "excluded": [
+      184439,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "8199a130327289331d84d235765ef080cf707b9cd87e0af6fb4babc5af66094e",
+      "interactions": "b1c805d6f805f0e220984c32c16b4fe4040bc1a89ae4fbf4620663e6a5f65785",
+      "role": "71496203461b68dfb4d23a3f7d17c8849beaee4e47189b847dcb6845cbfa08d9",
+      "shoot": "711ad3af9a08f6231224ff74f33b1cb064c9df27f7ae77f3e3ddacd99196dca1"
+    },
+    "game": 184439,
+    "rows": 5043,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3137,
+      "active_role": 4943,
+      "active_shoot": 4938,
+      "carrier20": 3001,
+      "help_shooter_profile": 1125,
+      "offball20_all": 1766,
+      "scheme20": 4140
+    },
+    "team_counts_sha256": "2f7a96159c05ff38d42a6d76132cfe907e8e3ab4dd7f6be85690e42a01470f2c"
+  },
+  {
+    "allowed_earlier_games": [
+      114243,
+      114234,
+      114169,
+      114099,
+      114086,
+      178442,
+      179612,
+      184439
+    ],
+    "chances": 148,
+    "counts_sha256": "bf1aff6f470ed9d00c2ff7e20511b63a708d1ab1b471072099ead89fdf7d8df9",
+    "excluded": [
+      188630,
+      191313
+    ],
+    "feature_sha256": {
+      "full": "02f950638096096a5ec3077cda27df3f7ee07c515c16deab385044f6da53746b",
+      "interactions": "54bd080afaed72147137bacbc702d7d039affc1671077082caccd1aa9fc38b8e",
+      "role": "efd78f43ba5d2fd0c6f19b97c765beff88822e9676ccd7087e39f6282f8d8618",
+      "shoot": "edf4e2583b29c947be8001b32ac6cf6fa4dfeb12d82e45d2acdbdd01c22e5cc5"
+    },
+    "game": 188630,
+    "rows": 5690,
+    "same_game_rule": "endFrame strictly before chance startFrame",
+    "support": {
+      "active_interactions": 3521,
+      "active_role": 5689,
+      "active_shoot": 5680,
+      "carrier20": 3931,
+      "help_shooter_profile": 1219,
+      "offball20_all": 2297,
+      "scheme20": 5134
+    },
+    "team_counts_sha256": "82091042bff3cfee8a6774665fbd48ff83ea68d86c839e8eb247abd7838a8ec3"
+  }
+]

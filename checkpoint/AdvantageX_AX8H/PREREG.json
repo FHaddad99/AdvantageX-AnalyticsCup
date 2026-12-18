@@ -1,0 +1,28 @@
+{
+ "stage": "AX8H",
+ "written_utc": "2026-12-18T20:07:48Z",
+ "title": "Court-zone value and inside-out (Fadi request 20:06 UTC), half-court",
+ "zones": {
+  "definition": "rim-relative geometry in provider feet: RA = within 4.1 ft of the rim; PAINT = |y| <= 8 and within 15 ft of the rim along the court; C3 = within 4.6 ft of the rim line toward the baseline side and |y| >= 21.65; AB3 = beyond 23 ft and not in the corner band; MID = the rest",
+  "calibration": "boundaries chosen before any test to match SkillCorner's own region labels on 3,970 pass and shot locations in the ten games (96.9% agreement); checked again in validate.py",
+  "zone_values": "league points per shot from the season shot aggregates (326 players, about 37,500 attempts; includes these ten games): RA 1.353, PAINT 0.982, MID 0.809, C3 1.131, AB3 1.052"
+ },
+ "H1_zone_weighted_ground": {
+  "base": "AX8G units, target and kept model M4 (movement + ball-handler spacing + passes + dribbling)",
+  "feature": "state function s6 = zone value at the player's location; for each role (handler, off-ball) the summed 1 s change in s6 (2 features). Pass transfer gets the same term (receiver's s6 at the catch minus the passer's s6 at release, summed per window).",
+  "M5": "M4 + the 3 zone features",
+  "keep_rule": "kept if M5 lowers held-out MSE versus M4 (leave-one-game-out) with the 95% whole-game bootstrap interval (2,000 draws, seed 62091) entirely below 0 and in at least 7 of 10 games",
+  "if_kept": "viewer value added uses M5"
+ },
+ "H2_inside_out": {
+  "units": "half-court three-point attempts with SkillCorner shotQuality (shots table, three = true)",
+  "exposure": "paint touch = a SkillCorner touch in the same chance that starts in RA or PAINT or ends there (location / endLoc), starting within the 6 s before the shot's release and before the shooter's own touch",
+  "outcome": "shotQuality (0-100); secondary: closestDefDist (ft)",
+  "controls": "corner versus above the break, catch-and-shoot, shot clock at release",
+  "test": "OLS coefficient on paint touch, whole-game bootstrap 95% interval (2,000 draws, seed 62092); significant if it excludes 0",
+  "mechanism_descriptive": "defenders in RA or PAINT at the frame the paint touch starts versus at other touch starts (same chances)",
+  "if_significant": "the viewer labels a three as inside-out when a paint touch preceded it, and the finding is stated"
+ },
+ "stop_rule": "anything that fails is reported only",
+ "not_claimed": "not causal (teams that reach the paint may differ); ten games; zone values are league averages, not player-specific"
+}

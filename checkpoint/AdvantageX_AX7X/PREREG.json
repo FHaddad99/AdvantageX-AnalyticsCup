@@ -1,0 +1,23 @@
+{
+ "stage": "AX7X",
+ "written_utc": "2026-12-18T08:56:20Z",
+ "title": "Expected advantage and expected capitalization baselines, per-play scores, and individual values with shrinkage and a reliability gate",
+ "design_facts_known_before_lock": "Exposure only (no outcomes): 199 ball handlers and 202 nearest defenders; 174/177 appear in one game, 25 in two. 87 ball handlers and 116 defenders have >= 75 states in both game halves (periods 1-2 vs 3-4). So reliability must be tested within games.",
+ "units": "every AX6F state t whose chance also has a state at t+25 frames (1 s)",
+ "measures": {
+  "DEF": "defensive recovery over expected. y = separation(t+1 s) - separation(t), only where the ball handler is the same at t+1 s; attributed to the defender nearest the ball handler at t; value = -(y - expected y), in ft per second (positive = closed more than expected)",
+  "OFF": "advantage creation over expected. y = EP(t+1 s) - EP(t) with HLGS held EP; attributed to the ball handler at t; value = y - expected y",
+  "CAP": "capitalization over expected. y = xrest(t) (AX7C luck-free value of the rest of the possession); attributed to the ball handler at t; value = y - expected y"
+ },
+ "expected_models": "for each measure, leave-one-game-out fits on the other nine games: HGB (HistGradientBoostingRegressor max_iter 200, learning_rate 0.05, max_leaf_nodes 31, min_samples_leaf 100, random_state 0) and OLS, both on the 19 AX6F state features + EP(t). Use HGB if its held-out MSE is lower than OLS in >= 7 of 10 games, else OLS. Report held-out R2 of the chosen model.",
+ "per_play": "chance-level mean of each value; reported descriptively and shown in the viewer only for measures whose expected model has held-out R2 > 0",
+ "individuals": {
+  "estimate": "player mean value; standard error clustered by chance",
+  "shrinkage": "DerSimonian-Laird between-player variance tau2 over players with >= 150 states; empirical-Bayes shrunk value = mean * tau2 / (tau2 + SE2)",
+  "heterogeneity": "Cochran Q test, p < 0.05",
+  "reliability": "players with >= 75 states in each half (periods 1-2 vs 3-4): Pearson r of half means, permutation p (10,000 shuffles of second-half values, seed 62031), Spearman-Brown 2r/(1+r)",
+  "publish_rule": "individual values for a measure are published only if Q p < 0.05 AND permutation p < 0.05 AND Spearman-Brown >= 0.5; then shrunk values with 95% intervals for players with >= 150 states, as ranges. Otherwise no individual values for that measure."
+ },
+ "caveats": "Halves share the opponent and the game, so within-game reliability overstates cross-game stability. Defender credit goes to the nearest defender at t even when help closes the gap. Associational.",
+ "bootstrap": "league-level intervals: whole-game bootstrap 2,000 draws, seed 62031"
+}

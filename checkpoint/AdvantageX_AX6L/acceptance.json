@@ -1,0 +1,18 @@
+{
+  "ax6f_parity_models": 8,
+  "calibration_gradient_inf_max": 8.771500371744784e-11,
+  "calibration_receipts": 17,
+  "forward_states": 38330,
+  "metric": 0.0,
+  "outgame_profile_audits": 170,
+  "prob_sum": 4.440892098500626e-16,
+  "regime_counts": [
+    2621,
+    9650,
+    23291,
+    19451
+  ],
+  "result": "PASS",
+  "role_gradient_inf_max": 8.507276924585305e-08,
+  "role_receipts": 136
+}

@@ -1,0 +1,2 @@
+# R4A decision ledger
+Executed initial exploratory held-game comparison of seven specifications; mean baseline wins RMSE. No model frozen. Fixed alpha=100 and prior strength=20 are provisional, not optimized. M4 deferred due to unresolved aggregate overlap. Preserve negative results. Continuity V2 unchanged. Next R4B target decomposition and nested evaluation; no prescriptive ranking until qualified. Python NumPy dependency added, prior stages unchanged.

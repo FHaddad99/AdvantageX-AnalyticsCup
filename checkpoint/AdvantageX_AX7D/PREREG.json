@@ -1,0 +1,15 @@
+{
+ "stage": "AX7D",
+ "written_utc": "2026-12-18T08:10:47Z",
+ "title": "Recovery speed: how long an offensive edge lasts",
+ "question": "How much of a moment's near-term edge still shows up in what the possession produces, as a function of how long until the possession's next shot? The fade rate is the league's defensive recovery speed (bend but not break).",
+ "states": "AX6F authenticated state set (55,013 usable 5 Hz states, 10 games).",
+ "inputs": {"edge": "e = HLGS held near-term EP minus its training-fold mean", "target": "xrest from AX7C (shotQuality expected points of the rest of the possession, + FT x pooled FT%)", "tau": "seconds from the state to the start of the possession's next shot (any later chance of the same possession); states with no later shot in the possession form a separate 'no shot' group"},
+ "descriptive": "carry-over slope of xrest on e within tau bins [0,1), [1,2), [2,4), [4,8), [8,inf) and 'no shot', with whole-game bootstrap 95% intervals (10,000 draws, seed 62031)",
+ "models": {"C0": "xrest = a + g(no shot) + b*e  (constant carry, no decay)", "C1": "xrest = a + g(no shot) + b*e*exp(-tau/h) for shot states, b_ns*e for no-shot states; h chosen on grid 0.25..20 s (80 log-spaced values) by training-fold least squares"},
+ "evaluation": "leave-one-game-out (10) and forward (games with >=3 earlier games); per-state squared error vs xrest; whole-game bootstrap",
+ "rule": "decay is supported if C1 beats C0 on held MSE in >= 7 of 10 games, the held interval of C1-C0 is below 0, and the forward mean difference is below 0. If supported, report the half-life ln2*h with a 2,000-draw whole-game bootstrap interval.",
+ "stop_rule": "if not supported, report the bin slopes descriptively and claim no half-life",
+ "caveat": "tau is a future quantity and depends on the edge (strong edges are used sooner); the result describes how edges that were used after tau seconds carried over, not a causal effect of waiting.",
+ "limits": "Ten games; intervals resample whole games."
+}

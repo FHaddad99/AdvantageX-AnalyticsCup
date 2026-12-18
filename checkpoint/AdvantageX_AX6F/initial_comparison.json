@@ -1,0 +1,11 @@
+{
+  "initial_model_split_arrays_exact": 16,
+  "initial_model_split_metrics_exact": 16,
+  "initial_prediction_sha256": "f306acef3af533d90cb31163a04e9a80665e1bece2211d071e95fd7eb262c690",
+  "initial_summary_sha256": "8f0dff5d17a3149fc8cc52dae273c2042014df0efb3f01a1e29d7b9958f2f834",
+  "status": "PASS",
+  "supplementary_models": [
+    "hurdle_local_role_shoot",
+    "hurdle_local_role_combined"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "stage": "AX8C",
+ "written_utc": "2026-12-18T19:11:26Z",
+ "title": "Movement value added for each attacker (Fadi request 19:10 UTC), half-court",
+ "question": "Does what each attacker does with their own movement (gaining space from their defender, getting closer to the rim, gaining space beyond the arc) explain how the team's advantage changes over the next second, beyond what the situation already predicts? If so, credit each attacker continuously with their share.",
+ "advantage": "HLGS held near-term EP (AX6M; calibrated in half-court, AX7V). Leave-own-game-out predictions, so a game's own outcomes never enter its EP.",
+ "units": "AX6F states t in half-court chances (AX7Z HC scope) with a state at t+25 frames (1 s) in the same chance and finite EP at both",
+ "target": "y = EP(t+1 s) - EP(t)",
+ "player_state_functions": {"s1": "own space: distance (ft) to the nearest defender", "s2": "closeness to the rim: minus distance (ft) to the rim", "s3": "space beyond the arc: s1 if distance to rim > 22.15 ft, else 0"},
+ "movement_features": "for each role r in {ball handler at t, off-ball at t}: sum over attackers in that role of s_k(t+1 s) - s_k(t), k = 1..3 (6 features). Because these are differences of state functions they add up exactly over shorter steps, so the fitted model can be applied every 0.2 s and summed.",
+ "models": {"M0 baseline": "OLS on the 19 AX6F state features + EP(t) (expected change given the situation)", "M1": "M0 + the 6 movement features", "M1_off": "M0 + the 3 off-ball movement features only (tests Fadi's off-ball idea)"},
+ "validation": "leave-one-game-out over the 10 games; pooled held-out MSE; whole-game bootstrap (2,000 draws, seed 62041) of the relative MSE change",
+ "keep_rule": "the movement block is kept if M1 lowers held-out MSE versus M0 with the 95% interval of the relative change entirely below 0 and in at least 7 of 10 games. The off-ball block is reported by the same rule.",
+ "value_added": "if kept: for each attacker at each 0.2 s step, VA = coefficients(role at step start) dot (s(t+0.2) - s(t)), using coefficients fitted on all ten games; cumulative over the possession. Units: change in the team's expected points over the next 3 s attributed to that player's movement.",
+ "stop_rule": "if the movement block fails, the viewer shows no value-added numbers as model output; it may show them only labelled descriptive, with the failed test stated",
+ "not_claimed": "not causal; not a player rating (the AX7X/AX7Z reliability gate failed); passes and shots are not credited to individuals beyond the movement they involve",
+ "limits": "ten games; EP horizon 3 s; positions rounded to 0.1 ft in the viewer"
+}

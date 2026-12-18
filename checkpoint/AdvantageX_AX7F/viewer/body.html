@@ -1,0 +1,32 @@
+<div class="ax">
+<header id="top">
+<p class="cap">AdvantageX · SkillCorner × PySport Analytics Cup 2.0 (basketball) · Stage AX7F · 18 Dec 2026</p>
+<h1>Watch an advantage appear and the defence bend it back</h1>
+<p class="lede">Half-court sets only: SkillCorner's transition chances are excluded from every baseline and percentile (AX7Z). Pick a possession and press play. The court shows the ten players every 0.2 seconds, with the offence attacking right. Below it, the live advantage line shows the expected points of the next 3 seconds. The recovery traces show the ball handler's separation and how far the primary defender stays goal-side. Only measures that passed the validity checks are shown. The eight possessions were chosen by a rule fixed in advance: the three biggest separation advantages, the two clearest beaten defenders, and three at random.</p>
+</header>
+<section id="viewer-sec">
+<div class="card" id="viewer-card" data-embeddable>
+<div class="vx-plays" data-draw="playbtns" data-source="plays"></div>
+<p class="cap" data-draw="playinfo" data-source="plays"></p>
+<p class="cap" data-draw="pscore" data-source="pscores"></p>
+<div class="vx-ctrl" data-draw="controls" data-source="states"></div>
+<div class="vx-court" data-draw="court" data-source="states"></div>
+<div class="legend"><span><span class="sw" data-sw="0"></span>Offence</span><span><span class="sw" data-sw="1"></span>Defence</span><span>Ringed dot: ball handler</span></div>
+<h3>Live advantage (expected points in the next 3 s)</h3>
+<p class="cap vx-flag" id="vx-trans" hidden>Transition possession: the line understates the offence here by about 0.13 (flagged, not corrected).</p>
+<div class="chart" data-draw="epline" data-source="states" style="min-height:170px"></div>
+<h3>Recovery traces</h3>
+<div class="legend"><span><span class="sw" data-sw="muted"></span>Separation the league would expect now, given the moment 1 s earlier</span><span><span class="sw" data-sw="2"></span>Ball handler separation (advantage at 9 ft or more; half closed in about 1.2 s)</span><span><span class="sw" data-sw="3"></span>Primary defender goal-side margin (beaten at 0.45 ft or less; half recovered in about 1.6 s)</span></div>
+<div class="chart" data-draw="traces" data-source="states expected" style="min-height:190px"></div>
+</div>
+</section>
+<section id="how">
+<h2>How to read it</h2>
+<ul>
+<li><b>Advantage line.</b> It is calibrated overall and in every game (AX7V). Spikes are usually short: an edge only pays off if it is used within about a second (AX7D).</li>
+<li><b>Recovery traces.</b> These come from positions alone, with no model. When separation jumps past 9 feet, watch how quickly it falls back. Across the league, half of that space is gone in about 1.2 seconds.</li>
+<li><b>Above or below expectation.</b> The grey dashed line is where the league would expect the separation to be, given the situation a second earlier, including how fast the defenders were reacting (AX7X/AX7Y). Below it, the defence closed faster than expected. The line under the play buttons gives the whole possession's score and its percentile among about 1,500 possessions. These are descriptive. Individual player values did not pass the reliability test, so none are shown.</li>
+<li><b>Not shown:</b> team, player or defender ratings (ten games can't support them) and the withdrawn suppression gap.</li>
+</ul>
+</section>
+</div>

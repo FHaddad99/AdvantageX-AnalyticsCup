@@ -1,0 +1,15 @@
+{
+ "stage": "AX8E",
+ "written_utc": "2026-12-18T19:40:37Z",
+ "title": "Value of team spacing for half-court possessions (Fadi request 19:40 UTC)",
+ "question": "Do half-court possessions with better team floor spacing produce more expected points, judged by SkillCorner shot quality rather than makes?",
+ "units": "half-court chances (AX7Z HC) in the AX6F state set; spacing window = states from the chance's first state up to 1.0 s before its last state (the final second, where the shot itself happens, is excluded); at least 10 states (2 s) in the window",
+ "outcome": "xrest at the chance's first state (AX7C curve_predictions.npz): shot-quality expected points of the rest of the possession, free throws at the pooled FT%",
+ "spacing_features": {"F1": "off-ball spacing: mean over the window of the four off-ball attackers' mean distance to their nearest teammate (ft, capped 25)", "F2": "shooters spaced: mean over the window of the number of off-ball attackers beyond the arc (rim distance > 22.15 ft)", "F3": "floor area: mean over the window of the convex-hull area of the five attackers (sq ft)", "composite": "mean of F1-F3 standardised over all units"},
+ "baseline": "shot clock at the chance's first state, provider startType one-hot, window length (s)",
+ "P1_prediction": "leave-one-game-out OLS, baseline versus baseline + F1-F3; kept if held-out MSE is lower with the 95% whole-game bootstrap interval (2,000 draws, seed 62061) of the relative change entirely below 0 and in at least 7 of 10 games",
+ "P2_effect": "OLS of outcome on baseline + composite (standardised): coefficient = expected points per possession per 1 SD of spacing, 95% whole-game bootstrap interval (2,000 draws, seed 62062). Significant if the interval excludes 0. Also reported: top-third minus bottom-third composite, same bootstrap (descriptive).",
+ "display_rule": "if P1 is kept or P2 is significant: the viewer gets a live team-spacing line (F1, off-ball spacing) on the chart and each possession's spacing percentile. Otherwise the viewer is unchanged and the result is reported only.",
+ "not_claimed": "associational: play type shapes spacing (post-ups and drives compress the floor); not causal; ten games",
+ "limits": "per-possession outcome is noisy (AX7B); 10 games"
+}

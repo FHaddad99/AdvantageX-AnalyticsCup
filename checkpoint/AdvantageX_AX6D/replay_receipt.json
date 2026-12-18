@@ -1,0 +1,14 @@
+{
+  "candidate_archive_sha256": "b77e67befead4f5fb17c443ab033db5dc760db051f99c2e77f6957f4ca4f74d7",
+  "candidate_manifest_files": 280,
+  "exact_outputs": {
+    "acceptance.json": "ffd59a1c173e40fa13650c29206f650a2d1dd1d6dc3875de5adcce0ddccd1058",
+    "player_role_exposure.json": "569f68bf27c125f13a53f7721fcc462651a19946ec2b648b0921f437184f8672",
+    "predictions.npy.gz": "348ec7eb9ed957092a0dd7bb0756d41af8e8c73876653a0a38e2fa3c4dc31ff8",
+    "profiles.jsonl.gz": "a3e92bf4c11dc28596ea40763813dc08aa4123aee3c7b24d5696b73b7b99d07e",
+    "summary.json": "e6d85c8d37efe1f08541acbbdd2625371dba5382eb44a8e2f888e8686d4ce480"
+  },
+  "immutable_source_sha256": "58147c8849cde2ec2fca6f518f22d8cb09b7286c07bcdf4ebd569725a52e4534",
+  "scope": "AX6D build and independent validation from freshly extracted candidate; earlier stages authenticated, not rerun.",
+  "status": "PASS"
+}

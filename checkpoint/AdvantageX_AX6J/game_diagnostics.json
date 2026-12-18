@@ -1,0 +1,532 @@
+{
+  "comparisons": [
+    {
+      "bootstrap95": [
+        0.06303414160054355,
+        0.08901380325759653
+      ],
+      "family": "off_ball_screens",
+      "improved": 10,
+      "mean_game_ap_delta": 0.07691250806998412,
+      "mode": "held",
+      "n_games": 10
+    },
+    {
+      "bootstrap95": [
+        0.11318633685480078,
+        0.13288478224708894
+      ],
+      "family": "picks",
+      "improved": 10,
+      "mean_game_ap_delta": 0.12329298930051531,
+      "mode": "held",
+      "n_games": 10
+    },
+    {
+      "bootstrap95": [
+        0.0624424354327121,
+        0.12990709858484067
+      ],
+      "family": "handoffs",
+      "improved": 9,
+      "mean_game_ap_delta": 0.09816612409627319,
+      "mode": "held",
+      "n_games": 10
+    },
+    {
+      "bootstrap95": [
+        0.05769308273330027,
+        0.09431627002028493
+      ],
+      "family": "off_ball_screens",
+      "improved": 7,
+      "mean_game_ap_delta": 0.07782330882710574,
+      "mode": "forward",
+      "n_games": 7
+    },
+    {
+      "bootstrap95": [
+        0.10743891940503755,
+        0.12691403214090324
+      ],
+      "family": "picks",
+      "improved": 7,
+      "mean_game_ap_delta": 0.11708083302910645,
+      "mode": "forward",
+      "n_games": 7
+    },
+    {
+      "bootstrap95": [
+        0.07748814164681897,
+        0.14555516356059242
+      ],
+      "family": "handoffs",
+      "improved": 7,
+      "mean_game_ap_delta": 0.11603840935743696,
+      "mode": "forward",
+      "n_games": 7
+    }
+  ],
+  "cooccurrence_audit": "PASS",
+  "game_metrics": [
+    {
+      "causal_ap": 0.6945857442308851,
+      "family": "off_ball_screens",
+      "game": 114243,
+      "instant_ap": 0.6140942204408502,
+      "mode": "held",
+      "positive": 452,
+      "retrospective_ap": 0.653196564938353
+    },
+    {
+      "causal_ap": 0.6750977362369325,
+      "family": "picks",
+      "game": 114243,
+      "instant_ap": 0.5386495605984619,
+      "mode": "held",
+      "positive": 523,
+      "retrospective_ap": 0.7336355347142456
+    },
+    {
+      "causal_ap": 0.341127478151737,
+      "family": "handoffs",
+      "game": 114243,
+      "instant_ap": 0.29125915111679596,
+      "mode": "held",
+      "positive": 185,
+      "retrospective_ap": 0.40029651969766744
+    },
+    {
+      "causal_ap": 0.6284625437381699,
+      "family": "off_ball_screens",
+      "game": 114234,
+      "instant_ap": 0.586013468675107,
+      "mode": "held",
+      "positive": 381,
+      "retrospective_ap": 0.6481660218189338
+    },
+    {
+      "causal_ap": 0.705537194127914,
+      "family": "picks",
+      "game": 114234,
+      "instant_ap": 0.5798198359947091,
+      "mode": "held",
+      "positive": 551,
+      "retrospective_ap": 0.7228317713679132
+    },
+    {
+      "causal_ap": 0.3562252331200259,
+      "family": "handoffs",
+      "game": 114234,
+      "instant_ap": 0.33112976210093076,
+      "mode": "held",
+      "positive": 157,
+      "retrospective_ap": 0.4203452296837428
+    },
+    {
+      "causal_ap": 0.5535296802008545,
+      "family": "off_ball_screens",
+      "game": 114169,
+      "instant_ap": 0.47320163609033206,
+      "mode": "held",
+      "positive": 317,
+      "retrospective_ap": 0.5867196006737455
+    },
+    {
+      "causal_ap": 0.7785018046595701,
+      "family": "picks",
+      "game": 114169,
+      "instant_ap": 0.6535004943776013,
+      "mode": "held",
+      "positive": 703,
+      "retrospective_ap": 0.793508549295218
+    },
+    {
+      "causal_ap": 0.4239413917376844,
+      "family": "handoffs",
+      "game": 114169,
+      "instant_ap": 0.3003506234414353,
+      "mode": "held",
+      "positive": 130,
+      "retrospective_ap": 0.42849813887617616
+    },
+    {
+      "causal_ap": 0.6474964151414677,
+      "family": "off_ball_screens",
+      "game": 114099,
+      "instant_ap": 0.6116628499470661,
+      "mode": "held",
+      "positive": 364,
+      "retrospective_ap": 0.6521805069795555
+    },
+    {
+      "causal_ap": 0.7125562087347915,
+      "family": "picks",
+      "game": 114099,
+      "instant_ap": 0.5662493063583723,
+      "mode": "held",
+      "positive": 547,
+      "retrospective_ap": 0.7416385067848211
+    },
+    {
+      "causal_ap": 0.2839789744686964,
+      "family": "handoffs",
+      "game": 114099,
+      "instant_ap": 0.2919669843073536,
+      "mode": "held",
+      "positive": 98,
+      "retrospective_ap": 0.3349108282161552
+    },
+    {
+      "causal_ap": 0.7028933867933852,
+      "family": "off_ball_screens",
+      "game": 114086,
+      "instant_ap": 0.6340484236281002,
+      "mode": "held",
+      "positive": 403,
+      "retrospective_ap": 0.7155840295100574
+    },
+    {
+      "causal_ap": 0.7526541111542502,
+      "family": "picks",
+      "game": 114086,
+      "instant_ap": 0.6092723908112504,
+      "mode": "held",
+      "positive": 552,
+      "retrospective_ap": 0.7522438222972455
+    },
+    {
+      "causal_ap": 0.4598523961830838,
+      "family": "handoffs",
+      "game": 114086,
+      "instant_ap": 0.33112081248432634,
+      "mode": "held",
+      "positive": 164,
+      "retrospective_ap": 0.4480630653374258
+    },
+    {
+      "causal_ap": 0.5778267918433095,
+      "family": "off_ball_screens",
+      "game": 178442,
+      "instant_ap": 0.48543060166406166,
+      "mode": "held",
+      "positive": 398,
+      "retrospective_ap": 0.5805915539668022
+    },
+    {
+      "causal_ap": 0.754230207199587,
+      "family": "picks",
+      "game": 178442,
+      "instant_ap": 0.6564021720990442,
+      "mode": "held",
+      "positive": 669,
+      "retrospective_ap": 0.7710734159624799
+    },
+    {
+      "causal_ap": 0.40472290874201894,
+      "family": "handoffs",
+      "game": 178442,
+      "instant_ap": 0.27194537814935804,
+      "mode": "held",
+      "positive": 151,
+      "retrospective_ap": 0.43059028157958174
+    },
+    {
+      "causal_ap": 0.6354271220400954,
+      "family": "off_ball_screens",
+      "game": 179612,
+      "instant_ap": 0.5343538222495937,
+      "mode": "held",
+      "positive": 393,
+      "retrospective_ap": 0.6088736216563858
+    },
+    {
+      "causal_ap": 0.7068643215589753,
+      "family": "picks",
+      "game": 179612,
+      "instant_ap": 0.5862054296884674,
+      "mode": "held",
+      "positive": 621,
+      "retrospective_ap": 0.7536460872250066
+    },
+    {
+      "causal_ap": 0.46299971703224757,
+      "family": "handoffs",
+      "game": 179612,
+      "instant_ap": 0.3748091955832988,
+      "mode": "held",
+      "positive": 170,
+      "retrospective_ap": 0.5409660692295712
+    },
+    {
+      "causal_ap": 0.6821895660333713,
+      "family": "off_ball_screens",
+      "game": 184439,
+      "instant_ap": 0.5844586313654142,
+      "mode": "held",
+      "positive": 458,
+      "retrospective_ap": 0.6834993147539501
+    },
+    {
+      "causal_ap": 0.7574206406050548,
+      "family": "picks",
+      "game": 184439,
+      "instant_ap": 0.6438147822425208,
+      "mode": "held",
+      "positive": 740,
+      "retrospective_ap": 0.7665166280941149
+    },
+    {
+      "causal_ap": 0.3877292676623285,
+      "family": "handoffs",
+      "game": 184439,
+      "instant_ap": 0.25601855552418384,
+      "mode": "held",
+      "positive": 161,
+      "retrospective_ap": 0.44682250109810584
+    },
+    {
+      "causal_ap": 0.7109216820762355,
+      "family": "off_ball_screens",
+      "game": 188630,
+      "instant_ap": 0.6309398318995818,
+      "mode": "held",
+      "positive": 415,
+      "retrospective_ap": 0.7028242796171456
+    },
+    {
+      "causal_ap": 0.7465571558741788,
+      "family": "picks",
+      "game": 188630,
+      "instant_ap": 0.649145818111048,
+      "mode": "held",
+      "positive": 586,
+      "retrospective_ap": 0.7428581971851922
+    },
+    {
+      "causal_ap": 0.46071463844904087,
+      "family": "handoffs",
+      "game": 188630,
+      "instant_ap": 0.3229183914907255,
+      "mode": "held",
+      "positive": 130,
+      "retrospective_ap": 0.4414019586216188
+    },
+    {
+      "causal_ap": 0.6110557635770386,
+      "family": "off_ball_screens",
+      "game": 191313,
+      "instant_ap": 0.5210601290148649,
+      "mode": "held",
+      "positive": 321,
+      "retrospective_ap": 0.6224499179157936
+    },
+    {
+      "causal_ap": 0.8001348101114162,
+      "family": "picks",
+      "game": 191313,
+      "instant_ap": 0.6735645069760418,
+      "mode": "held",
+      "positive": 608,
+      "retrospective_ap": 0.8054078677833051
+    },
+    {
+      "causal_ap": 0.378933630335807,
+      "family": "handoffs",
+      "game": 191313,
+      "instant_ap": 0.2070455407215304,
+      "mode": "held",
+      "positive": 107,
+      "retrospective_ap": 0.4208677409123885
+    },
+    {
+      "causal_ap": 0.6381501613803806,
+      "family": "off_ball_screens",
+      "game": 114099,
+      "instant_ap": 0.6132636298859034,
+      "mode": "forward",
+      "positive": 364,
+      "retrospective_ap": 0.6182997255715955
+    },
+    {
+      "causal_ap": 0.6918456469896094,
+      "family": "picks",
+      "game": 114099,
+      "instant_ap": 0.5646776676576227,
+      "mode": "forward",
+      "positive": 547,
+      "retrospective_ap": 0.7315602836735957
+    },
+    {
+      "causal_ap": 0.3079165886175609,
+      "family": "handoffs",
+      "game": 114099,
+      "instant_ap": 0.2931001130054781,
+      "mode": "forward",
+      "positive": 98,
+      "retrospective_ap": 0.30241492693124444
+    },
+    {
+      "causal_ap": 0.6876510361157279,
+      "family": "off_ball_screens",
+      "game": 114086,
+      "instant_ap": 0.6267669101178691,
+      "mode": "forward",
+      "positive": 403,
+      "retrospective_ap": 0.7024804727271221
+    },
+    {
+      "causal_ap": 0.7414188945249198,
+      "family": "picks",
+      "game": 114086,
+      "instant_ap": 0.6023251267549032,
+      "mode": "forward",
+      "positive": 552,
+      "retrospective_ap": 0.7562583636029516
+    },
+    {
+      "causal_ap": 0.45052458512039567,
+      "family": "handoffs",
+      "game": 114086,
+      "instant_ap": 0.3221212257160964,
+      "mode": "forward",
+      "positive": 164,
+      "retrospective_ap": 0.4310690397075021
+    },
+    {
+      "causal_ap": 0.5661419287371189,
+      "family": "off_ball_screens",
+      "game": 178442,
+      "instant_ap": 0.4822541867917988,
+      "mode": "forward",
+      "positive": 398,
+      "retrospective_ap": 0.5827375956503114
+    },
+    {
+      "causal_ap": 0.7597873027946913,
+      "family": "picks",
+      "game": 178442,
+      "instant_ap": 0.6547444845621825,
+      "mode": "forward",
+      "positive": 669,
+      "retrospective_ap": 0.7845559136125427
+    },
+    {
+      "causal_ap": 0.38531808479008994,
+      "family": "handoffs",
+      "game": 178442,
+      "instant_ap": 0.2603485049007914,
+      "mode": "forward",
+      "positive": 151,
+      "retrospective_ap": 0.4117358607448428
+    },
+    {
+      "causal_ap": 0.636863883690353,
+      "family": "off_ball_screens",
+      "game": 179612,
+      "instant_ap": 0.531520998869708,
+      "mode": "forward",
+      "positive": 393,
+      "retrospective_ap": 0.599018089832721
+    },
+    {
+      "causal_ap": 0.7002115945971205,
+      "family": "picks",
+      "game": 179612,
+      "instant_ap": 0.585865675577842,
+      "mode": "forward",
+      "positive": 621,
+      "retrospective_ap": 0.7390520879504962
+    },
+    {
+      "causal_ap": 0.4616052635604924,
+      "family": "handoffs",
+      "game": 179612,
+      "instant_ap": 0.3692599206787785,
+      "mode": "forward",
+      "positive": 170,
+      "retrospective_ap": 0.5182286370903327
+    },
+    {
+      "causal_ap": 0.6850349747065118,
+      "family": "off_ball_screens",
+      "game": 184439,
+      "instant_ap": 0.5859769821167614,
+      "mode": "forward",
+      "positive": 458,
+      "retrospective_ap": 0.6758313907779069
+    },
+    {
+      "causal_ap": 0.7495819951156907,
+      "family": "picks",
+      "game": 184439,
+      "instant_ap": 0.6420493077428714,
+      "mode": "forward",
+      "positive": 740,
+      "retrospective_ap": 0.7613820604947246
+    },
+    {
+      "causal_ap": 0.3864461276479675,
+      "family": "handoffs",
+      "game": 184439,
+      "instant_ap": 0.24783669644523182,
+      "mode": "forward",
+      "positive": 161,
+      "retrospective_ap": 0.4472647059819013
+    },
+    {
+      "causal_ap": 0.7120614961949189,
+      "family": "off_ball_screens",
+      "game": 188630,
+      "instant_ap": 0.6313532458154038,
+      "mode": "forward",
+      "positive": 415,
+      "retrospective_ap": 0.7009396689650309
+    },
+    {
+      "causal_ap": 0.7449425134506978,
+      "family": "picks",
+      "game": 188630,
+      "instant_ap": 0.645130157108937,
+      "mode": "forward",
+      "positive": 586,
+      "retrospective_ap": 0.7410003664508265
+    },
+    {
+      "causal_ap": 0.46129571756947274,
+      "family": "handoffs",
+      "game": 188630,
+      "instant_ap": 0.32005913067182074,
+      "mode": "forward",
+      "positive": 130,
+      "retrospective_ap": 0.432857074132345
+    },
+    {
+      "causal_ap": 0.6110557635770386,
+      "family": "off_ball_screens",
+      "game": 191313,
+      "instant_ap": 0.5210601290148649,
+      "mode": "forward",
+      "positive": 321,
+      "retrospective_ap": 0.6224499179157936
+    },
+    {
+      "causal_ap": 0.8001348101114162,
+      "family": "picks",
+      "game": 191313,
+      "instant_ap": 0.6735645069760418,
+      "mode": "forward",
+      "positive": 608,
+      "retrospective_ap": 0.8054078677833051
+    },
+    {
+      "causal_ap": 0.378933630335807,
+      "family": "handoffs",
+      "game": 191313,
+      "instant_ap": 0.2070455407215304,
+      "mode": "forward",
+      "positive": 107,
+      "retrospective_ap": 0.4208677409123885
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "stage": "AX8B",
+ "written_utc": "2026-12-18T18:12:38Z",
+ "title": "Analytics viewer: live offensive advantage and defensive recovery, half-court only (Fadi decision 18:11 UTC)",
+ "why": "AX7X-AX8A showed that outcome and value layers cannot be validated with ten games. The viewer becomes a pure geometry tool: what advantage the offence has at each moment and how the defence closes it, drawn live as the play runs.",
+ "displayed": {
+  "ball_handler_separation": "distance (ft) from the ball handler to the nearest defender; offence has a space advantage at >= 9.04 ft (AX7E 90th percentile)",
+  "goal_side_margin": "nearest defender's goal-side margin (ft): |handler - rim| - |defender - rim|; the defender is beaten at <= 0.455 ft (AX7E 10th percentile)",
+  "most_open_teammate": "distance (ft) from the most open off-ball attacker to the nearest defender",
+  "advantage_windows": "each time the offence crosses a threshold for two samples in a row, the window lasts until the measure returns past the threshold (defence recovered) or the ball leaves the handler (pass or shot)"
+ },
+ "not_displayed": ["near-term expected points line", "possession scores against expectation and percentiles", "any team, player or defender rating", "any outcome or value claim"],
+ "data": "raw SkillCorner 25 fps tracking sampled every 0.2 s from frontcourt arrival to the end of the chance; ball handler = attacker within 4 ft of the ball (none while the ball is in the air); coordinates mirrored so the offence attacks the right rim",
+ "selection": {
+  "pool": "half-court chances (provider transition false, usable true) with at least 25 AX6F states, all 10 games",
+  "rule": "per game, sorted by chance id, numpy default_rng(62031): 3 chances with an AX7E separation onset, 2 with a beaten-defender onset (not already chosen), 1 with neither; up to 60 possessions; the viewer shows all of them",
+  "no_cherry_picking": "rule written before any chance was looked at"
+ },
+ "checks": "at every sample that coincides with an AX6F state, the handler and separation must match the state table (separation exactly when the handler matches); replay byte-identical"
+}

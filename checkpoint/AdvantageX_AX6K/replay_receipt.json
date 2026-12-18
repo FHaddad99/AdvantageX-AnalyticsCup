@@ -1,0 +1,26 @@
+{
+  "candidate_payloads": 372,
+  "candidate_sha256": "1808484561ef2947f17c99a3b3dc0b200452527d32f4b93f09888f86e8dd14d7",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python reproduce.py MASTER --ax6k",
+  "log": "PASS: 372 checkpoint files and immutable source authenticated\nPASS: R1/R2A six outputs exact\nPASS: AX6K nine outputs exact\n",
+  "numpy": "2.3.5",
+  "outputs": {
+    "acceptance.json": "8663d5de6fa1549e6d71f9cfada04ed152c738c927d38afc7210bd4fda086faa",
+    "diagnostics.json": "5ff96911c1b73948ac590621c85ce3735b68a617126a7477533b8869a875630e",
+    "grid.json": "b0f8da1c7aa4992e202eacef95881195edbc30eeacc6c105666a8482cfc79579",
+    "grid_metrics.json": "0e5852e1e7801b29222aea359097ecbe0a3640b5b3c79b8109fc6947f0ee1a03",
+    "linkage_rows.json": "74a583146bfdf49f10f550e34854e49e7818829c36d39b02f3135e8b77c47074",
+    "linkage_summary.json": "ee0de342e24863e79391e024abfbc6d21892021cb0183f5550d4e245c640abd9",
+    "selection.json": "8063a98f91fa4322632ca0a9a99eb46b81b031793cbd6449e760f01efee73e32",
+    "summary.json": "75b942ca00126a7f63e56a68a7f7d31732813834c63cce1facec42a273db4dba",
+    "triggers.json": "64613dd8d44c17a99b2e223a3f1c3a06ca1f2346819f88b4191946e49f1cc6f3"
+  },
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "scope": "Fresh candidate archive extraction, manifest and raw source authentication, R1/R2A six outputs and AX6K nine outputs exact. Cached prerequisite AX6J scores and AX3C states authenticated, intermediate stages not recomputed.",
+  "source": {
+    "bytes": 363220166,
+    "name": "Master_Data.zip",
+    "sha256": "58147c8849cde2ec2fca6f518f22d8cb09b7286c07bcdf4ebd569725a52e4534"
+  },
+  "status": "PASS"
+}

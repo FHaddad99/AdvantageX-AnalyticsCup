@@ -1,0 +1,17 @@
+{
+ "stage": "AX7Z",
+ "written_utc": "2026-12-18T09:25:50Z",
+ "title": "Half-court only as the default scope: reruns of the headline results without fast breaks",
+ "why": "Fadi: fast breaks are fundamentally different plays; advantages must be measured in half-court sets only. Earlier stages flagged transition (AX7V) or used it as a sensitivity check, but kept it in AX7W, AX7X and AX7Y.",
+ "scope": {
+  "HC (primary, new default)": "drop every chance whose provider field chance.transition is true (Provider_Docs chances.md: 'True if the chance is a transition'); 3,097 of 55,013 states",
+  "HC2 (sensitivity, early offence)": "HC, and also drop states with shot clock >= 18 s in chances that start from a live ball (startType FGDRB, FTDRB, TO), to remove secondary breaks the provider may not flag"
+ },
+ "reruns": {
+  "suppression": "AX7W code unchanged except rows restricted to scope (primary state f0 in scope); same decision rule",
+  "expected_baselines_and_individuals": "AX7Y code unchanged except every measure mask is ANDed with the scope (training, evaluation and attribution); same keep rule and same individual gate",
+  "already_measured_half_court": "AX7V reported half-court variants for line calibration, recovery T50 and edge carry; collected here as the half-court results"
+ },
+ "implementation": "the AX7W and AX7Y build sources are read, their sha256 checked, a documented scope patch inserted, and executed into OUT/<scope>/<stage>",
+ "consequence": "HC results become the headline numbers in README, viewer and CONTINUE.md; differences from the all-chance results are reported"
+}

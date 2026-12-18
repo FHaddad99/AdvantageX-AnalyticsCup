@@ -1,0 +1,9 @@
+{
+  "direct": 35298,
+  "max_aggregate_reconciliation_error": 1.2789769243681803e-13,
+  "max_rate_reconciliation_error": 4.884981308350689e-15,
+  "max_saved_conservation_error": 7.632783294297951e-16,
+  "player_side_groups": 404,
+  "status": "PASS",
+  "transitions": 50760
+}

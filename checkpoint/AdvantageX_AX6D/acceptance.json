@@ -1,0 +1,43 @@
+{
+  "forward_model_rmse_reconciled": 3,
+  "forward_states": 38330,
+  "model_rmse_reconciled": 6,
+  "paired_geometry": {
+    "combined": {
+      "bootstrap_95_mse_delta": [
+        -0.00013262327353243307,
+        0.00228511738759962
+      ],
+      "games_improved": 4,
+      "mse_delta": 0.0010872014353112585
+    },
+    "personnel": {
+      "bootstrap_95_mse_delta": [
+        -0.0006193172225070536,
+        0.0012180169837871292
+      ],
+      "games_improved": 3,
+      "mse_delta": 0.0003370903274520858
+    },
+    "pregame_combined": {
+      "bootstrap_95_mse_delta": [
+        -2.0847134460166395e-06,
+        0.4949003011014887
+      ],
+      "games_improved": 4,
+      "mse_delta": 0.16598631698449154
+    },
+    "scheme": {
+      "bootstrap_95_mse_delta": [
+        -0.0003578538241120529,
+        0.0011058673608679529
+      ],
+      "games_improved": 5,
+      "mse_delta": 0.0003390483562751475
+    }
+  },
+  "profile_snapshots_checked": 1581,
+  "rows": 55013,
+  "status": "PASS",
+  "strict_prior_source_reconciliation": "all chance snapshots"
+}

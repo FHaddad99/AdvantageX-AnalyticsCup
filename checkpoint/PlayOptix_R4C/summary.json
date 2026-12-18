@@ -1,0 +1,132 @@
+{
+  "drive_blowby": {
+    "models": {
+      "aggregate_sensitivity": {
+        "brier": 0.17782088194849005,
+        "games_better": 7,
+        "logloss": 0.5412350003885406
+      },
+      "baseline": {
+        "brier": 0.17883745250241273,
+        "games_better": 0,
+        "logloss": 0.5443347714140517
+      },
+      "geometry": {
+        "brier": 0.17901627430785397,
+        "games_better": 7,
+        "logloss": 0.5452329668148709
+      },
+      "roles_adaptive": {
+        "brier": 0.1782408657132847,
+        "games_better": 6,
+        "logloss": 0.5429655637635344
+      }
+    },
+    "n": 623,
+    "positives": 143
+  },
+  "offscreen_touch": {
+    "models": {
+      "aggregate_sensitivity": {
+        "brier": 0.22624509329831258,
+        "games_better": 7,
+        "logloss": 0.6460698289387583
+      },
+      "baseline": {
+        "brier": 0.23718421500256973,
+        "games_better": 0,
+        "logloss": 0.6673376697564626
+      },
+      "geometry": {
+        "brier": 0.23837489740088533,
+        "games_better": 6,
+        "logloss": 0.670435687796544
+      },
+      "roles_adaptive": {
+        "brier": 0.23414508347873816,
+        "games_better": 7,
+        "logloss": 0.6608100590441834
+      }
+    },
+    "n": 1018,
+    "positives": 627
+  },
+  "pick_direct": {
+    "models": {
+      "aggregate_sensitivity": {
+        "brier": 0.2480976448554795,
+        "games_better": 7,
+        "logloss": 0.6907948475973658
+      },
+      "baseline": {
+        "brier": 0.24952923863768509,
+        "games_better": 0,
+        "logloss": 0.6922122296486249
+      },
+      "geometry": {
+        "brier": 0.23994230772332897,
+        "games_better": 9,
+        "logloss": 0.6727707347437303
+      },
+      "roles_adaptive": {
+        "brier": 0.24858110184037147,
+        "games_better": 7,
+        "logloss": 0.6914542448548795
+      }
+    },
+    "n": 1465,
+    "positives": 787
+  },
+  "pick_over": {
+    "models": {
+      "aggregate_sensitivity": {
+        "brier": 0.22219284840605266,
+        "games_better": 7,
+        "logloss": 0.6400416104750306
+      },
+      "baseline": {
+        "brier": 0.2242106693113132,
+        "games_better": 0,
+        "logloss": 0.640761921254833
+      },
+      "geometry": {
+        "brier": 0.22395601675744994,
+        "games_better": 6,
+        "logloss": 0.6405749455325461
+      },
+      "roles_adaptive": {
+        "brier": 0.22282820161263586,
+        "games_better": 9,
+        "logloss": 0.6412655525257713
+      }
+    },
+    "n": 1465,
+    "positives": 971
+  },
+  "pick_soft": {
+    "models": {
+      "aggregate_sensitivity": {
+        "brier": 0.23326779884400028,
+        "games_better": 9,
+        "logloss": 0.6639111437482451
+      },
+      "baseline": {
+        "brier": 0.24769719541090024,
+        "games_better": 0,
+        "logloss": 0.6885886802736346
+      },
+      "geometry": {
+        "brier": 0.24155103218581628,
+        "games_better": 8,
+        "logloss": 0.6770582531844791
+      },
+      "roles_adaptive": {
+        "brier": 0.22832020880620266,
+        "games_better": 9,
+        "logloss": 0.6491985294328383
+      }
+    },
+    "n": 1465,
+    "positives": 637
+  }
+}

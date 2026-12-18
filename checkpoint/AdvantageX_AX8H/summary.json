@@ -1,0 +1,69 @@
+{
+ "H1": {
+  "ci": [
+   -0.010192946449672322,
+   0.0007495789830413776
+  ],
+  "games": 10,
+  "games_better": 9,
+  "kept": false,
+  "rel_mse": -0.005439892251324019
+ },
+ "H1_kept": false,
+ "H2": {
+  "ci": [
+   2.0952212080543973,
+   4.372900990696778
+  ],
+  "closest_def_ci": [
+   0.46739645777581673,
+   1.352867909289447
+  ],
+  "closest_def_ft_coef": 0.9057101129121108,
+  "coef_quality_points": 3.2216264207835392,
+  "n": 448,
+  "n_after_paint": 67,
+  "raw_mean_after_paint": 38.13073696307282,
+  "raw_mean_other": 34.44343129981534,
+  "significant": true
+ },
+ "held_r2": {
+  "M4": 0.5818460743045213,
+  "M5": 0.5841207866047726
+ },
+ "inside_out_display": true,
+ "mechanism": {
+  "other_start": {
+   "mean_defenders_in_paint": 1.1172690763052209,
+   "n": 2490
+  },
+  "paint_start": {
+   "mean_defenders_in_paint": 1.8373493975903614,
+   "n": 166
+  }
+ },
+ "n_units": 41920,
+ "prereg_sha256": "5e7500c0a91959337ffd9752763de02611bb2a83d470340bc5370eefe81b0b94",
+ "viewer_dribbles": 473,
+ "viewer_inside_out_threes": 2,
+ "viewer_passes": 124,
+ "zone_coefficients": {
+  "handler": -0.024180108200408938,
+  "off_ball": 0.00870049041336748,
+  "pass_transfer": 0.18513336583402765
+ },
+ "zone_share_of_states": {
+  "AB3": 0.5498998091603053,
+  "C3": 0.11639312977099237,
+  "MID": 0.25293893129770995,
+  "PAINT": 0.07248568702290076,
+  "RA": 0.008282442748091604
+ },
+ "zone_values": {
+  "AB3": 1.052,
+  "C3": 1.131,
+  "MID": 0.809,
+  "PAINT": 0.982,
+  "RA": 1.353
+ }
+}

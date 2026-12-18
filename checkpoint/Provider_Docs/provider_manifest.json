@@ -1,0 +1,174 @@
+{
+ "source": "https://raw.githubusercontent.com/SkillCorner/opendata-basketball/main",
+ "retrieved": "2026-12-18",
+ "files": [
+  {
+   "path": "LICENSE",
+   "bytes": 1097,
+   "git_blob": "6a6080dbdca63db6aa3f7c14c577d7640de7d26a",
+   "sha256": "61487d7c808239847755401b75efbfba1ed0568bf5e409b96e6273a1a8866824"
+  },
+  {
+   "path": "README.md",
+   "bytes": 8581,
+   "git_blob": "d5aa96c799beb99ef896d0d1800f9518a1a05e09",
+   "sha256": "75f6191fa82989b685c0852ec45b5596eadf51693009734cbfcb9a32c8c17eeb"
+  },
+  {
+   "path": "docs/KNOWN_ISSUES.md",
+   "bytes": 3390,
+   "git_blob": "d0c5c6af7f5e868e15c91828478ced2651b785b3",
+   "sha256": "b4c5da416c2dfff177af7ea186ce718fc1c3d5ab65587f72cc2cc69e69e11bcc"
+  },
+  {
+   "path": "docs/PRIMER.md",
+   "bytes": 7839,
+   "git_blob": "2ec1e32687246ce9a848c2c254adf858c4c1707e",
+   "sha256": "a886ca0b7ebdc5eccc301715509a3c98fca4f9e1c70ed94c1b7f56602beaa9c2"
+  },
+  {
+   "path": "docs/aggregates_columns.md",
+   "bytes": 13872,
+   "git_blob": "c6b59e93214f193994c3c816e45eebde60d1342e",
+   "sha256": "65fa8d5b84c263f033046e64b67b846112fd2febba3e9d3d1bd07cf9bdabf23c"
+  },
+  {
+   "path": "docs/data_dictionary/README.md",
+   "bytes": 7228,
+   "git_blob": "3c1b7f59c9e173016c96bfbb3a61437242c0d491",
+   "sha256": "26374e591472855c5906fd1c4d04dbd9885e420ec8a8b9c42c823ba6756b7bbf"
+  },
+  {
+   "path": "docs/data_dictionary/chance_players.md",
+   "bytes": 1865,
+   "git_blob": "2f8f1ab55f7fc4523e711ad876225bf56db7c696",
+   "sha256": "3803288cfe20db9bf1c9a76d4ff3bc3927d0e8352b429ffc1f0b92e3e05facfa"
+  },
+  {
+   "path": "docs/data_dictionary/chances.md",
+   "bytes": 4128,
+   "git_blob": "04b007e1647f510453cd0e8c2df8d610a2c18c84",
+   "sha256": "7b8a1c35d2225a1218720d261b9058b015cc5190aac418b6bbdf259c39bbc285"
+  },
+  {
+   "path": "docs/data_dictionary/closeouts.md",
+   "bytes": 3359,
+   "git_blob": "752ba24c1de433bd6894c931d27222ddec8bd448",
+   "sha256": "52349c82299e4fcda657f297e25b04789cabf8c51d97628f25772b3379fcd1ab"
+  },
+  {
+   "path": "docs/data_dictionary/dribbles.md",
+   "bytes": 1428,
+   "git_blob": "43dd9140618c5b6ca4754ef27875ed79b568c9b5",
+   "sha256": "b27801c2f8b5fcf62b653f08629104d9dc6a19a9238021430ff94d7615327e45"
+  },
+  {
+   "path": "docs/data_dictionary/drives.md",
+   "bytes": 3029,
+   "git_blob": "adde322bc9727a829a93199dbaf8ecee7aa02f9d",
+   "sha256": "e05172d02a3de984e0823b352e60ad769af2dd35d999138ce1042b57d193b733"
+  },
+  {
+   "path": "docs/data_dictionary/fouls.md",
+   "bytes": 2278,
+   "git_blob": "a73f4a91bd79fec280ad93fb48870662e6187cd0",
+   "sha256": "aa9f026fccfeadd2327fac810ed83cd7257cfe950257fd48eb6835c616fecee9"
+  },
+  {
+   "path": "docs/data_dictionary/free_throws.md",
+   "bytes": 1546,
+   "git_blob": "dd4e3abee5a07bbbe5fc11851f76c607ead85428",
+   "sha256": "ad544494d8188b5ac87f87f853e9035ad24117fc4490b1300b39b21a7c170257"
+  },
+  {
+   "path": "docs/data_dictionary/game_data.md",
+   "bytes": 2463,
+   "git_blob": "ec07a4de28585050f6772bf838ccc0c9fe9ba25b",
+   "sha256": "18002ac4fac5d5f66887ffb04587f4171151e2ed7545e95e9c18a5b957f1477a"
+  },
+  {
+   "path": "docs/data_dictionary/handoffs.md",
+   "bytes": 2606,
+   "git_blob": "5cc64b3ac43d7b1fde9f3b3f8bd7a8d8c5c38480",
+   "sha256": "3d835c85d6999099d4711d8b6e4cd59584592f5b58ad20de69afef86dae3af1f"
+  },
+  {
+   "path": "docs/data_dictionary/isolations.md",
+   "bytes": 2379,
+   "git_blob": "c35a14ec6beca0e6309ebfbb572551d670ef6e15",
+   "sha256": "c9b3eaa271552d82f56a108319acf52560c056b1e7d0b949ee6ed70e93b2bddc"
+  },
+  {
+   "path": "docs/data_dictionary/matchups.md",
+   "bytes": 1745,
+   "git_blob": "68500dd5a78658b9ad7508a071f4666c5436aa61",
+   "sha256": "198a5f9e78451222fab84cad7cc34ada322b07dd64e7de15d4f0c767a225efc6"
+  },
+  {
+   "path": "docs/data_dictionary/off_ball_screens.md",
+   "bytes": 2956,
+   "git_blob": "eeb0207f131fa8b5224951fbc331eac4d7aaa45e",
+   "sha256": "904ad401feb7f61d9807ecf9d144943f70aa82a74f8892d56d8a43a29658cd0e"
+  },
+  {
+   "path": "docs/data_dictionary/passes.md",
+   "bytes": 3247,
+   "git_blob": "8a679c8f15c1fccaa96f6e758249f6a952bec931",
+   "sha256": "4ae69cffe5aaf88fb4d494f479192641db95a18af9d2fba0ab5a8e42674d9f90"
+  },
+  {
+   "path": "docs/data_dictionary/picks.md",
+   "bytes": 2874,
+   "git_blob": "57492369921bd803851018997141441895e9a4db",
+   "sha256": "5451c3faa25c2eebdd87ce4bbbab7c006541c7006b1daff469d281d51e5e7076"
+  },
+  {
+   "path": "docs/data_dictionary/possessions.md",
+   "bytes": 3469,
+   "git_blob": "293ac11988419403cada8d163615943363f0ecbb",
+   "sha256": "f382b71413a434e31cce1683910c4b240ad362424017bfe037375c00748af425"
+  },
+  {
+   "path": "docs/data_dictionary/posts.md",
+   "bytes": 2591,
+   "git_blob": "fd7a3eb5acf806d8b93805bb6da662daf2e20fc5",
+   "sha256": "f1571b8d9212e454fcea67f35effec04a5380cf49be90599b8f5f2274515b0b0"
+  },
+  {
+   "path": "docs/data_dictionary/rebounds.md",
+   "bytes": 2024,
+   "git_blob": "6640ea4abea64b65576c328785fd96906c0973a2",
+   "sha256": "24d184360fb3c5c8f37d6b9f784b98432e81c14195fb58f712569ee6f02654fd"
+  },
+  {
+   "path": "docs/data_dictionary/shots.md",
+   "bytes": 4338,
+   "git_blob": "300bb206237ea4ab66a2ab6b1eb1e0c37d8e2b68",
+   "sha256": "3997f28a3274374997bcbbce87606ad0e1b3ead83a5b8922feb495a6ad509086"
+  },
+  {
+   "path": "docs/data_dictionary/timeouts.md",
+   "bytes": 1068,
+   "git_blob": "db031ce4c1fef4b41d7909c1b5dfce748d902840",
+   "sha256": "590ede6c49dbd72eaf03a551766a16eca0f2404e1858a0c269e0510e485423b8"
+  },
+  {
+   "path": "docs/data_dictionary/touches.md",
+   "bytes": 4030,
+   "git_blob": "1e2c855b67a20de66ffca5fa52ca4c6ae0c4047b",
+   "sha256": "f728b171c3020f0b2487dfc54723339773bc2f63e0cd03e5397eb4e148c7ee79"
+  },
+  {
+   "path": "docs/data_dictionary/tracking_data.md",
+   "bytes": 4494,
+   "git_blob": "efdfd592a4e653a31a7231e40405b727cfadcc4d",
+   "sha256": "99aa48e4f335ae277aaa41c1cf8a8bfe60b3950fd78d10e5f15d7feb0660190b"
+  },
+  {
+   "path": "docs/data_dictionary/turnovers.md",
+   "bytes": 2030,
+   "git_blob": "ebc5851ad40f60df1fbeb2dd57895213c33d437b",
+   "sha256": "0dfc2fb5e087a9835ffdddd8d48f4f8c3d6cbaaf69ae6f24dbcaea1569336f3f"
+  }
+ ]
+}

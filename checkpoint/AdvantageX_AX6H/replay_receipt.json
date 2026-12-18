@@ -1,0 +1,18 @@
+{
+  "candidate_bytes": 281905584,
+  "candidate_payloads": 328,
+  "candidate_sha256": "43011ef7386c199e034048a97c50c8d4fb56ddfe929bd4d58f24f58514333cd4",
+  "replayed_count": 7,
+  "replayed_outputs": {
+    "acceptance.json": "bde7bfad2308669cdc64b69f53e03b64775b12ff20457d09cd80545e9866c97d",
+    "assignment.npy.gz": "8ed553de9b8c109b15eb4f6978e0991aee8ba6b3415db47f69b249a8ad7db7db",
+    "fit_receipts.json": "9f21975281dee464b1a0b5e4676adfb3bdc191c18103c20bdf0965dfaff052ae",
+    "masks.npy.gz": "3abc53b121c9fe2b340fa80cf31fddcadb935270b9980709a0fffb4b5b7ae6c9",
+    "predictions.npy.gz": "a60b561495167d8bed18b49a33b950c6d8e17e0bead1e098281e0584e1096349",
+    "profile_receipts.json": "65449438ab649c2092a9b88c9bcf41b42e22289cd52c81d8094ce0a721e61cbb",
+    "summary.json": "d07a8cdf3fbaca365b5df57b0a5af927b5eb35cacb8b0ee7edd054e9af7ae3d3"
+  },
+  "scope": "Fresh candidate extraction, exact AX6H seven outputs including independent auditor. Earlier stages authenticated, not rerun.",
+  "source_sha256": "58147c8849cde2ec2fca6f518f22d8cb09b7286c07bcdf4ebd569725a52e4534",
+  "status": "PASS"
+}

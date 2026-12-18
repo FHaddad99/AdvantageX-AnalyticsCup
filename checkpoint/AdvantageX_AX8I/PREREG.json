@@ -1,0 +1,9 @@
+{
+ "stage": "AX8I",
+ "written_utc": "2026-12-18T20:33:00Z",
+ "title": "Display-only breakdown of the kept AX8H value added into its components",
+ "requested_by": "Fadi 2026-12-18 20:31 UTC: pop-up breaking a player's value added into its parts",
+ "design": "No new model, fit or test. The AX8H build is re-run with its source patched only to also record each per-0.2 s step credit split by term: getting open (own space), toward the rim, space beyond the arc, spacing (nearest-teammate distance and arc flag), dribbling, passing. Coefficients are the kept AX8G/AX8H ones.",
+ "checks": ["every AX8H output re-created byte-identical", "components sum to each step credit (max abs error < 1e-9)", "rolling last-second sums of components equal the published v0..v4 within rounding (0.0001)", "replay byte-identical"],
+ "not_claimed": "components are an accounting split of an associational model, not causal effects; not a rating"
+}

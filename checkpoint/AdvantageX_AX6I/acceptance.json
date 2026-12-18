@@ -1,0 +1,15 @@
+{
+  "exact_fallback_states": 5457,
+  "fits": 192,
+  "max_assignment_margin_error": 2.842170943040401e-14,
+  "max_feature_error": 3.9968028886505635e-15,
+  "max_gradient": 9.937663753012416e-08,
+  "max_reapplication_error": 3.3306690738754696e-16,
+  "metric_cohorts": 1414,
+  "outer_folds": 17,
+  "scope": "Independent target/event masks; assignment via Hungarian edge exclusions; source-linked geometry, backward causal feature reconstruction, gradients, forecast reapplication and metrics.",
+  "source_chances": 1581,
+  "source_rows": 55013,
+  "status": "PASS",
+  "tactical_masks": 15
+}

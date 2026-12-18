@@ -1,0 +1,14 @@
+{
+ "stage": "AX8F",
+ "written_utc": "2026-12-18T19:47:02Z",
+ "title": "From movement value added to general value added: passes and shot selection (Fadi request 19:46 UTC), half-court",
+ "base": "AX8D units (1 s windows of AX6F half-court states with HLGS held EP at both ends), target y = EP(t+1 s) - EP(t), kept model M2_move (movement + ball-handler spacing).",
+ "pass_features": "for SkillCorner passes (passes table) that are complete, not inbounds, with release frame in [t, t+25): passer slot = passerId among the five attackers, receiver slot = receiverId; release state = AX6F state nearest startFrame (within 5 frames), catch state = nearest endFrame (within 5 frames); transfer change = s_k(receiver at catch) - s_k(passer at release) for k = own space, closeness to rim, space beyond arc (AX8C state functions). Window features: number of such passes, and the summed transfer change for each k (4 features). A pass missing a slot or a state counts in the number only.",
+ "M3": "M2_move + the 4 pass features",
+ "keep_rule": "kept if M3 lowers held-out MSE versus M2_move (leave-one-game-out) with the 95% whole-game bootstrap interval (2,000 draws, seed 62071) of the relative change entirely below 0 and in at least 7 of 10 games",
+ "credit_if_kept": "pass value = M3 pass coefficients dot (1, transfer change) for that pass, credited to the passer at the release; added to the passer's value-added line in the viewer for the 1 s after release. The receiver keeps their own movement credit (getting open), so nothing is counted twice: movement terms describe each player's own position changes, the pass term the jump in who holds the ball.",
+ "shot_selection": "descriptive, provider-based, not a model test: shot value = SkillCorner shot quality/100 x shot value (2 or 3) minus HLGS held EP at the release state; shown on each shot in the viewer as the shooter's shot-selection value, labelled as built on SkillCorner shot quality. Only if the pass block is kept, so the tool's value-added stays one consistent accounting; otherwise reported only.",
+ "not_included": "screens (AX8D: not kept), turnovers and fouls (they end the chance, so they have no 1 s window); stated in the viewer",
+ "stop_rule": "if M3 is not kept the viewer keeps AX8D movement value added and is labelled as movement only",
+ "not_claimed": "not causal; not a player rating; ten games"
+}

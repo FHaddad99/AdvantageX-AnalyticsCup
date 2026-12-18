@@ -1,0 +1,90 @@
+{
+  "candidate": {
+    "anchor_clock_agree": 4108,
+    "anchors": 1027,
+    "clock_known": 3992,
+    "lane_possible": 2543,
+    "n": 4108,
+    "no_recovery_no_sampled_interception": [
+      122,
+      5,
+      0
+    ],
+    "scenarios": [
+      {
+        "no_recovery_in_envelope": 131,
+        "outside_tested_horizon": 2966,
+        "potential_recovery": 895,
+        "unknown_clock": 116
+      },
+      {
+        "no_recovery_in_envelope": 5,
+        "outside_tested_horizon": 3864,
+        "potential_recovery": 123,
+        "unknown_clock": 116
+      },
+      {
+        "outside_tested_horizon": 3992,
+        "unknown_clock": 116
+      }
+    ]
+  },
+  "clock": {
+    "catch_release": {
+      "agree_0_12": 512,
+      "both_positive": 512,
+      "event_zero": 15,
+      "n": 533,
+      "source_countdown_agrees": 505,
+      "source_exceeded": 3,
+      "source_positive_event_zero": 0,
+      "source_positive_running": 512
+    },
+    "drive_all": {
+      "agree_0_12": 617,
+      "both_positive": 617,
+      "event_zero": 23,
+      "n": 656,
+      "source_countdown_agrees": 590,
+      "source_exceeded": 12,
+      "source_positive_event_zero": 0,
+      "source_positive_running": 617
+    },
+    "drive_to_shot": {
+      "agree_0_12": 225,
+      "both_positive": 225,
+      "event_zero": 9,
+      "n": 244,
+      "source_countdown_agrees": 219,
+      "source_exceeded": 5,
+      "source_positive_event_zero": 0,
+      "source_positive_running": 225
+    },
+    "pass": {
+      "agree_0_12": 2904,
+      "both_positive": 2904,
+      "event_zero": 57,
+      "n": 2981,
+      "source_countdown_agrees": 2901,
+      "source_exceeded": 2,
+      "source_positive_event_zero": 0,
+      "source_positive_running": 2904
+    },
+    "pass_to_release": {
+      "agree_0_12": 513,
+      "both_positive": 513,
+      "event_zero": 14,
+      "n": 533,
+      "source_countdown_agrees": 505,
+      "source_exceeded": 4,
+      "source_positive_event_zero": 0,
+      "source_positive_running": 513
+    }
+  },
+  "prospective_pass": {
+    "distance_mae": 2.259862251308011e-16,
+    "mae": 0.09652942681868693,
+    "n": 2873,
+    "realized_mae_same_sample": 0.09652942681868693
+  }
+}

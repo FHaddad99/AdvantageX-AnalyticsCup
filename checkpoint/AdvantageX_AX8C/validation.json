@@ -1,0 +1,46 @@
+{
+ "passed": 8,
+ "total": 8,
+ "checks": [
+  {
+   "check": "prereg hash",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "units",
+   "ok": true,
+   "info": "41920"
+  },
+  {
+   "check": "M1 held-out MSE change recomputed",
+   "ok": true,
+   "info": "-0.41527885281901333"
+  },
+  {
+   "check": "M1_off held-out MSE change recomputed",
+   "ok": true,
+   "info": "-0.06872651694323284"
+  },
+  {
+   "check": "keep decision follows the rule",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "coefficients recomputed",
+   "ok": true,
+   "info": "[0.0199, 0.03595, -0.00193, 0.00474, 0.00295, 0.00039]"
+  },
+  {
+   "check": "viewer value added recomputed",
+   "ok": true,
+   "info": "0 of 3547"
+  },
+  {
+   "check": "viewer rows complete",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}

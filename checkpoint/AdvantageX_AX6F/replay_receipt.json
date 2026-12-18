@@ -1,0 +1,15 @@
+{
+  "candidate_archive_sha256": "99ecc9a151c6d0a4b9d0a0479ba5060558068dcac68557f4578d104004ba93f7",
+  "candidate_manifest_files": 303,
+  "exact_outputs": {
+    "acceptance.json": "652a390f34c80e895f16758bd51a0f4d4b1e23a1d9470ae1fee4d1d06b7948e0",
+    "active.npy.gz": "dcfe1ffa3abe35dea5e44ec98879157e2fdc02e4116baaf73f71e5aacb083143",
+    "fit_receipts.json": "8f92991239750904c8ff872635494c7cb5332388dc213559637e7f9602f496a2",
+    "labels.npy.gz": "2575557780fcfaa9b0415d6ead300483666d4a4f82ff69e3e994c882882e7b8d",
+    "predictions.npy.gz": "ce45a55999d93f0eaac842911b55f33a506d171f14c91203f09824722065e552",
+    "summary.json": "fdaec81773b2d1effd2ef3918aa8f3ad42930c34f865e0fd85e1bc7e781e117b"
+  },
+  "immutable_source_sha256": "58147c8849cde2ec2fca6f518f22d8cb09b7286c07bcdf4ebd569725a52e4534",
+  "scope": "AX6F build and independent validation from freshly extracted candidate; prior stages authenticated, not rerun.",
+  "status": "PASS"
+}

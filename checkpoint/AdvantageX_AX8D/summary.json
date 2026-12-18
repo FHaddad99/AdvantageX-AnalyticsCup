@@ -1,0 +1,141 @@
+{
+ "part_A": {
+  "coefficients_M2_move": {
+   "handler": {
+    "beyond_arc": -0.011699570624215394,
+    "own_space": 0.019254902813188295,
+    "space_beyond_arc": -0.00025920335407356957,
+    "spacing": -0.0020727173539823395,
+    "toward_rim": 0.0350197250557418
+   },
+   "off_ball": {
+    "beyond_arc": 0.0008142083799378605,
+    "own_space": 0.0050957572269528005,
+    "space_beyond_arc": 0.00029960547864676316,
+    "spacing": 2.38342921848199e-05,
+    "toward_rim": 0.0034533853990002094
+   }
+  },
+  "exploratory_split": {
+   "X_handler_spacing": {
+    "ci": [
+     -0.008775723640659256,
+     -0.002596493411836771
+    ],
+    "games": 10,
+    "games_better": 9,
+    "kept": true,
+    "rel_mse": -0.005799164545013724
+   },
+   "X_offball_spacing": {
+    "ci": [
+     -0.0002562694385588787,
+     0.00041635283865081285
+    ],
+    "games": 10,
+    "games_better": 6,
+    "kept": false,
+    "rel_mse": 4.4205921372775236e-05
+   }
+  },
+  "held_r2": {
+   "M1": 0.49000252272499556,
+   "M2_level": 0.4903252581521277,
+   "M2_move": 0.4928509538036211
+  },
+  "level_coefficients": {
+   "hull_area": -1.4113311390033677e-05,
+   "mean_offball_spacing": 0.0018680480828481558,
+   "offball_beyond_arc": 0.0028462398583430928
+  },
+  "n_units": 41920,
+  "spacing_level_kept": false,
+  "spacing_move_kept": true,
+  "tests": {
+   "M2_level": {
+    "ci": [
+     -0.0028670170606230894,
+     0.0020621481059735704
+    ],
+    "games": 10,
+    "games_better": 6,
+    "kept": false,
+    "rel_mse": -0.000632817693249077
+   },
+   "M2_move": {
+    "ci": [
+     -0.008417998107716835,
+     -0.002492493145163445
+    ],
+    "games": 10,
+    "games_better": 9,
+    "kept": true,
+    "rel_mse": -0.005585186604931791
+   }
+  }
+ },
+ "part_B": {
+  "H_S1": {
+   "ci": [
+    -0.004198366968335768,
+    0.0014278458175945139
+   ],
+   "games": 10,
+   "games_better": 7,
+   "kept": false,
+   "rel_mse": -0.0014846707061255682
+  },
+  "H_S2": {
+   "ci": [
+    -0.019603682042125925,
+    0.0056079048672073185
+   ],
+   "games": 10,
+   "games_better": 6,
+   "kept": false,
+   "rel_mse": -0.006843660021236042
+  },
+  "by_kind": {
+   "handoff": {
+    "eff_sd": 2.0636218233178596,
+    "mean_gain": -1.0796856937198744,
+    "n": 335
+   },
+   "off_ball_screen": {
+    "eff_sd": 2.6191993884055846,
+    "mean_gain": 0.4636080636883283,
+    "n": 818
+   },
+   "pick": {
+    "eff_sd": 2.4056061014272263,
+    "mean_gain": 0.15323695574957574,
+    "n": 1181
+   }
+  },
+  "contact_quantiles": [
+   1.4207088649875508,
+   2.625596631385572,
+   5.127404672513675
+  ],
+  "contact_slope_ft_per_ft": 0.13199289744296325,
+  "coverage_categories": [
+   "over",
+   "switch",
+   "trail",
+   "under",
+   "whip"
+  ],
+  "dropped": {
+   "no_anchor": 145,
+   "no_chance_states": 244,
+   "no_end": 291,
+   "not_half_court": 26
+  },
+  "eff_sd": 2.4379748749218284,
+  "eff_to_ep": -0.0038850369137942774,
+  "expected_gain_r2": 0.3331658814642592,
+  "n_events_total": 3040,
+  "n_used": 2334
+ },
+ "prereg_sha256": "60f4792f5ae1a034241857578b3eb2db397f9e909ed68b375b216a34a7feff17"
+}
